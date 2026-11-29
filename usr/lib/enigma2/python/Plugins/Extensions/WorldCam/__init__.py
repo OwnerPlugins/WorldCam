@@ -4,7 +4,6 @@ import gettext
 import sys
 from os import environ
 from os.path import join, dirname, exists, getsize, isdir
-
 from Components.config import config, ConfigSubsection, ConfigSelection
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
@@ -13,7 +12,7 @@ __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-__version__ = "7.9"
+__version__ = "8.0"
 
 PLUGIN_VERSION = __version__
 PLUGIN_PATH = dirname(__file__)
@@ -62,6 +61,11 @@ def localeInit():
 
 localeInit()
 language.addCallback(localeInit)
+
+# -------------------------------------------------------------------------
+# SPOSTATO QUI: Ora utils.py può importare '_' senza problemi
+# -------------------------------------------------------------------------
+from .utils import get_image_info
 
 
 def _auto_install_streamlink_plugin():
@@ -128,15 +132,29 @@ _auto_install_streamlink_plugin()
 
 
 # Initialize plugin configuration
+# Detect image automatically
+_detected_image, _detected_version = get_image_info()
+
+# Initialize plugin configuration
 config.plugins.WorldCam = ConfigSubsection()
-config.plugins.WorldCam.youtube_wrapper = ConfigSelection(default="streamlink", choices=[
-    ("yt-dlp", "yt-dlp"),
-    ("streamlink", "Streamlink"),
+config.plugins.WorldCam.image_type = ConfigSelection(default=_detected_image, choices=[
+    ("openatv", "OpenATV"),
+    ("egami", "Egami"),
+    ("openpli", "OpenPLi"),
+    ("dreamos", "DreamOS"),
+    ("vti", "VTi"),
+    ("generic", "Generic/Other")
+])
+config.plugins.WorldCam.youtube_wrapper = ConfigSelection(default="auto", choices=[
+    ("yt-dlp", "yt-dlp wrapper"),
+    ("streamlink", "Streamlink wrapper"),
+    ("streamlinksrv", "StreamlinksRV (Local Proxy)"),
     ("auto", "Auto (Fallback)")
 ])
 config.plugins.WorldCam.skyline_wrapper = ConfigSelection(default="streamlink", choices=[
-    ("streamlink", "Streamlink"),
-    ("yt-dlp", "yt-dlp"),
+    ("streamlink", "Streamlink wrapper"),
+    ("yt-dlp", "yt-dlp wrapper"),
+    ("streamlinksrv", "StreamlinksRV (Local Proxy)"),
     ("auto", "Auto (Fallback)")
 ])
 config.plugins.WorldCam.export_delay = ConfigSelection(default="0.5", choices=[
@@ -151,4 +169,3 @@ config.plugins.WorldCam.export_workers = ConfigSelection(default="2", choices=[
     ("3", "3 (Fast)"),
     ("5", "5 (Risky)")
 ])
-

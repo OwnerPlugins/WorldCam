@@ -41,10 +41,9 @@ from Components.Label import Label
 from Components.MenuList import MenuList
 from Components.MultiContent import MultiContentEntryPixmapAlphaTest, MultiContentEntryText
 from Components.Pixmap import Pixmap
-from Components.ConfigList import ConfigListScreen
-from Components.config import config, getConfigListEntry, configfile
 from Components.Sources.StaticText import StaticText
-
+from Components.config import config, configfile, getConfigListEntry
+from Components.ConfigList import ConfigListScreen
 from Screens.ChoiceBox import ChoiceBox
 from Screens.Console import Console
 from Screens.MessageBox import MessageBox
@@ -428,14 +427,18 @@ class WorldCamSettingsScreen(WebcamBaseScreen, ConfigListScreen):
             screen_type="setup"
         )
 
-        # widget name="..." in the skin needs a Label, not a StaticText
         self["title"] = Label(_("WorldCam Settings"))
         self["paypal"] = Label(paypal())
         self["key_red"] = Button(_("Exit"))
         self["key_green"] = Button(_("Save"))
+        
         ConfigListScreen.__init__(
             self,
             [
+                getConfigListEntry(
+                    _("Image Type"),
+                    config.plugins.WorldCam.image_type
+                ),
                 getConfigListEntry(
                     _("YouTube wrapper"),
                     config.plugins.WorldCam.youtube_wrapper
@@ -466,18 +469,14 @@ class WorldCamSettingsScreen(WebcamBaseScreen, ConfigListScreen):
         self.setTitle(_("WorldCam Settings"))
 
     def keySave(self):
-
         for entry in self["config"].list:
             entry[1].save()
-
         configfile.save()
         self.close()
 
     def keyCancel(self):
-
         for entry in self["config"].list:
             entry[1].cancel()
-
         self.close()
 
 

@@ -3,6 +3,7 @@ from importlib.util import find_spec
 from shutil import which
 from os.path import exists
 
+# Dictionary of required components
 REQUIRED_PACKAGES = {
     "ffmpeg": "ffmpeg",
     "exteplayer3": "exteplayer3",
@@ -17,6 +18,7 @@ REQUIRED_PACKAGES = {
     "ytdlwrapper": "/usr/lib/enigma2/python/Plugins/Extensions/YtdlWrapper",
 }
 
+# Packages to install via opkg if missing
 OPKG_PACKAGES = [
     "ffmpeg",
     "exteplayer3",
@@ -40,21 +42,29 @@ def get_python_variant():
     return "python3" if which("python3") else "python"
 
 
-def _has_ytdlp():
-    """
-    yt-dlp is usable if either the binary or the Python module
-    (python3 -m yt_dlp) is available.
-    """
-    if which("yt-dlp") is not None:
+def _has_binary(binary_name):
+    """Check if a binary exists in PATH or common locations."""
+    if which(binary_name) is not None:
         return True
-    for path in ("/usr/bin/yt-dlp", "/usr/local/bin/yt-dlp"):
+    for path in (f"/usr/bin/{binary_name}", f"/usr/local/bin/{binary_name}"):
         if exists(path):
             return True
-    # Fallback: python module (found without importing it: slow)
+    return False
+
+
+def _has_python_module(module_name):
+    """Check if a Python module is installed."""
     try:
-        return find_spec("yt_dlp") is not None
+        return find_spec(module_name) is not None
     except Exception:
         return False
+
+
+def _has_ytdlp():
+    """yt-dlp is usable if either the binary or the Python module is available."""
+    if _has_binary("yt-dlp"):
+        return True
+    return _has_python_module("yt_dlp")
 
 
 def check_requirements(logger=None):
@@ -64,17 +74,21 @@ def check_requirements(logger=None):
     """
     missing = []
 
-    # yt-dlp: binary OR python module
+    # 1. ffmpeg (Essential for PNG conversion)
+    if not _has_binary("ffmpeg"):
+        missing.append("ffmpeg")
+
+    # 2. yt-dlp (Essential for YouTube)
     if not _has_ytdlp():
         missing.append("yt-dlp")
 
-    # streamlink: verifichiamo se il modulo Python è presente
-    try:
-        if find_spec("streamlink") is None:
-            missing.append("streamlink")
-    except Exception:
-        if which("streamlink") is None:
-            missing.append("streamlink")
+    # 3. streamlink (Essential for Skyline and Bouquets)
+    if not _has_python_module("streamlink"):
+        missing.append("streamlink")
+
+    # 4. requests (Essential for faster scraping)
+    if not _has_python_module("requests"):
+        missing.append("requests")
 
     if logger and missing:
         logger.warning("Missing optional components: " + ", ".join(missing))
@@ -87,8 +101,11 @@ def install_missing_packages(missing, logger=None):
         subprocess.call(["opkg", "update"])
         for pkg in OPKG_PACKAGES:
             name = pkg.replace("{py}", python_variant)
+            # Clean the package name to match the 'missing' list
             base = name.split("/")[-1].replace("enigma2-plugin-extensions-",
                                                "").replace("{py}-", "").replace(python_variant + "-", "")
+            
+            # If the component is missing, install it
             if base in missing or base.split("-")[0] in missing:
                 cmd = ["opkg", "install", name]
                 if logger:

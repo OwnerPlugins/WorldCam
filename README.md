@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/WorldCam">
-    <img src="https://img.shields.io/badge/Version-7.9-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-8.0-blue.svg" alt="Version">
   </a>
   <a href="https://www.enigma2.net">
     <img src="https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg" alt="Enigma2">
@@ -36,13 +36,25 @@
 <p align="center">
 
 **WorldCam** is an Enigma2 plugin that allows you to view live webcams from around the world, with a simple, fast, and stable interface.
-
-Completely rewritten and optimized since version **7.3**, the plugin now offers visual previews, new features, and greater reliability.
-
-
+Completely rewritten and optimized since version **8.0**, the plugin now offers visual previews, new features, and greater reliability.
 </p>
 
+---
 
+## 🚀 What's new in version 8.0
+
+### ⚙️ Total Control: New Settings Menu
+- **Image Auto-Detection:** The plugin now detects your image (OpenATV, OpenPLi, Egami, DreamOS, etc.) automatically via `/etc/image-version`. You can also override this in the settings.
+- **Wrapper Selection:** Choose which wrapper to use for YouTube and SkylineWebcams (`yt-dlp`, `streamlink`, `StreamlinksRV`, or `Auto`).
+- **Export Speed Control:** Configure the delay (0.0s to 1.0s) and the number of parallel workers (1 to 5) to speed up the bouquet export, avoiding Skyline IP bans.
+
+### 🛠️ Critical Fixes & Improvements
+- **Fixed Circular Import:** Resolved the `cannot import name '_' from partially initialized module` error in `__init__.py`.
+- **Fixed YouTube 30s Freeze:** The internal player now uses system wrappers (`yt-dlp://` or `streamlink://`) instead of extracting temporary m3u8 URLs. Streams will no longer freeze after 30 seconds.
+- **OpenPLi StreamlinksRV Support:** Added native support for `StreamlinksRV` local proxy (`http://127.0.0.1:8088/`) for users on OpenPLi and similar images.
+- **Auto-Install Streamlink Plugin:** The `skylinewebcams.py` plugin is now automatically deployed into the system's Streamlink folder on startup.
+- **Bouquet Export Fixed:** HTML entities (like apostrophes `&#039;`) are now correctly parsed. GUI no longer freezes during export (`reload_services` moved to a background timer).
+- **Dependencies Check Updated:** Now verifies `ffmpeg` (essential for thumbnails) and `requests` (for faster scraping).
 
 ---
 ## 🚀 What's new in version 7.9

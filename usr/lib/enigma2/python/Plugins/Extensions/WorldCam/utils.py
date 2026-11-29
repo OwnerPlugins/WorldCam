@@ -250,9 +250,9 @@ def bouquet_service_lines(url, name):
         url = convert_youtube_embed_to_watch(url)
         wrapper = config.plugins.WorldCam.youtube_wrapper.value
 
-        # Fallback logic
-        if wrapper == "auto":
-            # Try yt-dlp first, fallback to streamlink
+        if wrapper == "streamlinksrv":
+            service_url = f"http%3a//127.0.0.1%3a8088/{url.replace(':', '%3a')}"
+        elif wrapper == "auto":
             service_url = f"yt-dlp%3a//{url.replace(':', '%3a')}"
         else:
             service_url = f"{wrapper}%3a//{url.replace(':', '%3a')}"
@@ -261,7 +261,9 @@ def bouquet_service_lines(url, name):
         kind = "streamlink"
         wrapper = config.plugins.WorldCam.skyline_wrapper.value
 
-        if wrapper == "auto":
+        if wrapper == "streamlinksrv":
+            service_url = f"http%3a//127.0.0.1%3a8088/{url.replace(':', '%3a')}"
+        elif wrapper == "auto":
             service_url = f"streamlink%3a//{url.replace(':', '%3a')}"
         else:
             service_url = f"{wrapper}%3a//{url.replace(':', '%3a')}"
@@ -1023,6 +1025,39 @@ def has_serviceapp():
             SCOPE_PLUGINS, "SystemPlugins/ServiceApp"))
     except Exception:  # noqa: BLE001
         return False
+
+
+def get_image_info():
+    """
+    Detect the image type and version from /etc/image-version or /etc/issue.
+    Returns a tuple (image_name, image_version).
+    """
+    image = "generic"
+    version = "unknown"
+    
+    if exists("/etc/image-version"):
+        try:
+            with open("/etc/image-version", "r", encoding="utf-8") as f:
+                for line in f:
+                    if line.startswith("comment="):
+                        image = line.split("=", 1)[1].strip().lower()
+                    elif line.startswith("imageversion="):
+                        version = line.split("=", 1)[1].strip()
+        except Exception:  # noqa: BLE001
+            pass
+            
+    if image == "generic" and exists("/etc/issue"):
+        try:
+            with open("/etc/issue", "r", encoding="utf-8") as f:
+                first_line = f.readline().strip()
+                if first_line:
+                    parts = first_line.split()
+                    if len(parts) >= 3:
+                        image = parts[-1].lower()
+        except Exception:  # noqa: BLE001
+            pass
+            
+    return image, version
 
 
 def get_service_type(preferred=None):
