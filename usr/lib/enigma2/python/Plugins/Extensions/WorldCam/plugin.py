@@ -154,10 +154,12 @@ def wcListEntry(name, idx, image_path=None, is_webcam=False):
 def showlist(data, list_widget, _retry=False):
     current_idx = 0
     try: current_idx = list_widget.getCurrentIndex()
-    except Exception: pass
+    except Exception:
+        pass
 
     try: list_widget.l.setItemHeight(ROW_HEIGHT_THUMB)
-    except Exception: pass
+    except Exception:
+        pass
 
     plist = []
     pending_thumbs = []

@@ -23,9 +23,8 @@
 
 import time
 import hashlib
-import json
 from os import listdir, makedirs, remove
-from os.path import exists, isfile, join, dirname
+from os.path import exists, isfile, join
 from re import search, escape, findall, DOTALL, IGNORECASE
 from threading import Lock
 from concurrent.futures import ThreadPoolExecutor

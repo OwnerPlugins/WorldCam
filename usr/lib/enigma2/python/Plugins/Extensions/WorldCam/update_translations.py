@@ -424,10 +424,19 @@ def _replace_po_field(lines, field_name, new_value):
     return lines[:index] + [prefix + encoded] + lines[end:]
 
 
+def _online_enabled():
+    """Online Google translation is opt-in (TRANSLATE_ONLINE=1). Off by default so CI only
+    maintains the .pot/.po/.mo catalogs: Google rate-limits data-center IPs (GitHub Actions)
+    with HTTP 429, so run the auto-translation locally where your own IP is not blocked."""
+    return bool(environ.get("TRANSLATE_ONLINE", "").strip())
+
+
 def auto_translate_po_file(po_file, target_lang):
     """Translate empty singular msgstr entries without damaging multiline PO data."""
     if not exists(po_file):
         return False
+    if not _online_enabled():
+        return False      # keep existing translations, do not call Google (CI-safe)
 
     try:
         with open(po_file, "r", encoding="utf-8") as f:
@@ -562,7 +571,8 @@ def extract_python_strings():
     temp_pot = join(PLUGIN_DIR, "temp_python.pot")
     cmd = [
         "xgettext", "--no-wrap", "-L", "Python", "--from-code=UTF-8",
-        "-kpgettext:1c,2", "--add-comments=TRANSLATORS:",
+        "-k_", "-kN_", "-kngettext:1,2", "-kpgettext:1c,2",
+        "--add-comments=TRANSLATORS:",
         "-d", PLUGIN_NAME, "-s", "-o", temp_pot,
     ] + py_files
 
@@ -838,6 +848,8 @@ def compile_mo_files():
 def main():
     print("=" * 60)
     print("UPDATING TRANSLATIONS: {}".format(PLUGIN_NAME))
+    print("Mode: {}".format("ONLINE (Google auto-translate)" if _online_enabled()
+                            else "OFFLINE (catalogs only; set TRANSLATE_ONLINE=1 to translate)"))
     print("=" * 60)
 
     load_cache_from_disk()

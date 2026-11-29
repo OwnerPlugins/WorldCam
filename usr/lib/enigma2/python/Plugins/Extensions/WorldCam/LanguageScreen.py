@@ -1,5 +1,4 @@
-#!/usr/bin/python
-# -*- coding: utf-8 -*-
+# ruff: noqa: N999
 from Components.ActionMap import ActionMap
 from Components.Sources.List import List
 from Screens.Screen import Screen

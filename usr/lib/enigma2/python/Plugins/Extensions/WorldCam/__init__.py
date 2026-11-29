@@ -1,7 +1,11 @@
-# -*- coding: utf-8 -*-
+# ruff: noqa: N999
+
 import gettext
+import sys
 from os import environ
 from os.path import join, dirname, exists, getsize, isdir
+
+from Components.config import config, ConfigSubsection, ConfigSelection
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
@@ -9,7 +13,7 @@ __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-__version__ = "7.8"
+__version__ = "7.9"
 
 PLUGIN_VERSION = __version__
 PLUGIN_PATH = dirname(__file__)
@@ -32,9 +36,7 @@ def _(txt):
     translated = gettext.dgettext(PluginLanguageDomain, txt)
     if translated:
         return translated
-    print(
-        "[%s] fallback to default translation for %s" %
-        (PluginLanguageDomain, txt))
+    print(f"[{PluginLanguageDomain}] fallback to default translation for {txt}")
     return gettext.gettext(txt)
 
 
@@ -63,25 +65,24 @@ language.addCallback(localeInit)
 
 
 def _auto_install_streamlink_plugin():
-    """Installa automaticamente il plugin Skyline per Streamlink di sistema"""
+    """Automatically install the Skyline plugin for system Streamlink"""
     try:
-        import sys
         streamlink_plugins_dir = None
-        
-        # Trova la cartella dei plugin di Streamlink nel sistema
+
+        # Find the Streamlink plugins directory in the system
         for path in sys.path:
             if "site-packages" in path:
                 test_dir = join(path, "streamlink", "plugins")
                 if isdir(test_dir):
                     streamlink_plugins_dir = test_dir
                     break
-                    
+
         if not streamlink_plugins_dir:
             return
-            
+
         plugin_file = join(streamlink_plugins_dir, "skylinewebcams.py")
-        
-        # Se il plugin non esiste (o è corrotto), lo crea
+
+        # Create the plugin if it doesn't exist (or is corrupted)
         if not exists(plugin_file) or getsize(plugin_file) < 100:
             plugin_code = '''import re
 from urllib.request import Request, urlopen
@@ -100,7 +101,7 @@ class SkylineWebcams(Plugin):
         }
         req = Request(self.url, headers=headers)
         content = urlopen(req, timeout=15).read().decode("utf-8", errors="ignore")
-        
+
         stream_url = None
         hls_match = re.search(r'(?:url|source)\\s*:\\s*[\\'"]([^\\'"]+\\.m3u8[^\\'"]*)[\\'"]', content)
         if hls_match:
@@ -110,7 +111,7 @@ class SkylineWebcams(Plugin):
                 stream_url = STREAM_BASE_URL + "/live.m3u8?a=" + id_match.group(1)
             elif relative_url.startswith("http"):
                 stream_url = relative_url
-                
+
         if stream_url:
             return {"live": HLSStream(self.session, stream_url, headers=headers)}
 
@@ -119,13 +120,12 @@ __plugin__ = SkylineWebcams
             with open(plugin_file, "w", encoding="utf-8") as f:
                 f.write(plugin_code)
             print("[WorldCam] Streamlink SkylineWebcams plugin auto-installed.")
-    except Exception as e:
-        print("[WorldCam] Failed to auto-install Streamlink plugin: %s" % str(e))
+    except Exception as e:  # noqa: BLE001
+        print(f"[WorldCam] Failed to auto-install Streamlink plugin: {e!s}")
 
 
 _auto_install_streamlink_plugin()
 
-from Components.config import config, ConfigSubsection, ConfigSelection
 
 # Initialize plugin configuration
 config.plugins.WorldCam = ConfigSubsection()
@@ -151,3 +151,4 @@ config.plugins.WorldCam.export_workers = ConfigSelection(default="2", choices=[
     ("3", "3 (Fast)"),
     ("5", "5 (Risky)")
 ])
+

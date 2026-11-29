@@ -50,7 +50,7 @@ PY3 = True
 
 # Plugin path and resources
 PLUGIN_PATH = dirname(__file__)
-COUNTRY_CODES_FILE = {}
+# COUNTRY_CODES_FILE = {}
 COUNTRY_CODES_FILE = join(PLUGIN_PATH, "cowntry_code.json")
 DEFAULT_ICON = join(PLUGIN_PATH, "pics/webcam.png")
 
@@ -76,7 +76,7 @@ class Logger:
 
     def __new__(cls, *args, **kwargs):
         if not cls._instance:
-            cls._instance = super(Logger, cls).__new__(cls)
+            cls._instance = super().__new__(cls)
         return cls._instance
 
     def __init__(self, log_path=None, clear_on_start=True):
@@ -90,7 +90,7 @@ class Logger:
         if not exists(log_dir):
             try:
                 makedirs(log_dir)
-            except Exception:
+            except Exception:  # noqa: BLE001
                 pass
 
         # Set default log path if not provided
@@ -100,8 +100,8 @@ class Logger:
         if clear_on_start and exists(self.log_path):
             try:
                 remove(self.log_path)
-            except Exception as e:
-                print(f"Couldn't clear log file: {str(e)}")
+            except Exception as e:  # noqa: BLE001
+                print(f"Couldn't clear log file: {e!s}")
 
     def log(self, message, level="INFO", *args):
         # Get prefix and label, default to INFO if unknown level
@@ -117,8 +117,8 @@ class Logger:
             try:
                 with open(self.log_path, "a") as f:
                     f.write(f"{timestamp} {label} {message}\n")
-            except Exception as e:
-                print(f"Log write failed: {str(e)}")
+            except Exception as e:  # noqa: BLE001
+                print(f"Log write failed: {e!s}")
 
     @staticmethod
     def _format(message, args):
@@ -148,7 +148,7 @@ class Logger:
     def exception(self, message, *args):
         exc_info = self._get_exception_info()
         self.log(
-            "EXCEPTION: %s\n%s" % (self._format(message, args), exc_info),
+            f"EXCEPTION: {self._format(message, args)}\n{exc_info}",
             "ERROR")
 
     def _get_exception_info(self):
@@ -187,7 +187,7 @@ def safe_encode_url(url):
                 query,
                 parsed.fragment
             ))
-        except Exception:
+        except Exception:  # noqa: BLE001
             # Fallback to UTF-8 encoding
             return url.encode('utf-8', 'ignore').decode('utf-8', 'ignore')
     return url
@@ -229,8 +229,8 @@ def clean_html_entities(text):
         cleaned = cleaned.replace('&nbsp;', ' ')
 
         return cleaned.strip()
-    except Exception as e:
-        Logger().error(f"Error cleaning HTML entities: {str(e)}")
+    except Exception as e:  # noqa: BLE001
+        Logger().error(f"Error cleaning HTML entities: {e!s}")
         return text
 
 
@@ -244,23 +244,23 @@ def bouquet_service_lines(url, name):
     url = str(url or "").replace("\r", " ").replace("\n", " ").strip()
     name = str(name or "").replace("\r", " ").replace("\n", " ").strip()
     name = html.unescape(name)
-    
+
     if is_youtube_url(url):
         kind = "youtube"
         url = convert_youtube_embed_to_watch(url)
         wrapper = config.plugins.WorldCam.youtube_wrapper.value
-        
+
         # Fallback logic
         if wrapper == "auto":
             # Try yt-dlp first, fallback to streamlink
             service_url = f"yt-dlp%3a//{url.replace(':', '%3a')}"
         else:
             service_url = f"{wrapper}%3a//{url.replace(':', '%3a')}"
-            
+
     elif is_skyline_page(url):
         kind = "streamlink"
         wrapper = config.plugins.WorldCam.skyline_wrapper.value
-        
+
         if wrapper == "auto":
             service_url = f"streamlink%3a//{url.replace(':', '%3a')}"
         else:
@@ -268,7 +268,7 @@ def bouquet_service_lines(url, name):
     else:
         kind = "direct"
         service_url = url.replace(":", "%3a")
-        
+
     lines = "#SERVICE 4097:0:1:0:0:0:0:0:0:0:%s:%s\n#DESCRIPTION %s\n" % (
         service_url, name.replace(":", "%3a"), name)
     return lines, kind
@@ -278,7 +278,7 @@ def resolve_skyline_youtube(urls):
     urls = [u for u in dict.fromkeys(urls) if is_skyline_page(u)]
     if not urls:
         return {}
-        
+
     import time
     from concurrent.futures import ThreadPoolExecutor
     from .scraper import SkylineScraper
@@ -294,7 +294,7 @@ def resolve_skyline_youtube(urls):
             stream = scraper.get_stream_url(page_url)
             if stream and is_youtube_url(stream):
                 return page_url, stream
-        except Exception:
+        except Exception:  # noqa: BLE001
             pass
         return page_url, None
 
@@ -323,8 +323,8 @@ class FavoritesManager:
                 with open(FAVORITES_FILE, "w", encoding="utf-8") as f:
                     dump(data, f, indent=4, ensure_ascii=False)
                 Logger().info("Favorites migrated to " + FAVORITES_FILE)
-        except Exception as e:
-            Logger().warning("Favorites migration skipped: %s" % str(e))
+        except Exception as e:  # noqa: BLE001
+            Logger().warning(f"Favorites migration skipped: {e!s}")
 
     @staticmethod
     def load_favorites():
@@ -336,8 +336,8 @@ class FavoritesManager:
             with open(FAVORITES_FILE, "r", encoding="utf-8") as f:
                 data = load(f)
             return data if isinstance(data, list) else []
-        except Exception as e:
-            Logger().error(f"Error loading favorites: {str(e)}")
+        except Exception as e:  # noqa: BLE001
+            Logger().error(f"Error loading favorites: {e!s}")
             return []
 
     @staticmethod
@@ -347,8 +347,8 @@ class FavoritesManager:
             with open(FAVORITES_FILE, "w", encoding="utf-8") as f:
                 dump(favorites, f, indent=4, ensure_ascii=False)
             return True
-        except Exception as e:
-            Logger().error(f"Error saving favorites: {str(e)}")
+        except Exception as e:  # noqa: BLE001
+            Logger().error(f"Error saving favorites: {e!s}")
             return False
 
     @staticmethod
@@ -421,8 +421,8 @@ class FavoritesManager:
             try:
                 youtube_map = resolve_skyline_youtube(
                     [cam.get("url") for cam in webcams if cam.get("url")])
-            except Exception as e:
-                Logger().warning("YouTube check skipped: %s" % str(e))
+            except Exception as e:  # noqa: BLE001
+                Logger().warning(f"YouTube check skipped: {e!s}")
                 youtube_map = {}
 
             exported = 0
@@ -433,7 +433,7 @@ class FavoritesManager:
                     url = cam.get("url")
                     if not url:
                         continue
-                    
+
                     url = youtube_map.get(url, url)
                     lines, kind = bouquet_service_lines(url, cam.get("name", ""))
                     f.write(lines)
@@ -443,7 +443,7 @@ class FavoritesManager:
             if not exported:
                 try:
                     remove(bouquet_path)
-                except Exception:
+                except Exception:  # noqa: BLE001
                     pass
                 return False, _("No valid streams found")
 
@@ -500,12 +500,12 @@ def is_streamlinkproxy_available():
         import subprocess
         result = subprocess.run(
             ["opkg", "list-installed", "enigma2-plugin-extensions-streamlinkproxy"],
-            stdout=subprocess.PIPE,
-            stderr=subprocess.PIPE,
+            capture_output=True,
+            check=False,
             text=True
         )
         return "enigma2-plugin-extensions-streamlinkproxy" in result.stdout
-    except Exception:
+    except Exception:  # noqa: BLE001
         return False
 
 
@@ -555,8 +555,8 @@ def b64decoder(data):
     try:
         decoded = base64.b64decode(data)
         return decoded.decode("utf-8") if PY3 else decoded
-    except Exception as e:
-        print("Base64 decoding error: %s" % e)
+    except Exception as e:  # noqa: BLE001
+        print(f"Base64 decoding error: {e!s}")
         return ""
 
 
@@ -568,7 +568,7 @@ def get_system_language():
                 if "config.osd.language=" in line:
                     lang = line.split("=")[1].strip().split("_")[0]
                     return lang
-    except Exception:
+    except Exception:  # noqa: BLE001
         pass
     return "en"  # Default language
 
@@ -588,9 +588,9 @@ def disable_summary(screen_instance):
         if not hasattr(screen_instance, "SimpleSummary"):
             screen_instance.SimpleSummary = None
 
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger = Logger()
-        logger.error("Error disabling summary: " + str(e))
+        logger.error(f"Error disabling summary: {e!s}")
 
 
 def safe_cleanup(screen_instance):
@@ -607,7 +607,7 @@ def safe_cleanup(screen_instance):
             logger.debug(
                 "No cleanup method for " +
                 screen_instance.__class__.__name__)
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         logger.error(
             "Cleanup error in " +
             screen_instance.__class__.__name__ +
@@ -654,14 +654,14 @@ def is_ytdlp_available(logger=None):
         cmd = find_ytdlp()
         if cmd:
             if logger:
-                logger.info("yt-dlp binary available: %s" % " ".join(cmd))
+                logger.info("yt-dlp binary available: " + " ".join(cmd))
             return True
         if logger:
             logger.error("yt-dlp binary not found")
         return False
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         if logger:
-            logger.error("yt-dlp availability check failed: %s" % str(e))
+            logger.error(f"yt-dlp availability check failed: {e!s}")
         return False
 
 def extract_list_item(current, logger=None):
@@ -689,9 +689,9 @@ def extract_list_item(current, logger=None):
         logger.error(f"Struttura elemento non supportata: {type(current)}")
         return None, None
 
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         if logger:
-            logger.error(f"Errore estrazione elemento: {str(e)}")
+            logger.error(f"Errore estrazione elemento: {e!s}")
             import traceback
             logger.error(traceback.format_exc())
         return None, None
@@ -798,7 +798,7 @@ def get_category_icon(icon_file_name):
     """
     plugin_path = dirname(__file__)
     full_path = join(plugin_path, "countries", icon_file_name)
-    print("Icon path: %s" % full_path)
+    print(f"Icon path: {full_path}")
     return full_path
 
 
@@ -807,9 +807,9 @@ try:
     with open(COUNTRY_CODES_FILE, "r", encoding="utf-8") as f:
         worldcam_data = load(f)
     translations = worldcam_data.get("translations", {})
-except Exception as e:
+except Exception as e:  # noqa: BLE001
     logger = Logger()
-    logger.error("Error loading country codes: " + str(e))
+    logger.error(f"Error loading country codes: {e!s}")
     country_codes = {}
     translations = {}
 
@@ -846,7 +846,7 @@ def get_country_code(country_name):
         "repubblica di san marino": "sm",
         "san marino": "sm",
     }
-    
+
     if name_clean in special_cases:
         return special_cases[name_clean]
 
@@ -893,7 +893,7 @@ class AspectManager:
         try:
             self.init_aspect = self.get_current_aspect()
             print("[INFO] Initial aspect ratio:", self.init_aspect)
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             print("[ERROR] Failed to initialize aspect manager:", str(e))
             self.init_aspect = 0  # Fallback
 
@@ -903,7 +903,7 @@ class AspectManager:
             aspect = AVSwitch().getAspectRatioSetting()
             # Assicurati che sia un intero valido
             return int(aspect) if aspect is not None else 0
-        except (ValueError, TypeError, Exception) as e:
+        except (ValueError, TypeError, Exception) as e:  # noqa: BLE001
             print("[ERROR] Failed to get aspect ratio:", str(e))
             return 0  # Default 4:3
 
@@ -927,7 +927,7 @@ class AspectManager:
                 print("[ERROR] Unknown aspect ratio:", aspect_ratio)
                 return False
 
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             print("[ERROR] Failed to set aspect ratio:", str(e))
             return False
 
@@ -939,7 +939,7 @@ class AspectManager:
                 AVSwitch().setAspectRatio(self.init_aspect)
             else:
                 print("[WARNING] No initial aspect ratio to restore")
-        except Exception as e:
+        except Exception as e:  # noqa: BLE001
             print("[ERROR] Failed to restore aspect ratio:", str(e))
 
 
@@ -966,7 +966,7 @@ def check_and_warn_dependencies(logger=None):
                 "Missing optional components: %s",
                 ", ".join(missing))
         return missing
-    except Exception as e:
+    except Exception as e:  # noqa: BLE001
         if logger:
             logger.error("Error checking dependencies: %s", str(e))
         return []
@@ -1021,7 +1021,7 @@ def has_serviceapp():
     try:
         return isdir(resolveFilename(
             SCOPE_PLUGINS, "SystemPlugins/ServiceApp"))
-    except Exception:
+    except Exception:  # noqa: BLE001
         return False
 
 
