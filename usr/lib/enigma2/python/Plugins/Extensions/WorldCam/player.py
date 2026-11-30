@@ -1,5 +1,4 @@
 #!/usr/bin/python
-# -*- coding: utf-8 -*-
 """
 #########################################################
 #                                                       #
@@ -403,24 +402,29 @@ class WorldCamPlayer(
 
     def _resolve_stream(self, url):
         """Worker thread: return (stream_url, error_message)"""
+        
+        def apply_wrapper(target_url, wrapper):
+            if wrapper == "streamlinksrv":
+                # StreamlinksRV requires a local HTTP proxy format
+                return f"http://127.0.0.1:8088/{target_url}"
+            return f"{wrapper}://{target_url}"
+
         if is_youtube_url(url):
             wrapper = config.plugins.WorldCam.youtube_wrapper.value
             if wrapper == "auto":
                 wrapper = "yt-dlp"
-            # Let the system wrapper handle YouTube (avoids 30s freezing)
-            return f"{wrapper}://{url}", None
+            return apply_wrapper(url, wrapper), None
 
         stream_url = self.scraper.get_stream_url(url)
         if not stream_url:
             return None, _("Could not extract video stream")
-
+            
         if is_youtube_url(stream_url):
             wrapper = config.plugins.WorldCam.youtube_wrapper.value
             if wrapper == "auto":
                 wrapper = "yt-dlp"
-            # Let the system wrapper handle the YouTube link
-            return f"{wrapper}://{stream_url}", None
-
+            return apply_wrapper(stream_url, wrapper), None
+            
         return stream_url, None
 
     def _stream_resolved(self, result, request_id, title):
