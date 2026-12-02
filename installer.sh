@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.0'
-changelog="Version 8.0: New Settings Menu (Image Auto-Detection, Wrapper Selection, Export Speed). Fixed YouTube 30s freeze, circular import error, and bouquet HTML entities. Added OpenPLi StreamlinksRV support. Auto-install Streamlink Skyline plugin."
+version='8.1'
+changelog="Version 8.1: Fix Player\nNew Settings Menu (Image Auto-Detection, Wrapper Selection, Export Speed). Fixed YouTube 30s freeze, circular import error, and bouquet HTML entities. Added OpenPLi StreamlinksRV support. Auto-install Streamlink Skyline plugin."
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

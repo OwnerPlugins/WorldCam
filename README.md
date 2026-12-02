@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/WorldCam">
-    <img src="https://img.shields.io/badge/Version-8.0-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-8.1-blue.svg" alt="Version">
   </a>
   <a href="https://www.enigma2.net">
     <img src="https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg" alt="Enigma2">
@@ -40,6 +40,9 @@ Completely rewritten and optimized since version **8.0**, the plugin now offers 
 </p>
 
 ---
+## 🚀 What's new in version 8.1
+- **Fixed Player stream:** Route StreamlinksRV through local proxy. Format StreamlinksRV URLs with its local HTTP proxy for direct and extracted YouTube links; retain scheme-based formatting for other wrappers.Thank's  Kernel.
+
 
 ## 🚀 What's new in version 8.0
 

@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
 ##############################################################################
 Generic Translation Management Script for Enigma2 Plugins
 Created by: Lululla
 Google Translate auto-translation for missing strings.
 Includes request throttling, HTTP 429 handling, retries and persistent cache.
+
+Usage (from the plugin folder):
+    python3 update_translations.py                      # catalogs only (CI-safe)
+    TRANSLATE_ONLINE=1 python3 update_translations.py   # also translates with Google
 ##############################################################################
 """
 
@@ -16,6 +19,8 @@ import json
 import hashlib
 import random
 import re
+import shutil
+import struct
 import subprocess
 import time
 from xml.etree import ElementTree as ET
@@ -37,16 +42,16 @@ if exists(init_file):
         with open(init_file, "r", encoding="utf-8") as f:
             content = f.read()
         match = re.search(
-            r"""^PluginLanguageDomain\s*=\s*["']([^"']+)["']""",
+            r"""^(?:PluginLanguageDomain|PLUGIN_DOMAIN)\s*=\s*["']([^"']+)["']""",
             content,
             re.MULTILINE,
         )
         if match:
             PLUGIN_NAME = match.group(1)
-            print("Detected PluginLanguageDomain = '{}'".format(PLUGIN_NAME))
+            print("Detected translation domain = '{}'".format(PLUGIN_NAME))
         else:
             print(
-                "__init__.py has no PluginLanguageDomain; using '{}'".format(PLUGIN_NAME))
+                "__init__.py has no PluginLanguageDomain/PLUGIN_DOMAIN; using '{}'".format(PLUGIN_NAME))
     except Exception as exc:
         print(
             "Warning reading __init__.py: {}; using '{}'".format(
@@ -80,6 +85,15 @@ HEADERS = {
     "Accept": "application/json,text/plain,*/*",
     "Accept-Language": "en-US,en;q=0.5",
 }
+
+
+def _have(tool):
+    """True if a GNU gettext tool is installed (on a receiver it usually is not)."""
+    return shutil.which(tool) is not None
+
+
+def _online_enabled():
+    return bool(environ.get("TRANSLATE_ONLINE", "").strip())
 
 
 # ============================================================
@@ -212,7 +226,7 @@ def _protect_placeholders(text):
     csharp_placeholders = {}
     protected = text
 
-    python_regex = re.compile(r"%\([a-zA-Z_][a-zA-Z0-9_]*\)[diouxXeEfFgGcrs]")
+    python_regex = re.compile(r"%\([a-zA-Z_][a-zA-Z0-9_]*\)[diouxXeEfFgGcrs]|%[0-9]*[diouxXeEfFgGcrs%]")
     matches = list(python_regex.finditer(protected))
     for index, match in enumerate(reversed(matches)):
         placeholder = match.group(0)
@@ -424,11 +438,11 @@ def _replace_po_field(lines, field_name, new_value):
     return lines[:index] + [prefix + encoded] + lines[end:]
 
 
-def _online_enabled():
-    """Online Google translation is opt-in (TRANSLATE_ONLINE=1). Off by default so CI only
-    maintains the .pot/.po/.mo catalogs: Google rate-limits data-center IPs (GitHub Actions)
-    with HTTP 429, so run the auto-translation locally where your own IP is not blocked."""
-    return bool(environ.get("TRANSLATE_ONLINE", "").strip())
+def _placeholders(text):
+    return sorted(re.findall(r"%\([a-zA-Z_][a-zA-Z0-9_]*\)[diouxXeEfFgGcrs]|%[-#0-9.]*[diouxXeEfFgGcrs%]|\{[^{}]*\}", text))
+                                                                                            
+                                                                                           
+                                                            
 
 
 def auto_translate_po_file(po_file, target_lang):
@@ -466,6 +480,10 @@ def auto_translate_po_file(po_file, target_lang):
             continue
 
         translated = translate_text(msgid, target_lang)
+        if translated and _placeholders(translated) != _placeholders(msgid):
+            # a lost or mangled %s/%d would crash the plugin at runtime: keep English
+            print("  [skipped, placeholders changed] {}...".format(msgid[:60]))
+            translated = None
         if translated and translated != msgid:
             lines = _replace_po_field(lines, "msgstr", translated)
             translated_count += 1
@@ -507,20 +525,20 @@ def clean_strings(strings):
     for value in strings:
         if not value:
             continue
-        value = value.strip()
-        if not value or value in seen:
+                             
+        if not value.strip() or value in seen:
             continue
-        if value in {
-            "{0}",
-            "{1}",
-            "{2}",
-            "{3}",
-            "{4}",
-            "{5}",
-            "{6}",
-            "{7}",
-            "{8}",
-                "{9}"}:
+        if value in {"{0}", "{1}", "{2}", "{3}", "{4}", "{5}", "{6}", "{7}", "{8}", "{9}"}:
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                  
+                       
             continue
         if re.match(r"^[0-9\s\W]+$", value):
             continue
@@ -556,7 +574,7 @@ def extract_python_strings():
     py_files = []
     for root_dir, _, files in walk(PLUGIN_DIR):
         # Do not scan generated locale/build/cache directories.
-        if any(part in root_dir.split("/")
+        if any(part in root_dir.replace("\\", "/").split("/")
                for part in (".git", "venv", "__pycache__")):
             continue
         for filename in files:
@@ -567,6 +585,9 @@ def extract_python_strings():
     if not py_files:
         print("No Python files found")
         return []
+
+    if not _have("xgettext"):
+        return _extract_python_strings_ast(py_files)
 
     temp_pot = join(PLUGIN_DIR, "temp_python.pot")
     cmd = [
@@ -605,6 +626,31 @@ def extract_python_strings():
         return []
 
 
+def _extract_python_strings_ast(py_files):
+    """Pure Python extraction (no xgettext): _("..."), N_("..."), ngettext("...", ...)."""
+    strings = []
+    for path in sorted(py_files):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                tree = ast.parse(f.read(), path)
+        except Exception as exc:
+            print("ERROR parsing {}: {}".format(path, exc))
+            continue
+        for node in ast.walk(tree):
+            if not isinstance(node, ast.Call) or not node.args:
+                continue
+            func = node.func
+            name = func.id if isinstance(func, ast.Name) else (func.attr if isinstance(func, ast.Attribute) else "")
+            if name not in ("_", "N_", "ngettext"):
+                continue
+            arg = node.args[0]
+            if isinstance(arg, ast.Constant) and isinstance(arg.value, str):
+                strings.append(arg.value)
+    result = clean_strings(strings)
+    print("Python (built-in extractor): found {} strings".format(len(result)))
+    return result
+
+
 # ============================================================
 # POT FILE GENERATION
 # ============================================================
@@ -632,7 +678,7 @@ def update_pot_file(xml_strings, py_strings):
             f.write(header + "\n\n")
         else:
             f.write("# {} translations\n".format(PLUGIN_NAME))
-            f.write("# Copyright (C) 2025 Lululla Team\n")
+            f.write("# Copyright (C) 2026 Lululla Team\n")
             f.write(
                 "# This file is distributed under the same license as the package.\n")
             f.write('msgid ""\nmsgstr ""\n')
@@ -673,8 +719,8 @@ else:
 def fix_po_file(po_file):
     """
     Validate a PO file without rewriting its contents.
-    The previous regex-based fixer could corrupt multiline strings and plurals.
-    GNU msgfmt is used for validation instead.
+                                                                               
+    GNU msgfmt is used for validation.
     """
     try:
         result = subprocess.run(
@@ -721,6 +767,62 @@ def create_template_po_file(po_file, lang_code):
         return False
 
 
+def _read_catalog(path):
+    """{msgid: msgstr} of a .po/.pot file (singular entries)."""
+    out = {}
+    with open(path, "r", encoding="utf-8") as f:
+        for entry in _parse_po_entries(f.read()):
+            msgid, _ = _read_po_field(entry, "msgid")
+            msgstr, _ = _read_po_field(entry, "msgstr")
+            if msgid is not None:
+                out[msgid] = msgstr or ""
+    return out
+
+
+def _merge_po_python(po_file, lang_code):
+    """Like msgmerge: the .po gets exactly the strings of the .pot, keeping its translations."""
+    old = _read_catalog(po_file)
+    pot = [k for k in _read_catalog(POT_FILE) if k]
+    with open(po_file, "w", encoding="utf-8") as f:
+        f.write("# {} translations\n".format(PLUGIN_NAME))
+        f.write('msgid ""\nmsgstr ""\n')
+        f.write('"Project-Id-Version: {}\\n"\n'.format(PLUGIN_NAME))
+        f.write('"Language: {}\\n"\n'.format(lang_code))
+        f.write('"MIME-Version: 1.0\\n"\n')
+        f.write('"Content-Type: text/plain; charset=UTF-8\\n"\n')
+        f.write('"Content-Transfer-Encoding: 8bit\\n"\n\n')
+        for msgid in pot:
+            f.write("msgid {}\nmsgstr {}\n\n".format(json.dumps(msgid, ensure_ascii=False),
+                                                     json.dumps(old.get(msgid, ""), ensure_ascii=False)))
+
+
+def _write_mo_python(po_file, mo_file):
+    """Like msgfmt: compiles a .po into a .mo (untranslated strings are left out)."""
+    cat = _read_catalog(po_file)
+    header = cat.pop("", "") or "Content-Type: text/plain; charset=UTF-8\n"
+    items = sorted([(k, v) for k, v in cat.items() if v] + [("", header)])
+    ids = b""
+    strs = b""
+    offsets = []
+    for k, v in items:
+        kb, vb = k.encode("utf-8"), v.encode("utf-8")
+        offsets.append((len(ids), len(kb), len(strs), len(vb)))
+        ids += kb + b"\0"
+        strs += vb + b"\0"
+    n = len(items)
+    keystart = 7 * 4 + 16 * n
+    valuestart = keystart + len(ids)
+    koffsets, voffsets = [], []
+    for o1, l1, o2, l2 in offsets:
+        koffsets += [l1, o1 + keystart]
+        voffsets += [l2, o2 + valuestart]
+    data = struct.pack("Iiiiiii", 0x950412de, 0, n, 7 * 4, 7 * 4 + n * 8, 0, 0)
+    data += struct.pack("%di" % len(koffsets), *koffsets)
+    data += struct.pack("%di" % len(voffsets), *voffsets)
+    with open(mo_file, "wb") as f:
+        f.write(data + ids + strs)
+
+
 def update_po_files():
     if not exists(POT_FILE):
         print("ERROR: POT file not found")
@@ -754,7 +856,10 @@ def update_po_files():
             continue
         po_file = join(lc_messages_dir, "{}.po".format(PLUGIN_NAME))
 
-        if exists(po_file):
+        if exists(po_file) and not _have("msgmerge"):
+            print("Updating: {} (built-in merge)".format(lang_code))
+            _merge_po_python(po_file, lang_code)
+        elif exists(po_file):
             print("Updating: {}".format(lang_code))
             cmd = [
                 "msgmerge",
@@ -780,11 +885,16 @@ def update_po_files():
                     "ERROR running msgmerge for {}: {}".format(
                         lang_code, exc))
                 continue
+        elif not _have("msginit"):
+            print("Creating new: {}".format(lang_code))
+            if not create_template_po_file(po_file, lang_code):
+                continue
         else:
             print("Creating new: {}".format(lang_code))
             lang_locale = lang_code.replace("_", "-")
             cmd = [
                 "msginit",
+                "--no-translator",
                 "--no-wrap",
                 "-i",
                 POT_FILE,
@@ -823,6 +933,14 @@ def compile_mo_files():
         if not exists(po_file):
             continue
 
+        if not _have("msgfmt"):
+            try:
+                _write_mo_python(po_file, mo_file)
+                print("✓ Compiled (built-in): {}/LC_MESSAGES/{}.mo".format(lang_code, PLUGIN_NAME))
+            except Exception as exc:
+                print("✗ ERROR compiling {}: {}".format(lang_code, exc))
+            continue
+
         try:
             result = subprocess.run(
                 ["msgfmt", "--check", "-o", mo_file, po_file],
@@ -850,9 +968,12 @@ def main():
     print("UPDATING TRANSLATIONS: {}".format(PLUGIN_NAME))
     print("Mode: {}".format("ONLINE (Google auto-translate)" if _online_enabled()
                             else "OFFLINE (catalogs only; set TRANSLATE_ONLINE=1 to translate)"))
+    print("Tools: {}".format("GNU gettext" if all(_have(t) for t in ("xgettext", "msgmerge", "msgfmt"))
+                             else "built-in Python (GNU gettext not found)"))
     print("=" * 60)
 
     load_cache_from_disk()
+    total = 0
 
     try:
         xml_strings = extract_xml_strings()
@@ -874,8 +995,8 @@ def main():
         save_cache_to_disk()
 
     print("\n" + "=" * 60)
-    print("COMPLETED: {} strings in the catalog".format(
-        total if "total" in locals() else 0))
+    print("COMPLETED: {} strings in the catalog".format(total))
+                                             
     print("Languages configured: {}".format(len(STANDARD_LANGUAGES)))
     print("Translation cache: {} hits / {} misses".format(_cache_hits, _cache_misses))
     print("=" * 60)

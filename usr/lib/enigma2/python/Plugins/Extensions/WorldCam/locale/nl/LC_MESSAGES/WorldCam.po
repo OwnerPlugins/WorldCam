@@ -85,8 +85,8 @@ msgstr "Exporteren... Een ogenblik geduld"
 msgid "Favorites"
 msgstr "Favorieten"
 
-msgid "Install it with:\nopkg install python3-yt-dlp"
-msgstr "Installeer het met:\nopkg installeer python3-yt-dlp"
+msgid "Image Type"
+msgstr "Afbeeldingstype"
 
 msgid "Language changed to %s"
 msgstr "Taal gewijzigd in %s"
@@ -151,8 +151,8 @@ msgstr "Verwijderen uit favorieten"
 msgid "Removed from favorites"
 msgstr "Verwijderd uit favorieten"
 
-msgid "Resolving YouTube stream..."
-msgstr "Kan YouTube-stream niet extraheren"
+msgid "Save"
+msgstr "Redden"
 
 msgid "Select"
 msgstr "Selecteer"

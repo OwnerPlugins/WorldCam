@@ -85,8 +85,8 @@ msgstr "Εξαγωγή... Περιμένετε"
 msgid "Favorites"
 msgstr "Αγαπημένα"
 
-msgid "Install it with:\nopkg install python3-yt-dlp"
-msgstr "Εγκαταστήστε το με:\nopkg install python3-yt-dlp"
+msgid "Image Type"
+msgstr "Τύπος εικόνας"
 
 msgid "Language changed to %s"
 msgstr "Η γλώσσα άλλαξε σε %s"
@@ -151,8 +151,8 @@ msgstr "Αφαίρεση από τα αγαπημένα"
 msgid "Removed from favorites"
 msgstr "Αφαιρέθηκε από τα αγαπημένα"
 
-msgid "Resolving YouTube stream..."
-msgstr "Δεν ήταν δυνατή η εξαγωγή της ροής βίντεο"
+msgid "Save"
+msgstr "Εκτός"
 
 msgid "Select"
 msgstr "Επιλογή"

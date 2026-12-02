@@ -85,8 +85,8 @@ msgstr "Probíhá export... Čekejte prosím"
 msgid "Favorites"
 msgstr "Oblíbené"
 
-msgid "Install it with:\nopkg install python3-yt-dlp"
-msgstr "Nainstalujte jej pomocí: \nopkg install python3-yt-dlp"
+msgid "Image Type"
+msgstr "Typ obrázku"
 
 msgid "Language changed to %s"
 msgstr "Jazyk změněn na %s"
@@ -151,8 +151,8 @@ msgstr "Odebrat z oblíbených"
 msgid "Removed from favorites"
 msgstr "Odebráno z oblíbených"
 
-msgid "Resolving YouTube stream..."
-msgstr "Nelze extrahovat video stream"
+msgid "Save"
+msgstr "Uložit"
 
 msgid "Select"
 msgstr "Vybrat"

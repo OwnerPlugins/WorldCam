@@ -70,7 +70,7 @@ msgstr ""
 msgid "Export failed"
 msgstr ""
 
-msgid "Export failed:"
+msgid "Export failed: "
 msgstr ""
 
 msgid "Export workers"
@@ -85,13 +85,13 @@ msgstr ""
 msgid "Favorites"
 msgstr ""
 
-msgid "Install it with:\nopkg install python3-yt-dlp"
+msgid "Image Type"
 msgstr ""
 
 msgid "Language changed to %s"
 msgstr ""
 
-msgid "Like this plugin?\nBuy me a coffee by scanning QR code.\nYour support keeps development alive!"
+msgid "Like this plugin?\nBuy me a coffee by scanning QR code.\nYour support keeps development alive!\n"
 msgstr ""
 
 msgid "Live webcams from around the world"
@@ -151,7 +151,7 @@ msgstr ""
 msgid "Removed from favorites"
 msgstr ""
 
-msgid "Resolving YouTube stream..."
+msgid "Save"
 msgstr ""
 
 msgid "Select"
@@ -208,18 +208,18 @@ msgstr ""
 msgid "WorldCam Settings"
 msgstr ""
 
-msgid "WorldCam v%s\n\nLive webcam viewer featuring global locations\n\nDeveloped by Lululla"
+msgid "WorldCam v{}"
 msgstr ""
 
-msgid "WorldCam v{}"
+msgid "WorldCam v%s\n\nLive webcam viewer featuring global locations\n\nDeveloped by Lululla"
 msgstr ""
 
 msgid "You are already running the latest version: {}"
 msgstr ""
 
-msgid "YouTube wrapper"
+msgid "Your Favorites"
 msgstr ""
 
-msgid "Your Favorites"
+msgid "YouTube wrapper"
 msgstr ""
 

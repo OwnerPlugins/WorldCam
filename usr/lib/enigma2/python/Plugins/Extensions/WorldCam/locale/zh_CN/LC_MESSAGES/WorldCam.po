@@ -85,8 +85,8 @@ msgstr "正在导出...请稍候"
 msgid "Favorites"
 msgstr "收藏夹"
 
-msgid "Install it with:\nopkg install python3-yt-dlp"
-msgstr "安装它：\nopkg install python3-yt-dlp"
+msgid "Image Type"
+msgstr "图片类型"
 
 msgid "Language changed to %s"
 msgstr "语言更改为 %s"
@@ -151,8 +151,8 @@ msgstr "从收藏夹中删除"
 msgid "Removed from favorites"
 msgstr "已从收藏夹中删除"
 
-msgid "Resolving YouTube stream..."
-msgstr "无法提取 YouTube 流"
+msgid "Save"
+msgstr "节省"
 
 msgid "Select"
 msgstr "选择"
