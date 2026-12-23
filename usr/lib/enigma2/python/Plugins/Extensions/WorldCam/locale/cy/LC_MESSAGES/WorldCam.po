@@ -194,8 +194,12 @@ msgstr "Dim gwe-gamerâu dilys yn y rhestr chwarae"
 msgid "No webcams to export"
 msgstr "Dim ffefrynnau i'w hallforio"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Iawn = Gwybodaeth | CH-/CH+ = Blaenorol/Nesaf | GLAS = Ffav | CHWARAE/SEIBIANT = Toglo | STOPIO = Stop | YMADAEL = Gadael | gan Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Iawn = Gwybodaeth | CH-/CH+ = Blaenorol/Nesaf | GLAS = Ffav | "
+"CHWARAE/SEIBIANT = Toglo | STOPIO = Stop | YMADAEL = Gadael | gan Lululla"
 
 msgid "Play"
 msgstr "Chwarae"
@@ -255,8 +259,12 @@ msgstr "Gosodiadau"
 msgid "Settings functionality coming soon!"
 msgstr "Swyddogaeth gosodiadau yn dod yn fuan!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Mae cofnodion SkylineWebcams yn chwarae o'r tusw yn unig gyda'r ategyn lapio streamlink (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Mae cofnodion SkylineWebcams yn chwarae o'r tusw yn unig gyda'r ategyn lapio"
+" streamlink (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Rydych chi eisoes yn rhedeg y fersiwn diweddaraf: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Mae cofnodion YouTube yn chwarae o'r tusw yn unig gyda'r ategyn lapio yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Mae cofnodion YouTube yn chwarae o'r tusw yn unig gyda'r ategyn lapio yt-dlp"
+" (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Eich Ffefrynnau"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Ffefrynnau allforio yn llwyddiannus! Ailgychwyn Enigma2 i'w gweld."

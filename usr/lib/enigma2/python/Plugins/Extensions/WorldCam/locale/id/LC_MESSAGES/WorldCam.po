@@ -161,8 +161,12 @@ msgstr "Tidak ada webcam yang valid dalam daftar putar"
 msgid "No webcams to export"
 msgstr "Tidak ada favorit untuk diekspor"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Oke = Info | CH-/CH+ = Sebelumnya/Berikutnya | BIRU = Favorit | MAINKAN/JEDA = Beralih | BERHENTI = Berhenti | KELUAR = Keluar | oleh Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Oke = Info | CH-/CH+ = Sebelumnya/Berikutnya | BIRU = Favorit | MAINKAN/JEDA"
+" = Beralih | BERHENTI = Berhenti | KELUAR = Keluar | oleh Lululla"
 
 msgid "Play"
 msgstr "Bermain"
@@ -205,8 +209,13 @@ msgid "Skyline wrapper"
 msgstr "Pembungkus cakrawala"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Entri SkylineWebcams diputar dari buket hanya dengan plugin streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"Entri SkylineWebcams diputar dari buket hanya dengan plugin streamlink "
+"wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -278,11 +287,33 @@ msgstr "pembungkus YouTube"
 msgid "Your Favorites"
 msgstr "Favorit Anda"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "Fungsi pengaturan segera hadir!"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "Entri YouTube diputar dari buket hanya dengan plugin pembungkus yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "Entri YouTube diputar dari buket hanya dengan plugin pembungkus yt-dlp "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- Daftar putar YouTube lokal"

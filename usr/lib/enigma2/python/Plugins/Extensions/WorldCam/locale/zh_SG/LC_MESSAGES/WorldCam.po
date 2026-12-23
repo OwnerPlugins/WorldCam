@@ -194,7 +194,9 @@ msgstr "播放列表中没有有效的网络摄像头"
 msgid "No webcams to export"
 msgstr "没有可导出的收藏夹"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
 msgstr "确定=信息| CH-/CH+ = 上一个/下一个 |蓝色 = 最爱 |播放/暂停=切换|停止=停止|退出=退出|通过卢卢拉"
 
 msgid "Play"
@@ -255,8 +257,12 @@ msgstr "设置"
 msgid "Settings functionality coming soon!"
 msgstr "设置功能即将推出！"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams 条目仅通过 Streamlink 包装器插件 (enigma2-plugin-extensions-streamlinkwrapper) 从花束中播放。"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams 条目仅通过 Streamlink 包装器插件 (enigma2-plugin-extensions-"
+"streamlinkwrapper) 从花束中播放。"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +301,32 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "您已经在运行最新版本：{}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube 条目只能通过 yt-dlp 包装器插件 (enigma2-plugin-extensions-ytdlpwrapper) 从花束中播放。"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube 条目只能通过 yt-dlp 包装器插件 (enigma2-plugin-extensions-ytdlpwrapper) 从花束中播放。"
 
 msgid "Your Favorites"
 msgstr "您的最爱"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "New search"
+msgstr "新搜索"
+
+msgid "Search: %s"
+msgstr "搜索：%s"
+
+msgid "No results for: %s"
+msgstr "没有结果：%s"
+
+msgid "Search webcams, countries, categories"
+msgstr "搜索摄像头、城市、国家、类别"
+
+msgid "No webcams found"
+msgstr "未找到摄像头"
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "收藏夹导出成功！重新启动 Enigma2 即可看到它们。"

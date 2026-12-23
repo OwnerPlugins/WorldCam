@@ -194,8 +194,12 @@ msgstr "Երգացանկում վավեր վեբ-տեսախցիկներ չկան
 msgid "No webcams to export"
 msgstr "Արտահանման ֆավորիտներ չկան"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Լավ = Տեղեկություն | CH-/CH+ = Նախորդ/Հաջորդ | BLUE = Fav | ԽԱՂԱՑՈՒՄ/ԴԱԴԱՐ = Փոխարկել | STOP = Stop | ԵԼՔ = Ելք | Լուլուլլայի կողմից"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Լավ = Տեղեկություն | CH-/CH+ = Նախորդ/Հաջորդ | BLUE = Fav | ԽԱՂԱՑՈՒՄ/ԴԱԴԱՐ ="
+" Փոխարկել | STOP = Stop | ԵԼՔ = Ելք | Լուլուլլայի կողմից"
 
 msgid "Play"
 msgstr "Խաղալ"
@@ -255,8 +259,12 @@ msgstr "Կարգավորումներ"
 msgid "Settings functionality coming soon!"
 msgstr "Կարգավորումների ֆունկցիոնալությունը շուտով:"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams գրառումները նվագարկվում են ծաղկեփնջից միայն streamlink wrapper plugin-ով (enigma2-plugin-extensions-streamlinkwrapper):"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams գրառումները նվագարկվում են ծաղկեփնջից միայն streamlink "
+"wrapper plugin-ով (enigma2-plugin-extensions-streamlinkwrapper):"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Դուք արդեն աշխատում եք վերջին տարբերակը՝ {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube-ի գրառումները նվագարկվում են ծաղկեփնջից միայն yt-dlp wrapper փլագինով (enigma2-plugin-extensions-ytdlpwrapper):"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ի գրառումները նվագարկվում են ծաղկեփնջից միայն yt-dlp wrapper "
+"փլագինով (enigma2-plugin-extensions-ytdlpwrapper):"
 
 msgid "Your Favorites"
 msgstr "Ձեր ընտրյալները"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Ընտրյալները հաջողությամբ արտահանվեցին: Վերագործարկեք Enigma2-ը՝ դրանք տեսնելու համար:"
+#~ msgstr ""
+#~ "Ընտրյալները հաջողությամբ արտահանվեցին: Վերագործարկեք Enigma2-ը՝ դրանք "
+#~ "տեսնելու համար:"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube-ի նվագարկման սխալ"

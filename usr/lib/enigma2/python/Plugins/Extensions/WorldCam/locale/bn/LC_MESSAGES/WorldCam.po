@@ -161,8 +161,12 @@ msgstr "প্লেলিস্টে কোনো বৈধ ওয়েবক
 msgid "No webcams to export"
 msgstr "রপ্তানি করার জন্য কোন পছন্দসই নেই"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ঠিক আছে = তথ্য | CH-/CH+ = পূর্ববর্তী/পরবর্তী | নীল = প্রিয় | প্লে/পজ = টগল করুন | STOP = থামুন | EXIT = প্রস্থান | লুলুল্লা দ্বারা"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ঠিক আছে = তথ্য | CH-/CH+ = পূর্ববর্তী/পরবর্তী | নীল = প্রিয় | প্লে/পজ = টগল"
+" করুন | STOP = থামুন | EXIT = প্রস্থান | লুলুল্লা দ্বারা"
 
 msgid "Play"
 msgstr "খেলা"
@@ -205,8 +209,13 @@ msgid "Skyline wrapper"
 msgstr "স্কাইলাইন মোড়ক"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams এন্ট্রিগুলি শুধুমাত্র স্ট্রীমলিংক র‍্যাপার প্লাগইন (enigma2-plugin-extensions-streamlinkwrapper) দিয়ে তোড়া থেকে চালানো হয়।"
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams এন্ট্রিগুলি শুধুমাত্র স্ট্রীমলিংক র‍্যাপার প্লাগইন "
+"(enigma2-plugin-extensions-streamlinkwrapper) দিয়ে তোড়া থেকে চালানো হয়।"
 
 #, fuzzy
 msgid "Stream not available"
@@ -278,11 +287,33 @@ msgstr "ইউটিউব মোড়ক"
 msgid "Your Favorites"
 msgstr "আপনার প্রিয়"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "সেটিংস কার্যকারিতা শীঘ্রই আসছে!"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "ইউটিউব এন্ট্রিগুলি তোড়া থেকে শুধুমাত্র yt-dlp র‍্যাপার প্লাগইন (enigma2-plugin-extensions-ytdlpwrapper) দিয়ে চালানো হয়৷"
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "ইউটিউব এন্ট্রিগুলি তোড়া থেকে শুধুমাত্র yt-dlp র‍্যাপার প্লাগইন "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper) দিয়ে চালানো হয়৷"
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- স্থানীয় ইউটিউব প্লেলিস্ট"

@@ -194,8 +194,12 @@ msgstr "Ойнотмо тизмеде жарактуу веб-камера жо�
 msgid "No webcams to export"
 msgstr "Экспорттоо үчүн сүйүктүүлөр жок"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Маалымат | CH-/CH+ = Мурунку/Кийинки | BLUE = Fav | ОЙНОО/ТЫНЫТТЫРУ = Которуу | STOP = Stop | EXIT = Чыгуу | Лулулла"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Маалымат | CH-/CH+ = Мурунку/Кийинки | BLUE = Fav | ОЙНОО/ТЫНЫТТЫРУ = "
+"Которуу | STOP = Stop | EXIT = Чыгуу | Лулулла"
 
 msgid "Play"
 msgstr ""
@@ -255,8 +259,12 @@ msgstr "Орнотуулар"
 msgid "Settings functionality coming soon!"
 msgstr "Жөндөөлөр функциясы жакында келет!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams жазуулары букеттен streamlink wrapper плагини (enigma2-plugin-extensions-streamlinkwrapper) менен гана ойнойт."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams жазуулары букеттен streamlink wrapper плагини "
+"(enigma2-plugin-extensions-streamlinkwrapper) менен гана ойнойт."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Сиз мурунтан эле акыркы версиясын иштетип жатасыз: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube жазуулары букеттен yt-dlp орогуч плагини (enigma2-plugin-extensions-ytdlpwrapper) менен гана ойнотулат."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube жазуулары букеттен yt-dlp орогуч плагини (enigma2-plugin-extensions-"
+"ytdlpwrapper) менен гана ойнотулат."
 
 msgid "Your Favorites"
 msgstr "Favorites"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Сүйүктүүлөр ийгиликтүү экспорттолду! Аларды көрүү үчүн Enigma2ди өчүрүп күйгүзүңүз."
+#~ msgstr ""
+#~ "Сүйүктүүлөр ийгиликтүү экспорттолду! Аларды көрүү үчүн Enigma2ди өчүрүп "
+#~ "күйгүзүңүз."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ойнотуу катасы"

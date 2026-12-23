@@ -194,8 +194,12 @@ msgstr "Плейлистта дөрес веб-камералар юк"
 msgid "No webcams to export"
 msgstr "Экспортка фаворитлар юк"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Ярар = Мәгълүмат | CH- / CH + = Алдагы / Киләсе | Зәңгәр = Фав | УЙНА / ПАУС = Күчерү | STOP = Тукта | Чыгып китү = чыгу | Лулулла"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Ярар = Мәгълүмат | CH- / CH + = Алдагы / Киләсе | Зәңгәр = Фав | УЙНА / ПАУС"
+" = Күчерү | STOP = Тукта | Чыгып китү = чыгу | Лулулла"
 
 msgid "Play"
 msgstr "Уйна"
@@ -255,8 +259,12 @@ msgstr "Көйләүләр"
 msgid "Settings functionality coming soon!"
 msgstr "Тиздән көйләү функциясе!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams язмалары чәчәк бәйләменнән плагин (enigma2-plugin-extensions-streamlinkwrapper) белән уйный."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams язмалары чәчәк бәйләменнән плагин (enigma2-plugin-extensions-"
+"streamlinkwrapper) белән уйный."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr "WorldCam v {}"
 msgid "You are already running the latest version: {}"
 msgstr "Сез инде соңгы версияне эшлисез: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube язмалары букеттан yt-dlp төрү плагины белән генә уйный (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube язмалары букеттан yt-dlp төрү плагины белән генә уйный "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Сезнең яратканнарыгыз"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Фаворитлар уңышлы экспортланды! Аларны күрү өчен Enigma2-ны яңадан эшләтеп җибәрегез."
+#~ msgstr ""
+#~ "Фаворитлар уңышлы экспортланды! Аларны күрү өчен Enigma2-ны яңадан эшләтеп "
+#~ "җибәрегез."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube уйнау хата"

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/WorldCam">
-    <img src="https://img.shields.io/badge/Version-8.1-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-8.2-blue.svg" alt="Version">
   </a>
   <a href="https://www.enigma2.net">
     <img src="https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg" alt="Enigma2">
@@ -40,6 +40,17 @@ Completely rewritten and optimized since version **8.0**, the plugin now offers 
 </p>
 
 ---
+## 🚀 What's new in version 8.2
+
+🔍 **Global search (Green button)**
+From the main menu press **Green** and type a name: WorldCam searches all the SkylineWebcams cams (about 8,000, from the site sitemap, cached for 24 hours) by **cam name, city, region and country**, plus continents, countries, categories, Top Webcams and your favorites.
+
+🌍 **"From the Web" category by continents and countries**
+Categories with sub-sections (e.g. *From the Web → Europe → Italy*) now show the sections first (▶) and then the webcams, at any depth.
+
+🗣️ **Language**
+The system language is now read from Enigma2 directly (the plugin no longer falls back to English on some images). New strings translated.
+
 ## 🚀 What's new in version 8.1
 - **Fixed Player stream:** Route StreamlinksRV through local proxy. Format StreamlinksRV URLs with its local HTTP proxy for direct and extracted YouTube links; retain scheme-based formatting for other wrappers.Thank's  Kernel.
 

@@ -194,8 +194,12 @@ msgstr "ධාවන ලැයිස්තුවේ වලංගු වෙබ්
 msgid "No webcams to export"
 msgstr "අපනයනය කිරීමට ප්‍රියතමයන් නැත"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK=තොරතුරු | CH-/CH+ = පෙර/ඊළඟ | BLUE = කැමති | PLAY/PAUSE = ටොගල් | STOP = නවත්වනවා | EXIT = පිටවීම | ලුලුල්ලා විසිනි"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK=තොරතුරු | CH-/CH+ = පෙර/ඊළඟ | BLUE = කැමති | PLAY/PAUSE = ටොගල් | STOP = "
+"නවත්වනවා | EXIT = පිටවීම | ලුලුල්ලා විසිනි"
 
 msgid "Play"
 msgstr "සෙල්ලම් කරන්න"
@@ -255,8 +259,12 @@ msgstr "සැකසීම්"
 msgid "Settings functionality coming soon!"
 msgstr "සැකසීම් ක්‍රියාකාරිත්වය ඉක්මනින් පැමිණේ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams ප්‍රවේශයන් මල් කළඹෙන් වාදනය වන්නේ streamlink wrapper ප්ලගිනය (enigma2-plugin-extensions-streamlinkwrapper) සමඟ පමණි."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams ප්‍රවේශයන් මල් කළඹෙන් වාදනය වන්නේ streamlink wrapper ප්ලගිනය "
+"(enigma2-plugin-extensions-streamlinkwrapper) සමඟ පමණි."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,37 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "ඔබ දැනටමත් නවතම අනුවාදය ධාවනය කරයි: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube ඇතුළත් කිරීම් මල් කළඹෙන් වාදනය වන්නේ yt-dlp wrapper ප්ලගිනය (enigma2-plugin-extensions-ytdlpwrapper) සමඟ පමණි."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ඇතුළත් කිරීම් මල් කළඹෙන් වාදනය වන්නේ yt-dlp wrapper ප්ලගිනය "
+"(enigma2-plugin-extensions-ytdlpwrapper) සමඟ පමණි."
 
 msgid "Your Favorites"
 msgstr "ඔබේ ප්රියතම"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ප්‍රියතමයන් සාර්ථකව අපනයනය කරන ලදී! ඒවා බැලීමට Enigma2 නැවත ආරම්භ කරන්න."
+#~ msgstr ""
+#~ "ප්‍රියතමයන් සාර්ථකව අපනයනය කරන ලදී! ඒවා බැලීමට Enigma2 නැවත ආරම්භ කරන්න."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube පසුධාවන දෝෂයකි"

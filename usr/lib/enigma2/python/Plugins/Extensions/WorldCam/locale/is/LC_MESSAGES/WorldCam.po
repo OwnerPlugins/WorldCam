@@ -194,8 +194,12 @@ msgstr "Engar gildar vefmyndavélar á lagalista"
 msgid "No webcams to export"
 msgstr "Engir eftirlæti til að flytja út"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Upplýsingar | CH-/CH+ = Fyrri/Næsta | BLÁR = Uppáhald | PLAY/PAUSE = Skipta | STOPPA = Stöðva | EXIT = Hætta | eftir Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Upplýsingar | CH-/CH+ = Fyrri/Næsta | BLÁR = Uppáhald | PLAY/PAUSE = "
+"Skipta | STOPPA = Stöðva | EXIT = Hætta | eftir Lululla"
 
 msgid "Play"
 msgstr "Spila"
@@ -255,8 +259,12 @@ msgstr "Stillingar"
 msgid "Settings functionality coming soon!"
 msgstr "Stillingavirkni kemur fljótlega!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams færslur spila úr vöndnum aðeins með streamlink wrapper viðbótinni (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams færslur spila úr vöndnum aðeins með streamlink wrapper "
+"viðbótinni (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Þú ert nú þegar að keyra nýjustu útgáfuna: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube færslur spila aðeins úr vöndnum með yt-dlp umbúðir viðbótinni (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube færslur spila aðeins úr vöndnum með yt-dlp umbúðir viðbótinni "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Uppáhaldið þitt"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Eftirlæti flutt út! Endurræstu Enigma2 til að sjá þá."

@@ -194,8 +194,12 @@ msgstr "ਪਲੇਲਿਸਟ ਵਿੱਚ ਕੋਈ ਵੈਧ ਵੈਬਕੈ�
 msgid "No webcams to export"
 msgstr "ਨਿਰਯਾਤ ਕਰਨ ਲਈ ਕੋਈ ਮਨਪਸੰਦ ਨਹੀਂ"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ਠੀਕ = ਜਾਣਕਾਰੀ | CH-/CH+ = ਪਿਛਲਾ/ਅਗਲਾ | ਨੀਲਾ = ਪਸੰਦ | PLAY/PAUSE = ਟੌਗਲ | STOP = ਰੁਕੋ | EXIT = ਨਿਕਾਸ | Lululla ਦੁਆਰਾ"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ਠੀਕ = ਜਾਣਕਾਰੀ | CH-/CH+ = ਪਿਛਲਾ/ਅਗਲਾ | ਨੀਲਾ = ਪਸੰਦ | PLAY/PAUSE = ਟੌਗਲ | "
+"STOP = ਰੁਕੋ | EXIT = ਨਿਕਾਸ | Lululla ਦੁਆਰਾ"
 
 msgid "Play"
 msgstr "ਖੇਡੋ"
@@ -255,8 +259,12 @@ msgstr "ਸੈਟਿੰਗਾਂ"
 msgid "Settings functionality coming soon!"
 msgstr "ਸੈਟਿੰਗਾਂ ਦੀ ਕਾਰਜਕੁਸ਼ਲਤਾ ਜਲਦੀ ਆ ਰਹੀ ਹੈ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams ਐਂਟਰੀਆਂ ਗੁਲਦਸਤੇ ਤੋਂ ਸਿਰਫ਼ ਸਟ੍ਰੀਮਲਿੰਕ ਰੈਪਰ ਪਲੱਗਇਨ (enigma2-plugin-extensions-streamlinkwrapper) ਨਾਲ ਚਲਦੀਆਂ ਹਨ।"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams ਐਂਟਰੀਆਂ ਗੁਲਦਸਤੇ ਤੋਂ ਸਿਰਫ਼ ਸਟ੍ਰੀਮਲਿੰਕ ਰੈਪਰ ਪਲੱਗਇਨ "
+"(enigma2-plugin-extensions-streamlinkwrapper) ਨਾਲ ਚਲਦੀਆਂ ਹਨ।"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr "ਵਰਲਡਕੈਮ v{}"
 msgid "You are already running the latest version: {}"
 msgstr "ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ ਨਵੀਨਤਮ ਸੰਸਕਰਣ ਚਲਾ ਰਹੇ ਹੋ: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube ਐਂਟਰੀਆਂ ਗੁਲਦਸਤੇ ਤੋਂ ਸਿਰਫ਼ yt-dlp ਰੈਪਰ ਪਲੱਗਇਨ (enigma2-plugin-extensions-ytdlpwrapper) ਨਾਲ ਚਲਦੀਆਂ ਹਨ।"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ਐਂਟਰੀਆਂ ਗੁਲਦਸਤੇ ਤੋਂ ਸਿਰਫ਼ yt-dlp ਰੈਪਰ ਪਲੱਗਇਨ (enigma2-plugin-"
+"extensions-ytdlpwrapper) ਨਾਲ ਚਲਦੀਆਂ ਹਨ।"
 
 msgid "Your Favorites"
 msgstr "ਤੁਹਾਡੇ ਮਨਪਸੰਦ"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ਮਨਪਸੰਦ ਨੂੰ ਸਫਲਤਾਪੂਰਵਕ ਨਿਰਯਾਤ ਕੀਤਾ ਗਿਆ! ਉਹਨਾਂ ਨੂੰ ਦੇਖਣ ਲਈ Enigma2 ਨੂੰ ਰੀਸਟਾਰਟ ਕਰੋ।"
+#~ msgstr ""
+#~ "ਮਨਪਸੰਦ ਨੂੰ ਸਫਲਤਾਪੂਰਵਕ ਨਿਰਯਾਤ ਕੀਤਾ ਗਿਆ! ਉਹਨਾਂ ਨੂੰ ਦੇਖਣ ਲਈ Enigma2 ਨੂੰ ਰੀਸਟਾਰਟ"
+#~ " ਕਰੋ।"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ਪਲੇਬੈਕ ਅਸ਼ੁੱਧੀ"

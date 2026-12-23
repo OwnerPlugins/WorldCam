@@ -195,8 +195,12 @@ msgstr "Нема важећих веб камера на листи за реп�
 msgid "No webcams to export"
 msgstr "Нема фаворита за извоз"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ОК = Инфо | ЦХ-/ЦХ+ = Претходно/Следеће | ПЛАВА = Омиљена | ПЛАИ/ПАУСЕ = Укључи | СТОП = Стоп | ИЗЛАЗ = Излаз | би Лулулла"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ОК = Инфо | ЦХ-/ЦХ+ = Претходно/Следеће | ПЛАВА = Омиљена | ПЛАИ/ПАУСЕ = "
+"Укључи | СТОП = Стоп | ИЗЛАЗ = Излаз | би Лулулла"
 
 msgid "Play"
 msgstr "Играј"
@@ -256,8 +260,12 @@ msgstr "Подешавања"
 msgid "Settings functionality coming soon!"
 msgstr "Функционалност подешавања ускоро!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "СкилинеВебцамс уноси се репродукују из букета само са стреамлинк враппер додатком (енигма2-плугин-ектенсионс-стреамлинквраппер)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"СкилинеВебцамс уноси се репродукују из букета само са стреамлинк враппер "
+"додатком (енигма2-плугин-ектенсионс-стреамлинквраппер)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -296,14 +304,37 @@ msgstr "ВорлдЦам в{}"
 msgid "You are already running the latest version: {}"
 msgstr "Већ користите најновију верзију: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "ИоуТубе уноси се репродукују из букета само помоћу додатка за омотавање ит-длп (енигма2-плугин-ектенсионс-итдлпвраппер)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"ИоуТубе уноси се репродукују из букета само помоћу додатка за омотавање ит-"
+"длп (енигма2-плугин-ектенсионс-итдлпвраппер)."
 
 msgid "Your Favorites"
 msgstr "Ваши фаворити"
 
+msgid "Search"
+msgstr "Претрага"
+
+msgid "New search"
+msgstr "Нова претрага"
+
+msgid "Search: %s"
+msgstr "Претрага: %s"
+
+msgid "No results for: %s"
+msgstr "Нема резултата за: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Претражи веб камере, градове, земље, категорије"
+
+msgid "No webcams found"
+msgstr "Нису пронађене веб камере"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Фаворити су успешно извезени! Поново покрените Енигма2 да бисте их видели."
+#~ msgstr ""
+#~ "Фаворити су успешно извезени! Поново покрените Енигма2 да бисте их видели."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "Грешка при репродукцији на ИоуТубе-у"

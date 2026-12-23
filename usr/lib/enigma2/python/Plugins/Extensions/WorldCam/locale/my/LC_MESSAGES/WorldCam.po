@@ -194,8 +194,12 @@ msgstr "အစီအစဉ်တွင် တရားဝင် ဝဘ်ကင�
 msgid "No webcams to export"
 msgstr "တင်ပို့ရန် စိတ်ကြိုက်များမရှိပါ။"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = အချက်အလက် | CH-/CH+ = Prev/Next | အပြာ = Fav | PLAY/PAUSE = ပြောင်းရန် | STOP = ရပ်ရန် | EXIT = ထွက်ရန် | Lululla မှ"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = အချက်အလက် | CH-/CH+ = Prev/Next | အပြာ = Fav | PLAY/PAUSE = ပြောင်းရန် "
+"| STOP = ရပ်ရန် | EXIT = ထွက်ရန် | Lululla မှ"
 
 msgid "Play"
 msgstr "ကစားပါ။"
@@ -255,8 +259,12 @@ msgstr "ဆက်တင်များ"
 msgid "Settings functionality coming soon!"
 msgstr "ဆက်တင်များ လုပ်ဆောင်ချက်ကို မကြာမီလာမည်"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams ထည့်သွင်းမှုများကို streamlink wrapper ပလပ်အင် (enigma2-plugin-extensions-streamlinkwrapper) ဖြင့်သာ ပန်းစည်းမှ ကစားပါသည်။"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams ထည့်သွင်းမှုများကို streamlink wrapper ပလပ်အင် "
+"(enigma2-plugin-extensions-streamlinkwrapper) ဖြင့်သာ ပန်းစည်းမှ ကစားပါသည်။"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "သင်သည် နောက်ဆုံးဗားရှင်းကို အသုံးပြုနေပြီဖြစ်သည်- {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube ထည့်သွင်းမှုများကို yt-dlp wrapper ပလပ်အင် (enigma2-plugin-extensions-ytdlpwrapper) ဖြင့်သာ ပန်းစည်းမှဖွင့်သည်။"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ထည့်သွင်းမှုများကို yt-dlp wrapper ပလပ်အင် (enigma2-plugin-"
+"extensions-ytdlpwrapper) ဖြင့်သာ ပန်းစည်းမှဖွင့်သည်။"
 
 msgid "Your Favorites"
 msgstr "သင့်အကြိုက်များ"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "စိတ်ကြိုက်များကို အောင်မြင်စွာ တင်ပို့ပြီးပါပြီ။ ၎င်းတို့ကိုကြည့်ရှုရန် Enigma2 ကို ပြန်လည်စတင်ပါ။"
+#~ msgstr ""
+#~ "စိတ်ကြိုက်များကို အောင်မြင်စွာ တင်ပို့ပြီးပါပြီ။ ၎င်းတို့ကိုကြည့်ရှုရန် "
+#~ "Enigma2 ကို ပြန်လည်စတင်ပါ။"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ပြန်ဖွင့်ခြင်း အမှား"

@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.1'
-changelog="Version 8.1: Fix Player\nNew Settings Menu (Image Auto-Detection, Wrapper Selection, Export Speed). Fixed YouTube 30s freeze, circular import error, and bouquet HTML entities. Added OpenPLi StreamlinksRV support. Auto-install Streamlink Skyline plugin."
+version='8.2'
+changelog="Version 8.2: Global search (green button) over all ~8000 SkylineWebcams cams by name, city, region and country (site sitemap, cached 24h). 'From the Web' category split into continents and countries. Correct system language detection. Search strings translated."
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

@@ -194,8 +194,12 @@ msgstr "ಪ್ಲೇಪಟ್ಟಿಯಲ್ಲಿ ಯಾವುದೇ ಮಾನ�
 msgid "No webcams to export"
 msgstr "ರಫ್ತು ಮಾಡಲು ಯಾವುದೇ ಮೆಚ್ಚಿನವುಗಳಿಲ್ಲ"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ಸರಿ = ಮಾಹಿತಿ | CH-/CH+ = ಹಿಂದಿನ/ಮುಂದೆ | ನೀಲಿ = ಮೆಚ್ಚಿನ | PLAY/PAUSE = ಟಾಗಲ್ | STOP = ನಿಲ್ಲಿಸು | EXIT = ನಿರ್ಗಮಿಸಿ | ಲುಲುಲ್ಲಾ ಅವರಿಂದ"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ಸರಿ = ಮಾಹಿತಿ | CH-/CH+ = ಹಿಂದಿನ/ಮುಂದೆ | ನೀಲಿ = ಮೆಚ್ಚಿನ | PLAY/PAUSE = ಟಾಗಲ್ "
+"| STOP = ನಿಲ್ಲಿಸು | EXIT = ನಿರ್ಗಮಿಸಿ | ಲುಲುಲ್ಲಾ ಅವರಿಂದ"
 
 msgid "Play"
 msgstr "ಪ್ಲೇ ಮಾಡಿ"
@@ -255,8 +259,13 @@ msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳು"
 msgid "Settings functionality coming soon!"
 msgstr "ಸೆಟ್ಟಿಂಗ್‌ಗಳ ಕಾರ್ಯವು ಶೀಘ್ರದಲ್ಲೇ ಬರಲಿದೆ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "ಸ್ಕೈಲೈನ್‌ವೆಬ್‌ಕ್ಯಾಮ್‌ಗಳ ನಮೂದುಗಳು ಪುಷ್ಪಗುಚ್ಛದಿಂದ ಸ್ಟ್ರೀಮ್‌ಲಿಂಕ್ ಹೊದಿಕೆಯ ಪ್ಲಗಿನ್‌ನೊಂದಿಗೆ ಮಾತ್ರ ಪ್ಲೇ ಆಗುತ್ತವೆ (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"ಸ್ಕೈಲೈನ್‌ವೆಬ್‌ಕ್ಯಾಮ್‌ಗಳ ನಮೂದುಗಳು ಪುಷ್ಪಗುಚ್ಛದಿಂದ ಸ್ಟ್ರೀಮ್‌ಲಿಂಕ್ ಹೊದಿಕೆಯ "
+"ಪ್ಲಗಿನ್‌ನೊಂದಿಗೆ ಮಾತ್ರ ಪ್ಲೇ ಆಗುತ್ತವೆ (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +304,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "ನೀವು ಈಗಾಗಲೇ ಇತ್ತೀಚಿನ ಆವೃತ್ತಿಯನ್ನು ಚಲಾಯಿಸುತ್ತಿರುವಿರಿ: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube ನಮೂದುಗಳು yt-dlp ರ್ಯಾಪರ್ ಪ್ಲಗಿನ್ (enigma2-plugin-extensions-ytdlpwrapper) ನೊಂದಿಗೆ ಮಾತ್ರ ಪುಷ್ಪಗುಚ್ಛದಿಂದ ಪ್ಲೇ ಆಗುತ್ತವೆ."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ನಮೂದುಗಳು yt-dlp ರ್ಯಾಪರ್ ಪ್ಲಗಿನ್ (enigma2-plugin-extensions-"
+"ytdlpwrapper) ನೊಂದಿಗೆ ಮಾತ್ರ ಪುಷ್ಪಗುಚ್ಛದಿಂದ ಪ್ಲೇ ಆಗುತ್ತವೆ."
 
 msgid "Your Favorites"
 msgstr "ನಿಮ್ಮ ಮೆಚ್ಚಿನವುಗಳು"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ಮೆಚ್ಚಿನವುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಫ್ತು ಮಾಡಲಾಗಿದೆ! ಅವುಗಳನ್ನು ನೋಡಲು Enigma2 ಅನ್ನು ಮರುಪ್ರಾರಂಭಿಸಿ."
+#~ msgstr ""
+#~ "ಮೆಚ್ಚಿನವುಗಳನ್ನು ಯಶಸ್ವಿಯಾಗಿ ರಫ್ತು ಮಾಡಲಾಗಿದೆ! ಅವುಗಳನ್ನು ನೋಡಲು Enigma2 ಅನ್ನು "
+#~ "ಮರುಪ್ರಾರಂಭಿಸಿ."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ಪ್ಲೇಬ್ಯಾಕ್ ದೋಷ"

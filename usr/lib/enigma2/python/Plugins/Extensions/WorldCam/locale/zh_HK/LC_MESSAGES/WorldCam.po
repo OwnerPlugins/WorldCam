@@ -194,7 +194,9 @@ msgstr "播放清單中沒有有效的網路攝影機"
 msgid "No webcams to export"
 msgstr "沒有可匯出的收藏夾"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
 msgstr "確定=訊息| CH-/CH+ = 上一個/下一個 |藍色 = 最愛 |播放/暫停=切換|停止=停止|退出=退出|通過盧盧拉"
 
 msgid "Play"
@@ -255,8 +257,12 @@ msgstr "設定"
 msgid "Settings functionality coming soon!"
 msgstr "設定功能即將推出！"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams 條目僅透過 Streamlink 包裝器外掛程式 (enigma2-plugin-extensions-streamlinkwrapper) 從花束中播放。"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams 條目僅透過 Streamlink 包裝器外掛程式 (enigma2-plugin-extensions-"
+"streamlinkwrapper) 從花束中播放。"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +301,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "您已經在執行最新版本：{}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube 條目只能透過 yt-dlp 包裝器外掛程式 (enigma2-plugin-extensions-ytdlpwrapper) 從花束中播放。"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube 條目只能透過 yt-dlp 包裝器外掛程式 (enigma2-plugin-extensions-ytdlpwrapper) "
+"從花束中播放。"
 
 msgid "Your Favorites"
 msgstr "您的最愛"
+
+msgid "Search"
+msgstr "搜尋"
+
+msgid "New search"
+msgstr "新搜尋"
+
+msgid "Search: %s"
+msgstr "搜尋：%s"
+
+msgid "No results for: %s"
+msgstr "沒有結果：%s"
+
+msgid "Search webcams, countries, categories"
+msgstr "搜尋攝影機、城市、國家、類別"
+
+msgid "No webcams found"
+msgstr "找不到攝影機"
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "收藏夾匯出成功！重新啟動 Enigma2 即可看到它們。"

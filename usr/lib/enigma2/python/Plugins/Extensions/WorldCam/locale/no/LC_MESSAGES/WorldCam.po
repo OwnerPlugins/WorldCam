@@ -195,8 +195,12 @@ msgstr "Ingen gyldige webkameraer i spillelisten"
 msgid "No webcams to export"
 msgstr "Ingen favoritter å eksportere"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Info | CH-/CH+ = Forrige/Neste | BLÅ = Fav | SPILL/PAUSE = Veksle | STOPP = Stopp | EXIT = Exit | av Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Info | CH-/CH+ = Forrige/Neste | BLÅ = Fav | SPILL/PAUSE = Veksle | "
+"STOPP = Stopp | EXIT = Exit | av Lululla"
 
 msgid "Play"
 msgstr "Spille"
@@ -256,8 +260,12 @@ msgstr "Innstillinger"
 msgid "Settings functionality coming soon!"
 msgstr "Innstillingsfunksjonalitet kommer snart!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams-oppføringer spilles kun fra buketten med streamlink wrapper-plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-oppføringer spilles kun fra buketten med streamlink wrapper-"
+"plugin (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -296,11 +304,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Du kjører allerede den nyeste versjonen: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube-oppføringer spilles av kun fra buketten med yt-dlp wrapper-plugin (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-oppføringer spilles av kun fra buketten med yt-dlp wrapper-plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Dine favoritter"
+
+msgid "Search"
+msgstr "Søk"
+
+msgid "New search"
+msgstr "Nytt søk"
+
+msgid "Search: %s"
+msgstr "Søk: %s"
+
+msgid "No results for: %s"
+msgstr "Ingen resultater for: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Søk webkameraer, byer, land, kategorier"
+
+msgid "No webcams found"
+msgstr "Ingen webkameraer funnet"
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Favoritter ble eksportert! Start Enigma2 på nytt for å se dem."

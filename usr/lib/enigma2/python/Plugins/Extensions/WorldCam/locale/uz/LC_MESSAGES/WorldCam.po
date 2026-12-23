@@ -194,8 +194,12 @@ msgstr "Pleylistda yaroqli veb-kamera mavjud emas"
 msgid "No webcams to export"
 msgstr "Eksport qilish uchun sevimlilar yo'q"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Ma'lumot | CH-/CH+ = Oldingi/Keyingi | KO'K = Fav | PLAY/PAUSE = O'zgartirish | STOP = To'xtatish | EXIT = Chiqish | Lululla tomonidan"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Ma'lumot | CH-/CH+ = Oldingi/Keyingi | KO'K = Fav | PLAY/PAUSE = "
+"O'zgartirish | STOP = To'xtatish | EXIT = Chiqish | Lululla tomonidan"
 
 msgid "Play"
 msgstr "O'ynang"
@@ -255,8 +259,12 @@ msgstr "Sozlamalar"
 msgid "Settings functionality coming soon!"
 msgstr "Sozlamalar funksiyasi tez orada!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams yozuvlari guldastadan faqat streamlink wrapper plagini (enigma2-plugin-extensions-streamlinkwrapper) bilan ijro etiladi."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams yozuvlari guldastadan faqat streamlink wrapper plagini "
+"(enigma2-plugin-extensions-streamlinkwrapper) bilan ijro etiladi."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Siz allaqachon oxirgi versiyani ishga tushiryapsiz: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube yozuvlari guldastadan faqat yt-dlp wrapper plagini (enigma2-plugin-extensions-ytdlpwrapper) bilan ijro etiladi."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube yozuvlari guldastadan faqat yt-dlp wrapper plagini (enigma2-plugin-"
+"extensions-ytdlpwrapper) bilan ijro etiladi."
 
 msgid "Your Favorites"
 msgstr "Sevimlilaringiz"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Sevimlilar eksport qilindi! Ularni ko'rish uchun Enigma2-ni qayta ishga tushiring."
+#~ msgstr ""
+#~ "Sevimlilar eksport qilindi! Ularni ko'rish uchun Enigma2-ni qayta ishga "
+#~ "tushiring."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ijro etish xatosi"

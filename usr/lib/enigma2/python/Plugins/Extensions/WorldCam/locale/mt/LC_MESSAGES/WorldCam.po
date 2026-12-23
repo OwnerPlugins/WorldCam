@@ -194,8 +194,12 @@ msgstr "Ebda webcams validi fil-playlist"
 msgid "No webcams to export"
 msgstr "Ebda favoriti għall-esportazzjoni"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Informazzjoni | CH-/CH+ = Preċedenti/Li jmiss | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Waqqaf | ĦRUĠ = Ħruġ | minn Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informazzjoni | CH-/CH+ = Preċedenti/Li jmiss | BLUE = Fav | PLAY/PAUSE"
+" = Toggle | STOP = Waqqaf | ĦRUĠ = Ħruġ | minn Lululla"
 
 msgid "Play"
 msgstr ""
@@ -255,8 +259,12 @@ msgstr ""
 msgid "Settings functionality coming soon!"
 msgstr "Il-funzjonalità tas-settings dalwaqt!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "L-entrati ta' SkylineWebcams jilagħbu mill-bukkett biss bil-plugin streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"L-entrati ta' SkylineWebcams jilagħbu mill-bukkett biss bil-plugin "
+"streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Diġà qed tħaddem l-aħħar verżjoni: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "L-entrati ta' YouTube jilagħbu mill-bukkett biss bil-plugin wrapper yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"L-entrati ta' YouTube jilagħbu mill-bukkett biss bil-plugin wrapper yt-dlp "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Il-favoriti tiegħek"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Il-favoriti esportati b'suċċess! Erġa' ibda Enigma2 biex tarahom."

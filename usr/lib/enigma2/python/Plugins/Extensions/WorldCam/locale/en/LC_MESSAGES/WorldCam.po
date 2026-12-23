@@ -151,7 +151,9 @@ msgstr "No valid webcams in playlist"
 msgid "No webcams to export"
 msgstr "No favorites to export"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
 msgstr ""
 
 msgid "Play"
@@ -194,7 +196,10 @@ msgstr "Settings"
 msgid "Skyline wrapper"
 msgstr ""
 
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
 msgstr ""
 
 msgid "Stream not available"
@@ -263,6 +268,24 @@ msgstr ""
 
 msgid "Your Favorites"
 msgstr "Your Favorites"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "Settings functionality coming soon!"

@@ -162,8 +162,12 @@ msgstr "Không có webcam hợp lệ trong danh sách phát"
 msgid "No webcams to export"
 msgstr "Không có mục yêu thích nào để xuất"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Được = Thông tin | CH-/CH+ = Trước/Tiếp theo | XANH = Yêu thích | CHƠI/TẠM DỪNG = Chuyển đổi | DỪNG = Dừng lại | THOÁT = Thoát | bởi Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Được = Thông tin | CH-/CH+ = Trước/Tiếp theo | XANH = Yêu thích | CHƠI/TẠM "
+"DỪNG = Chuyển đổi | DỪNG = Dừng lại | THOÁT = Thoát | bởi Lululla"
 
 msgid "Play"
 msgstr "Chơi"
@@ -206,8 +210,13 @@ msgid "Skyline wrapper"
 msgstr "Trình bao bọc đường chân trời"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Các mục SkylineWebcam chỉ phát từ bó với plugin trình bao bọc liên kết luồng (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"Các mục SkylineWebcam chỉ phát từ bó với plugin trình bao bọc liên kết luồng"
+" (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -279,11 +288,33 @@ msgstr "Trình bao bọc YouTube"
 msgid "Your Favorites"
 msgstr "Yêu thích của bạn"
 
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "New search"
+msgstr "Tìm kiếm mới"
+
+msgid "Search: %s"
+msgstr "Tìm kiếm: %s"
+
+msgid "No results for: %s"
+msgstr "Không có kết quả cho: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Tìm webcam, thành phố, quốc gia, danh mục"
+
+msgid "No webcams found"
+msgstr "Không tìm thấy webcam"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "Chức năng cài đặt sắp ra mắt!"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "Các mục trên YouTube chỉ phát từ bó hoa bằng plugin trình bao bọc yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "Các mục trên YouTube chỉ phát từ bó hoa bằng plugin trình bao bọc yt-dlp "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- Danh sách phát YouTube địa phương"

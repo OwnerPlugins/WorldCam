@@ -194,8 +194,12 @@ msgstr "Ойнату тізімінде жарамды веб-камералар
 msgid "No webcams to export"
 msgstr "Экспортталатын таңдаулылар жоқ"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Ақпарат | CH-/CH+ = Алдыңғы/Келесі | КӨК = Сүйікті | ОЙНАТУ/ТОҚТАТУ = Ауыстыру | ТОҚТАТУ = Тоқтату | EXIT = Шығу | Лулулла"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Ақпарат | CH-/CH+ = Алдыңғы/Келесі | КӨК = Сүйікті | ОЙНАТУ/ТОҚТАТУ = "
+"Ауыстыру | ТОҚТАТУ = Тоқтату | EXIT = Шығу | Лулулла"
 
 msgid "Play"
 msgstr "Ойнау"
@@ -255,8 +259,12 @@ msgstr "Параметрлер"
 msgid "Settings functionality coming soon!"
 msgstr "Параметрлер функциясы жақында келеді!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams жазбалары букеттен тек streamlink wrapper плагинімен (enigma2-plugin-extensions-streamlinkwrapper) ойнайды."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams жазбалары букеттен тек streamlink wrapper плагинімен "
+"(enigma2-plugin-extensions-streamlinkwrapper) ойнайды."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Сіз қазірдің өзінде соңғы нұсқасын іске қосып жатырсыз: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube жазбалары букеттен тек yt-dlp орауыш плагинімен (enigma2-plugin-extensions-ytdlpwrapper) ойнатылады."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube жазбалары букеттен тек yt-dlp орауыш плагинімен (enigma2-plugin-"
+"extensions-ytdlpwrapper) ойнатылады."
 
 msgid "Your Favorites"
 msgstr "Таңдаулыларыңыз"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Таңдаулылар сәтті экспортталды! Оларды көру үшін Enigma2 бағдарламасын қайта іске қосыңыз."
+#~ msgstr ""
+#~ "Таңдаулылар сәтті экспортталды! Оларды көру үшін Enigma2 бағдарламасын қайта"
+#~ " іске қосыңыз."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ойнату қатесі"

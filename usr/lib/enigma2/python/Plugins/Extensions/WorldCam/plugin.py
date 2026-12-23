@@ -490,7 +490,7 @@ class WorldCamMainScreen(WebcamBaseScreen):
         self["paypal"] = Label(paypal())
         self["title"] = Label(_("WorldCam v{}").format(PLUGIN_VERSION))
         self["key_red"] = Button(_("Exit"))
-        self["key_green"] = Button(_("Select"))
+        self["key_green"] = Button(_("Search"))
         self["key_yellow"] = Button(_("Update"))
         self["key_blue"] = Button(_("Menu"))
         self.Update = False
@@ -507,7 +507,7 @@ class WorldCamMainScreen(WebcamBaseScreen):
 
         self["actions"] = HelpableActionMap(self, "WorldCamActions", {
             "ok": self.on_item_selected, "cancel": self.close, "red": self.close,
-            "green": self.on_item_selected, "yellow": self.update_plugin,
+            "green": self.open_search, "yellow": self.update_plugin,
             "blue": self.open_menu, "menu": self.open_menu, "about": self.open_about_direct
         })
         self.timer = eTimer()
@@ -579,6 +579,15 @@ class WorldCamMainScreen(WebcamBaseScreen):
 
     def show_message(self, message, type=MessageBox.TYPE_INFO, timeout=0):
         self.session.openWithCallback(None, MessageBox, message, type, timeout=timeout)
+
+    def open_search(self):
+        from Screens.VirtualKeyBoard import VirtualKeyBoard
+        self.session.openWithCallback(self._search_entered, VirtualKeyBoard, title=_("Search webcams, countries, categories"), text="")
+
+    def _search_entered(self, text):
+        text = (text or "").strip()
+        if text:
+            self.session.open(WorldCamSearchScreen, text, lang=self.lang)
 
     def open_settings(self):
         self.session.open(WorldCamSettingsScreen)
@@ -1155,11 +1164,19 @@ class WorldCamWebcamScreen(WebcamBaseScreen):
             "green": self.toggle_favorite, "yellow": self.export_bouquet_direct,
         })
         self.webcams = []
+        self.sections = []   # sub-sections (continents, countries...) listed first
         self.onLayoutFinish.append(self.load_webcams)
         self.onLayoutFinish.append(self.set_flag_icon)
 
-    def open_context_menu(self):
+    def _cam_index(self):
+        """Index in self.webcams of the selected row (None on a section)."""
         index = self["list"].getCurrentIndex()
+        if index is None:
+            return None
+        return index - len(self.sections)
+
+    def open_context_menu(self):
+        index = self._cam_index()
         if index is None or index < 0 or index >= len(self.webcams): return
         webcam = self.webcams[index]
         is_fav = FavoritesManager.is_favorite(webcam["url"])
@@ -1167,7 +1184,7 @@ class WorldCamWebcamScreen(WebcamBaseScreen):
         self.session.openWithCallback(lambda choice: self.context_menu_callback(choice, webcam), ChoiceBox, title=webcam["name"], list=menu_items)
 
     def toggle_favorite(self):
-        index = self["list"].getCurrentIndex()
+        index = self._cam_index()
         if index is None or index < 0 or index >= len(self.webcams): return
         webcam = self.webcams[index]
         if FavoritesManager.is_favorite(webcam["url"]):
@@ -1183,25 +1200,34 @@ class WorldCamWebcamScreen(WebcamBaseScreen):
         elif choice[1] == "remove_fav": FavoritesManager.remove_favorite(webcam["url"])
         elif choice[1] == "export_bouquet": self.export_bouquet_direct()
         elif choice[1] == "play":
-            index = self["list"].getCurrentIndex()
+            index = self._cam_index()
             self.session.open(WorldCamPlayer, webcams=self.webcams, current_index=index)
 
 
     def load_webcams(self):
-        self.run_async(lambda: self.scraper.get_webcams(self.location["url"]), self._webcams_loaded, self.location["name"])
+        self.run_async(lambda: self.scraper.get_category_page(self.location["url"]), self._webcams_loaded, self.location["name"])
 
-    def _webcams_loaded(self, webcams):
+    def _webcams_loaded(self, page):
         try:
-            if webcams is None: raise ValueError("no data")
-            self.webcams = sorted(webcams, key=lambda w: w["name"].lower())
-            if self.webcams:
-                showlist(self.webcams, self["list"])
+            if page is None: raise ValueError("no data")
+            self.sections = sorted(page.get("sections", []), key=lambda s: s["name"].lower())
+            self.webcams = sorted(page.get("webcams", []), key=lambda w: w["name"].lower())
+            rows = [{"name": "\u25B6 " + s["name"], "icon": "categories.png"} for s in self.sections] + self.webcams
+            if rows:
+                showlist(rows, self["list"])
                 self["list"].setCurrentIndex(0)
+            else:
+                self["title"].setText(_("No webcams found"))
         except Exception as e: self.logger.error("Error loading webcams: %s" % str(e))
 
     def on_item_selected(self):
         index = self["list"].getCurrentIndex()
-        if index is None or index < 0 or index >= len(self.webcams): return
+        if index is None or index < 0: return
+        if index < len(self.sections):
+            self.session.open(WorldCamWebcamScreen, self.sections[index], lang=self.lang)
+            return
+        index -= len(self.sections)
+        if index >= len(self.webcams): return
         self.session.open(WorldCamPlayer, webcams=self.webcams, current_index=index)
 
     def export_bouquet_direct(self):
@@ -1228,6 +1254,118 @@ class WorldCamWebcamScreen(WebcamBaseScreen):
             
         self.session.open(MessageBox, message, MessageBox.TYPE_INFO if success else MessageBox.TYPE_ERROR)
 
+
+
+class WorldCamSearchScreen(WebcamBaseScreen):
+    """
+    Global search (as in the Android app): continents, countries,
+    categories, top webcams and favorites. The index is built once per
+    language and kept in memory.
+    """
+    _index = {}
+
+    def __init__(self, session, query, lang=None):
+        super().__init__(session, lang)
+        disable_summary(self)
+        self.query = query
+        self.scraper = SkylineScraper(self.lang)
+        self.results = []
+        self.webcams = []
+        self["title"] = Label(_("Search: %s") % query)
+        self["flag_icon"] = Pixmap()
+        self["language_label"] = Label(self.lang.upper())
+        self["paypal"] = Label(paypal())
+        self["key_red"] = Button(_("Exit"))
+        self["key_green"] = Button(_("New search"))
+        self["key_yellow"] = Button()
+        self["key_blue"] = Button()
+        self["actions"] = HelpableActionMap(self, "WorldCamActions", {
+            "ok": self.on_item_selected, "cancel": self.close,
+            "red": self.close, "green": self.new_search})
+        self.onLayoutFinish.append(self.start_search)
+        self.onLayoutFinish.append(self.set_flag_icon)
+
+    def _build_index(self):
+        items = []
+        s = self.scraper
+        for c in s.get_continents() or []:
+            items.append({"name": c["name"], "kind": "continent", "data": c})
+        for c in s.get_countries() or []:
+            items.append({"name": c["name"], "kind": "country", "data": c})
+        for c in s.get_categories() or []:
+            items.append({"name": c["name"], "kind": "category", "data": c})
+        seen = set()
+        # all the site's webcams (sitemap): searchable by name, city, region, country
+        for w in s.get_sitemap_webcams() or []:
+            seen.add(w["url"])
+            items.append({"name": w["name"], "kind": "webcam", "search": w["search"],
+                          "data": {"name": w["name"], "url": w["url"]}})
+        for w in (s.get_top_webcams() or []) + FavoritesManager.load_favorites():
+            if w.get("url") and w["url"] not in seen:
+                seen.add(w["url"])
+                items.append({"name": w["name"], "kind": "webcam", "data": w})
+        return items
+
+    def _search(self):
+        if self.lang not in WorldCamSearchScreen._index:
+            WorldCamSearchScreen._index[self.lang] = self._build_index()
+        q = self.query.lower()
+        order = {"continent": 0, "country": 1, "category": 2, "webcam": 3}
+        found, names = [], set()
+        for it in WorldCamSearchScreen._index[self.lang]:
+            key = (it["kind"], it["name"].lower())
+            if q in it.get("search", it["name"].lower()) or q in it["name"].lower():
+                pass
+            else:
+                continue
+            if key not in names:
+                names.add(key)
+                found.append(it)
+        found.sort(key=lambda x: (order[x["kind"]], x["name"].lower()))
+        return found[:300]
+
+    def start_search(self):
+        self.run_async(self._search, self._search_done, _("Search: %s") % self.query)
+
+    def _search_done(self, results):
+        self.results = results or []
+        self.webcams = [r["data"] for r in self.results if r["kind"] == "webcam"]
+        if not self.results:
+            showlist([], self["list"])
+            self["title"].setText(_("No results for: %s") % self.query)
+            return
+        icons = {"continent": "continents.png", "country": "countries.png", "category": "categories.png"}
+        rows = []
+        for r in self.results:
+            if r["kind"] == "webcam":
+                rows.append(r["data"])
+            else:
+                rows.append({"name": "\u25B6 " + r["name"], "icon": icons[r["kind"]]})
+        showlist(rows, self["list"])
+        self["list"].setCurrentIndex(0)
+
+    def on_item_selected(self):
+        index = self["list"].getCurrentIndex()
+        if index is None or index < 0 or index >= len(self.results): return
+        r = self.results[index]
+        if r["kind"] == "continent":
+            self.session.open(WorldCamContinentCountryScreen, r["data"], lang=self.lang)
+        elif r["kind"] == "country":
+            self.session.open(WorldCamLocationScreen, r["data"], lang=self.lang)
+        elif r["kind"] == "category":
+            self.session.open(WorldCamWebcamScreen, r["data"], lang=self.lang)
+        else:
+            self.session.open(WorldCamPlayer, webcams=self.webcams, current_index=self.webcams.index(r["data"]))
+
+    def new_search(self):
+        from Screens.VirtualKeyBoard import VirtualKeyBoard
+        self.session.openWithCallback(self._new_query, VirtualKeyBoard, title=_("Search webcams, countries, categories"), text=self.query)
+
+    def _new_query(self, text):
+        text = (text or "").strip()
+        if text:
+            self.query = text
+            self.start_search()
 
 def main(session, **kwargs):
     from .checkdependencies import check_requirements

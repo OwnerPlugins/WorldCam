@@ -194,8 +194,12 @@ msgstr "Di lîsteya lîstikê de webcamên derbasdar tune"
 msgid "No webcams to export"
 msgstr "No favorites ji bo hinardekirina"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Agahdarî | CH-/CH+ = Pêşî/Piştre | ŞÎN = Bijarte | LÊZÎN/PAUSE = Veguheztin | STOP = Raweste | DERKET = Derketin | ji aliyê Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Agahdarî | CH-/CH+ = Pêşî/Piştre | ŞÎN = Bijarte | LÊZÎN/PAUSE = "
+"Veguheztin | STOP = Raweste | DERKET = Derketin | ji aliyê Lululla"
 
 msgid "Play"
 msgstr "Bazî"
@@ -255,8 +259,12 @@ msgstr ""
 msgid "Settings functionality coming soon!"
 msgstr "fonksiyona mîhengan di demek nêzîk de tê!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Têketinên SkylineWebcams ji bûkê tenê bi pêveka pêça streamlink (enigma2-plugin-extensions-streamlinkwrapper) dilîzin."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Têketinên SkylineWebcams ji bûkê tenê bi pêveka pêça streamlink "
+"(enigma2-plugin-extensions-streamlinkwrapper) dilîzin."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Jixwe tu guhertoya herî dawî dixebitî: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Têketinên YouTube ji bûkê tenê bi pêveka pêçana yt-dlp (enigma2-plugin-extensions-ytdlpwrapper) dilîzin."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Têketinên YouTube ji bûkê tenê bi pêveka pêçana yt-dlp (enigma2-plugin-"
+"extensions-ytdlpwrapper) dilîzin."
 
 msgid "Your Favorites"
 msgstr "Favorites te"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Vebijarkên bi serfirazî hatin îxrackirin! Enigma2 ji nû ve bidin destpêkirin da ku wan bibînin."
+#~ msgstr ""
+#~ "Vebijarkên bi serfirazî hatin îxrackirin! Enigma2 ji nû ve bidin destpêkirin"
+#~ " da ku wan bibînin."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "Çewtiya lîstika YouTube"

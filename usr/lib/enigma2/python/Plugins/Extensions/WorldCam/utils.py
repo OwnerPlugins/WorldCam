@@ -563,7 +563,14 @@ def b64decoder(data):
 
 
 def get_system_language():
-    """Retrieve system language from Enigma2 settings file."""
+    """Retrieve the system language (Enigma2 language, then settings file)."""
+    try:
+        from Components.Language import language
+        lang = (language.getLanguage() or "")[:2]
+        if lang:
+            return lang
+    except Exception:  # noqa: BLE001
+        pass
     try:
         with open("/etc/enigma2/settings", "r") as settings_file:
             for line in settings_file:

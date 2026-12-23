@@ -1,3 +1,4 @@
+#
 #, fuzzy
 msgid ""
 msgstr ""
@@ -138,8 +139,8 @@ msgstr "Exportovať všetko do Bouquet"
 
 #, fuzzy
 msgid "Export failed:"
-msgstr "Export zlyhal:"
-"Export zlyhal:Export zlyhal:Aktualizácia zlyhala:\n"
+msgstr ""
+"Export zlyhal:Export zlyhal:Export zlyhal:Aktualizácia zlyhala:\n"
 "%s"
 
 msgid "Exported %d webcams to '%s'"
@@ -208,8 +209,12 @@ msgstr "- Zoznam lokálnych webkamer\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\\
 msgid "No webcams to export"
 msgstr "Zatiaľ žiadne obľúbené"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Informácie | CH-/CH+ = predchádzajúci/nasledujúci | MODRÁ = Obľúbené | PLAY/PAUSE = Prepnúť | STOP = Stop | EXIT = Koniec | od Lulully"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informácie | CH-/CH+ = predchádzajúci/nasledujúci | MODRÁ = Obľúbené | "
+"PLAY/PAUSE = Prepnúť | STOP = Stop | EXIT = Koniec | od Lulully"
 
 msgid "Play"
 msgstr "Prehrať"
@@ -271,8 +276,12 @@ msgstr "Nastavenia"
 msgid "Settings functionality coming soon!"
 msgstr "Funkcia nastavení bude čoskoro dostupná!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Záznamy SkylineWebcams sa prehrávajú z kytice iba s doplnkom streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Záznamy SkylineWebcams sa prehrávajú z kytice iba s doplnkom streamlink "
+"wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -311,14 +320,38 @@ msgstr "WorldCam verzia {}"
 msgid "You are already running the latest version: {}"
 msgstr "Už používate najnovšiu verziu: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Záznamy na YouTube sa prehrávajú z balíka iba s doplnkom yt-dlp wrapper (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Záznamy na YouTube sa prehrávajú z balíka iba s doplnkom yt-dlp wrapper "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Vaše obľúbené"
 
+msgid "Search"
+msgstr "Hľadať"
+
+msgid "New search"
+msgstr "Nové hľadanie"
+
+msgid "Search: %s"
+msgstr "Hľadanie: %s"
+
+msgid "No results for: %s"
+msgstr "Žiadne výsledky pre: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Hľadať webkamery, mestá, krajiny, kategórie"
+
+msgid "No webcams found"
+msgstr "Nenašli sa žiadne webkamery"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Obľúbené položky boli úspešne exportované! Reštartujte Enigmu2, aby ste ich videli."
+#~ msgstr ""
+#~ "Obľúbené položky boli úspešne exportované! Reštartujte Enigmu2, aby ste ich "
+#~ "videli."
 
 #, fuzzy
 #~ msgid "YouTube playback error"
@@ -391,13 +424,6 @@ msgstr "Vaše obľúbené"
 #~ "Chcete ju teraz nainštalovať?"
 
 #, fuzzy
-#~| msgid ""
-#~| "Player Controls:\n"
-#~| "OK - Show/hide info bar\n"
-#~| "BLUE - Toggle favorite\n"
-#~| "PLAY/PAUSE - Toggle playback\n"
-#~| "STOP - Stop playback\n"
-#~| "EXIT - Close player\n"
 #~ msgid ""
 #~ "Player Controls:\n"
 #~ "OK - Show/hide info bar\n"

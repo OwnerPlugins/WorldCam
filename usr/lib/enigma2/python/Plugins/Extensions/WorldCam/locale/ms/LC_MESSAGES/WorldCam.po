@@ -194,8 +194,12 @@ msgstr "Tiada kamera web yang sah dalam senarai main"
 msgid "No webcams to export"
 msgstr "Tiada kegemaran untuk dieksport"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Maklumat | CH-/CH+ = Sebelum/Seterusnya | BIRU = Kegemaran | PLAY/PAUSE = Togol | BERHENTI = Berhenti | KELUAR = Keluar | oleh Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Maklumat | CH-/CH+ = Sebelum/Seterusnya | BIRU = Kegemaran | PLAY/PAUSE"
+" = Togol | BERHENTI = Berhenti | KELUAR = Keluar | oleh Lululla"
 
 msgid "Play"
 msgstr "Main"
@@ -255,8 +259,12 @@ msgstr "tetapan"
 msgid "Settings functionality coming soon!"
 msgstr "Fungsi tetapan akan datang tidak lama lagi!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Entri SkylineWebcams dimainkan dari sejambak hanya dengan pemalam pembalut pautan strim (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Entri SkylineWebcams dimainkan dari sejambak hanya dengan pemalam pembalut "
+"pautan strim (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Anda sudah pun menjalankan versi terkini: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Entri YouTube dimainkan dari sejambak hanya dengan pemalam pembungkus yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Entri YouTube dimainkan dari sejambak hanya dengan pemalam pembungkus yt-dlp"
+" (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Kegemaran Anda"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Kegemaran berjaya dieksport! Mulakan semula Enigma2 untuk melihatnya."

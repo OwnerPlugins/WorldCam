@@ -161,8 +161,12 @@ msgstr "ไม่มีเว็บแคมที่ถูกต้องใน
 msgid "No webcams to export"
 msgstr "ไม่มีรายการโปรดที่จะส่งออก"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ตกลง = ข้อมูล | CH-/CH+ = ก่อนหน้า/ถัดไป | สีฟ้า = สิ่งที่ชอบ | เล่น/หยุดชั่วคราว = สลับ | หยุด = หยุด | ออก = ออก | โดย ลุลลา"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ตกลง = ข้อมูล | CH-/CH+ = ก่อนหน้า/ถัดไป | สีฟ้า = สิ่งที่ชอบ | "
+"เล่น/หยุดชั่วคราว = สลับ | หยุด = หยุด | ออก = ออก | โดย ลุลลา"
 
 msgid "Play"
 msgstr "เล่น"
@@ -205,8 +209,13 @@ msgid "Skyline wrapper"
 msgstr "กระดาษห่อสกายไลน์"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "รายการ SkylineWebcams จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน streamlink wrapper เท่านั้น (enigma2-plugin-extensions-streamlinkwrapper)"
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"รายการ SkylineWebcams จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน streamlink wrapper "
+"เท่านั้น (enigma2-plugin-extensions-streamlinkwrapper)"
 
 #, fuzzy
 msgid "Stream not available"
@@ -278,11 +287,33 @@ msgstr "Wrapper ของ YouTube"
 msgid "Your Favorites"
 msgstr "รายการโปรดของคุณ"
 
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "New search"
+msgstr "ค้นหาใหม่"
+
+msgid "Search: %s"
+msgstr "ค้นหา: %s"
+
+msgid "No results for: %s"
+msgstr "ไม่พบผลลัพธ์สำหรับ: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "ค้นหาเว็บแคม เมือง ประเทศ หมวดหมู่"
+
+msgid "No webcams found"
+msgstr "ไม่พบเว็บแคม"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "ฟังก์ชั่นการตั้งค่าจะมาเร็ว ๆ นี้!"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "รายการ YouTube จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน yt-dlp wrapper เท่านั้น (enigma2-plugin-extensions-ytdlpwrapper)"
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "รายการ YouTube จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน yt-dlp wrapper เท่านั้น "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)"
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- เพลย์ลิสต์ YouTube ท้องถิ่น"

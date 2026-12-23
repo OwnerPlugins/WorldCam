@@ -194,8 +194,12 @@ msgstr "Geen geldige webkameras in snitlys nie"
 msgid "No webcams to export"
 msgstr "Geen gunstelinge om uit te voer nie"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Info | CH-/CH+ = Vorige/Volgende | BLOU = Gunsteling | SPEEL/POUSIE = Wissel | STOP = Stop | EXIT = Exit | deur Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Info | CH-/CH+ = Vorige/Volgende | BLOU = Gunsteling | SPEEL/POUSIE = "
+"Wissel | STOP = Stop | EXIT = Exit | deur Lululla"
 
 msgid "Play"
 msgstr "Speel"
@@ -255,8 +259,12 @@ msgstr "Instellings"
 msgid "Settings functionality coming soon!"
 msgstr "Instellingsfunksie kom binnekort!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams-inskrywings speel slegs vanaf die boeket met die streamlink-omhul-inprop (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-inskrywings speel slegs vanaf die boeket met die streamlink-"
+"omhul-inprop (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,37 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Jy gebruik reeds die nuutste weergawe: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube-inskrywings speel slegs vanaf die boeket met die yt-dlp-omhul-inprop (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-inskrywings speel slegs vanaf die boeket met die yt-dlp-omhul-inprop"
+" (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Jou gunstelinge"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Gunstelinge is suksesvol uitgevoer! Herbegin Enigma2 om hulle te sien."
+#~ msgstr ""
+#~ "Gunstelinge is suksesvol uitgevoer! Herbegin Enigma2 om hulle te sien."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube-terugspeelfout"

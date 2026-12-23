@@ -24,7 +24,7 @@
 import time
 import hashlib
 from os import listdir, makedirs, remove
-from os.path import exists, isfile, join
+from os.path import exists, isfile, join, dirname, getmtime
 from re import search, escape, findall, DOTALL, IGNORECASE
 from threading import Lock
 from concurrent.futures import ThreadPoolExecutor
@@ -318,6 +318,74 @@ class SkylineScraper:
         country_slug = slug_match.group(1) if slug_match else None
         location_data = self.parse_locations(content, self.lang, country_slug)
         return [{"name": name, "url": url} for url, name in location_data]
+
+    @staticmethod
+    def parse_subcategories(html, base_url="https://www.skylinewebcams.com"):
+        """
+        Sub-sections of a category page (e.g. 'Dal Web' -> continents ->
+        countries): the links in <nav class="chips">, without the 'back' one.
+        """
+        subs = []
+        m = search(r'<nav class="chips">(.*?)</nav>', html or "", DOTALL)
+        if not m:
+            return subs
+        for attrs, name in findall(r'<a\s+([^>]*)>([^<]+)</a>', m.group(1)):
+            if 'class="back"' in attrs:
+                continue
+            h = search(r'href="([^"]+)"', attrs)
+            if not h:
+                continue
+            href = h.group(1)
+            url = href if href.startswith("http") else base_url + href
+            subs.append({"name": name.strip(), "url": url, "is_section": True})
+        return subs
+
+    def get_category_page(self, page_url):
+        """{'sections': [...], 'webcams': [...]} for a category page."""
+        html = self.fetch(page_url)
+        if not html:
+            return {"sections": [], "webcams": []}
+        return {"sections": self.parse_subcategories(html, self.BASE_URL),
+                "webcams": self.parse_webcams(html, self.lang, self.BASE_URL)}
+
+    def get_sitemap_webcams(self):
+        """
+        Every webcam of the site from sitemap_<lang>.xml (one request,
+        ~8000 cams), cached in /tmp/worldcam for 24 hours.
+        Returns [{"name", "url", "search"}]; "search" holds country,
+        region, city and cam name for the global search.
+        """
+        cache = "/tmp/worldcam/sitemap_%s.xml" % self.lang
+        xml = ""
+        try:
+            if exists(cache) and time.time() - getmtime(cache) < 86400:
+                with open(cache, "r", encoding="utf-8") as f:
+                    xml = f.read()
+        except Exception:
+            xml = ""
+        if not xml:
+            xml = self.fetch("%s/sitemap_%s.xml" % (self.BASE_URL, self.lang), use_cache=False)
+            if xml:
+                try:
+                    makedirs(dirname(cache), exist_ok=True)
+                    with open(cache, "w", encoding="utf-8") as f:
+                        f.write(xml)
+                except Exception as e:
+                    self.logger.warning("Sitemap cache not saved: %s" % str(e))
+        cams = []
+        marker = "/%s/webcam/" % self.lang
+        for url in findall(r"<loc>([^<]+)</loc>", xml or ""):
+            if marker not in url or not url.endswith(".html"):
+                continue
+            parts = url.split(marker, 1)[1][:-5].split("/")
+            if len(parts) != 4:   # country/region/city/cam (skips timelapse pages)
+                continue
+            country, region, city, slug = [p.replace("-", " ") for p in parts]
+            name = "%s - %s" % (slug.title(), city.title())
+            cams.append({"name": name, "url": url,
+                         "search": " ".join((slug, city, region, country)).lower()})
+        self.logger.info("Sitemap: %d webcams" % len(cams))
+        return cams
 
     def get_webcams(self, page_url=None):
         html = self.fetch(page_url)

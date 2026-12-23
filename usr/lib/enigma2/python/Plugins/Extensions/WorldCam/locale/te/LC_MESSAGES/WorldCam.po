@@ -194,8 +194,12 @@ msgstr "ప్లేజాబితాలో చెల్లుబాటు అ�
 msgid "No webcams to export"
 msgstr "ఎగుమతి చేయడానికి ఇష్టమైనవి లేవు"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = సమాచారం | CH-/CH+ = మునుపటి/తదుపరి | BLUE = ఇష్టమైన | PLAY/PAUSE = టోగుల్ | STOP = ఆపు | EXIT = నిష్క్రమించు | లులుల్లా ద్వారా"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = సమాచారం | CH-/CH+ = మునుపటి/తదుపరి | BLUE = ఇష్టమైన | PLAY/PAUSE = "
+"టోగుల్ | STOP = ఆపు | EXIT = నిష్క్రమించు | లులుల్లా ద్వారా"
 
 msgid "Play"
 msgstr "ఆడండి"
@@ -255,8 +259,12 @@ msgstr "సెట్టింగ్‌లు"
 msgid "Settings functionality coming soon!"
 msgstr "సెట్టింగ్‌ల కార్యాచరణ త్వరలో వస్తుంది!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "స్కైలైన్‌వెబ్‌క్యామ్‌ల ఎంట్రీలు గుత్తి నుండి స్ట్రీమ్‌లింక్ రేపర్ ప్లగ్ఇన్ (enigma2-plugin-extensions-streamlinkwrapper)తో మాత్రమే ప్లే అవుతాయి."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"స్కైలైన్‌వెబ్‌క్యామ్‌ల ఎంట్రీలు గుత్తి నుండి స్ట్రీమ్‌లింక్ రేపర్ ప్లగ్ఇన్ "
+"(enigma2-plugin-extensions-streamlinkwrapper)తో మాత్రమే ప్లే అవుతాయి."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr "వరల్డ్‌క్యామ్ v{}"
 msgid "You are already running the latest version: {}"
 msgstr "మీరు ఇప్పటికే తాజా సంస్కరణను అమలు చేస్తున్నారు: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube ఎంట్రీలు yt-dlp ర్యాపర్ ప్లగ్ఇన్ (enigma2-plugin-extensions-ytdlpwrapper)తో మాత్రమే బొకే నుండి ప్లే అవుతాయి."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ఎంట్రీలు yt-dlp ర్యాపర్ ప్లగ్ఇన్ (enigma2-plugin-extensions-"
+"ytdlpwrapper)తో మాత్రమే బొకే నుండి ప్లే అవుతాయి."
 
 msgid "Your Favorites"
 msgstr "మీ ఇష్టమైనవి"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ఇష్టమైనవి విజయవంతంగా ఎగుమతి చేయబడ్డాయి! వాటిని చూడటానికి Enigma2ని పునఃప్రారంభించండి."
+#~ msgstr ""
+#~ "ఇష్టమైనవి విజయవంతంగా ఎగుమతి చేయబడ్డాయి! వాటిని చూడటానికి Enigma2ని "
+#~ "పునఃప్రారంభించండి."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube ప్లేబ్యాక్ లోపం"

@@ -194,8 +194,12 @@ msgstr "په پلی لیست کې هیڅ معتبر ویب کیمونه نشته
 msgid "No webcams to export"
 msgstr "د صادرولو لپاره هیڅ خوښې نشته"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = معلومات | CH-/CH+ = مخکی/بل | نیلي = د خوښې | PLAY/PAUSE = بدلول | STOP = ودروئ | EXIT = وتل | د لولولا لخوا"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = معلومات | CH-/CH+ = مخکی/بل | نیلي = د خوښې | PLAY/PAUSE = بدلول | STOP"
+" = ودروئ | EXIT = وتل | د لولولا لخوا"
 
 msgid "Play"
 msgstr "لوبه وکړئ"
@@ -255,8 +259,12 @@ msgstr "ترتیبات"
 msgid "Settings functionality coming soon!"
 msgstr "د تنظیماتو فعالیت ډیر ژر راځي!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "د SkylineWebcams ننوتل یوازې د سټریم لینک ریپر پلگ ان (enigma2-plugin-extensions-streamlinkwrapper) سره لوبیږي."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"د SkylineWebcams ننوتل یوازې د سټریم لینک ریپر پلگ ان (enigma2-plugin-"
+"extensions-streamlinkwrapper) سره لوبیږي."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,37 @@ msgstr "ورلډ کیم v{}"
 msgid "You are already running the latest version: {}"
 msgstr "تاسو لا دمخه وروستۍ نسخه پرمخ وړئ: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "د یوټیوب ننوتل یوازې د yt-dlp ریپر پلگ ان (enigma2-plugin-extensions-ytdlpwrapper) سره د ګلدان څخه پلی کیږي."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"د یوټیوب ننوتل یوازې د yt-dlp ریپر پلگ ان (enigma2-plugin-extensions-"
+"ytdlpwrapper) سره د ګلدان څخه پلی کیږي."
 
 msgid "Your Favorites"
 msgstr "ستاسو د خوښې وړ"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "خوښې په بریالیتوب سره صادرې شوې! د دوی لیدلو لپاره Enigma2 بیا پیل کړئ."
+#~ msgstr ""
+#~ "خوښې په بریالیتوب سره صادرې شوې! د دوی لیدلو لپاره Enigma2 بیا پیل کړئ."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "د یوټیوب پلې بیک تېروتنه"

@@ -162,8 +162,12 @@ msgstr "재생목록에 유효한 웹캠이 없습니다."
 msgid "No webcams to export"
 msgstr "내보낼 즐겨찾기가 없습니다."
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "확인 = 정보 | CH-/CH+ = 이전/다음 | 파란색 = 즐겨찾기 | 재생/일시 중지 = 토글 | 중지 = 중지 | 종료 = 종료 | by 루룰라"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"확인 = 정보 | CH-/CH+ = 이전/다음 | 파란색 = 즐겨찾기 | 재생/일시 중지 = 토글 | 중지 = 중지 | 종료 = 종료 |"
+" by 루룰라"
 
 msgid "Play"
 msgstr "놀다"
@@ -206,8 +210,13 @@ msgid "Skyline wrapper"
 msgstr "스카이라인 래퍼"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams 항목은 streamlink 래퍼 플러그인(enigma2-plugin-extensions-streamlinkwrapper)을 통해서만 부케에서 재생됩니다."
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams 항목은 streamlink 래퍼 플러그인(enigma2-plugin-extensions-"
+"streamlinkwrapper)을 통해서만 부케에서 재생됩니다."
 
 #, fuzzy
 msgid "Stream not available"
@@ -279,11 +288,33 @@ msgstr "유튜브 래퍼"
 msgid "Your Favorites"
 msgstr "즐겨찾기"
 
+msgid "Search"
+msgstr "검색"
+
+msgid "New search"
+msgstr "새 검색"
+
+msgid "Search: %s"
+msgstr "검색: %s"
+
+msgid "No results for: %s"
+msgstr "결과 없음: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "웹캠, 도시, 국가, 카테고리 검색"
+
+msgid "No webcams found"
+msgstr "웹캠을 찾을 수 없습니다"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "설정 기능이 곧 제공될 예정입니다!"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "YouTube 항목은 yt-dlp 래퍼 플러그인(enigma2-plugin-extensions-ytdlpwrapper)을 사용하는 경우에만 부케에서 재생됩니다."
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "YouTube 항목은 yt-dlp 래퍼 플러그인(enigma2-plugin-extensions-ytdlpwrapper)을 사용하는 "
+#~ "경우에만 부케에서 재생됩니다."
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- 로컬 YouTube 재생목록"

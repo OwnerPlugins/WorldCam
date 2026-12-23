@@ -194,8 +194,12 @@ msgstr "Walang wastong webcam sa playlist"
 msgid "No webcams to export"
 msgstr "Walang mga paboritong i-export"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Impormasyon | CH-/CH+ = Nakaraan/Susunod | BLUE = Paborito | PLAY/PAUSE = I-toggle | STOP = Tumigil | EXIT = Lumabas | ni Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Impormasyon | CH-/CH+ = Nakaraan/Susunod | BLUE = Paborito | PLAY/PAUSE"
+" = I-toggle | STOP = Tumigil | EXIT = Lumabas | ni Lululla"
 
 msgid "Play"
 msgstr "Maglaro"
@@ -255,8 +259,12 @@ msgstr "Mga setting"
 msgid "Settings functionality coming soon!"
 msgstr "Paparating na ang functionality ng mga setting!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Ang mga entry sa SkylineWebcams ay naglalaro mula sa bouquet lamang gamit ang streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Ang mga entry sa SkylineWebcams ay naglalaro mula sa bouquet lamang gamit "
+"ang streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Pinapatakbo mo na ang pinakabagong bersyon: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Naglalaro lang ang mga entry sa YouTube mula sa bouquet gamit ang yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Naglalaro lang ang mga entry sa YouTube mula sa bouquet gamit ang yt-dlp "
+"wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Mga Paborito mo"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Matagumpay na na-export ang mga paborito! I-restart ang Enigma2 para makita sila."
+#~ msgstr ""
+#~ "Matagumpay na na-export ang mga paborito! I-restart ang Enigma2 para makita "
+#~ "sila."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "Error sa pag-playback ng YouTube"

@@ -194,8 +194,12 @@ msgstr "በአጫዋች ዝርዝር ውስጥ ምንም የሚሰራ የድር 
 msgid "No webcams to export"
 msgstr "ወደ ውጭ ለመላክ ምንም ተወዳጆች የሉም"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "እሺ = መረጃ | CH-/CH+ = ቀዳሚ/ቀጣይ | ሰማያዊ = ተወዳጅ | አጫውት/አፍታ አቁም = ቀያይር | አቁም = አቁም | ውጣ = ውጣ | በሉሉላ"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"እሺ = መረጃ | CH-/CH+ = ቀዳሚ/ቀጣይ | ሰማያዊ = ተወዳጅ | አጫውት/አፍታ አቁም = ቀያይር | አቁም = አቁም"
+" | ውጣ = ውጣ | በሉሉላ"
 
 msgid "Play"
 msgstr "ይጫወቱ"
@@ -255,8 +259,12 @@ msgstr "ቅንብሮች"
 msgid "Settings functionality coming soon!"
 msgstr "የቅንብሮች ተግባር በቅርቡ ይመጣል!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "የSkylineWebcams ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በዥረት ማያያዣ ጥቅል ተሰኪ (enigma2-plugin-extensions-streamlinkwrapper) ብቻ ነው።"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"የSkylineWebcams ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በዥረት ማያያዣ ጥቅል ተሰኪ (enigma2-plugin-"
+"extensions-streamlinkwrapper) ብቻ ነው።"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr "ወርልድ ካም ቪ{}"
 msgid "You are already running the latest version: {}"
 msgstr "አስቀድመው የቅርብ ጊዜውን ስሪት እያሄዱ ነው፡ {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "የዩቲዩብ ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በ yt-dlp መጠቅለያ ተሰኪ (enigma2-plugin-extensions-ytdlpwrapper) ብቻ ነው።"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"የዩቲዩብ ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በ yt-dlp መጠቅለያ ተሰኪ (enigma2-plugin-extensions-"
+"ytdlpwrapper) ብቻ ነው።"
 
 msgid "Your Favorites"
 msgstr "የእርስዎ ተወዳጆች"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "ተወዳጆች በተሳካ ሁኔታ ወደ ውጭ ተልከዋል! እነሱን ለማየት Enigma2ን እንደገና ያስጀምሩ።"

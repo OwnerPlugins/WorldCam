@@ -155,7 +155,9 @@ msgid "Language changed to %s"
 msgstr "Lugha imebadilishwa hadi %s"
 
 msgid "Live webcam viewer featuring global locations"
-msgstr "Kitazamaji cha moja kwa moja cha kamera ya wavuti kinachoangazia maeneo ya kimataifa"
+msgstr ""
+"Kitazamaji cha moja kwa moja cha kamera ya wavuti kinachoangazia maeneo ya "
+"kimataifa"
 
 msgid "Live webcams from around the world"
 msgstr "Kamera za wavuti moja kwa moja kutoka kote ulimwenguni"
@@ -194,8 +196,12 @@ msgstr "Hakuna kamera za wavuti halali katika orodha ya kucheza"
 msgid "No webcams to export"
 msgstr "Hakuna vipendwa vya kusafirisha"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "SAWA = Taarifa | CH-/CH+ = Iliyotangulia/Inayofuata | BLUU = Fav | CHEZA/SITISHA = Geuza | SIMAMA = Acha | ONDOKA = Toka | by Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"SAWA = Taarifa | CH-/CH+ = Iliyotangulia/Inayofuata | BLUU = Fav | "
+"CHEZA/SITISHA = Geuza | SIMAMA = Acha | ONDOKA = Toka | by Lululla"
 
 msgid "Play"
 msgstr "Cheza"
@@ -255,8 +261,13 @@ msgstr "Mipangilio"
 msgid "Settings functionality coming soon!"
 msgstr "Utendaji wa mipangilio unakuja hivi karibuni!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Maingizo ya SkylineWebcams hucheza kutoka kwenye shada pekee kwa kutumia programu-jalizi ya kanga ya streamlink (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Maingizo ya SkylineWebcams hucheza kutoka kwenye shada pekee kwa kutumia "
+"programu-jalizi ya kanga ya streamlink (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +306,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Tayari unatumia toleo jipya zaidi: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Maingizo ya YouTube hucheza kutoka kwenye shada pekee kwa kutumia programu-jalizi ya yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Maingizo ya YouTube hucheza kutoka kwenye shada pekee kwa kutumia programu-"
+"jalizi ya yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Vipendwa vyako"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Vipendwa vimehamishwa! Anzisha upya Enigma2 ili kuziona."

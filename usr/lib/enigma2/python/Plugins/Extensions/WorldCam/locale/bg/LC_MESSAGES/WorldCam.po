@@ -195,8 +195,13 @@ msgstr "Няма валидни уеб камери в плейлиста"
 msgid "No webcams to export"
 msgstr "Няма любими за експортиране"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Информация | CH-/CH+ = Предишна/Следваща | СИН = Любим | ВЪЗПРОИЗВЕЖДАНЕ/ПАУЗА = Превключване | STOP = Спри | EXIT = Изход | от Лулула"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Информация | CH-/CH+ = Предишна/Следваща | СИН = Любим | "
+"ВЪЗПРОИЗВЕЖДАНЕ/ПАУЗА = Превключване | STOP = Спри | EXIT = Изход | от "
+"Лулула"
 
 msgid "Play"
 msgstr "Играйте"
@@ -256,8 +261,12 @@ msgstr "Настройки"
 msgid "Settings functionality coming soon!"
 msgstr "Очаквайте скоро функционалност за настройки!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Записите в SkylineWebcams се възпроизвеждат от букета само с приставката за обвивка на streamlink (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Записите в SkylineWebcams се възпроизвеждат от букета само с приставката за "
+"обвивка на streamlink (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -296,14 +305,37 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Вече използвате най-новата версия: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Записите в YouTube се възпроизвеждат от букета само с приставката за обвивка yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Записите в YouTube се възпроизвеждат от букета само с приставката за обвивка"
+" yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Вашите любими"
 
+msgid "Search"
+msgstr "Търсене"
+
+msgid "New search"
+msgstr "Ново търсене"
+
+msgid "Search: %s"
+msgstr "Търсене: %s"
+
+msgid "No results for: %s"
+msgstr "Няма резултати за: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Търсене на уеб камери, градове, държави, категории"
+
+msgid "No webcams found"
+msgstr "Няма намерени уеб камери"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Любимите са експортирани успешно! Рестартирайте Enigma2, за да ги видите."
+#~ msgstr ""
+#~ "Любимите са експортирани успешно! Рестартирайте Enigma2, за да ги видите."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "Грешка при възпроизвеждане в YouTube"

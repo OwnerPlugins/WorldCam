@@ -194,8 +194,12 @@ msgstr "មិនមាន webcams ត្រឹមត្រូវនៅក្ន
 msgid "No webcams to export"
 msgstr "មិនមានចំណូលចិត្តក្នុងការនាំចេញទេ។"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "យល់ព្រម = ព័ត៌មាន | CH-/CH+ = មុន/បន្ទាប់ | ខៀវ = Fav | PLAY/PAUSE = បិទ/បើក | STOP = ឈប់ | EXIT = ចេញ | ដោយ លូលូឡា"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"យល់ព្រម = ព័ត៌មាន | CH-/CH+ = មុន/បន្ទាប់ | ខៀវ = Fav | PLAY/PAUSE = បិទ/បើក"
+" | STOP = ឈប់ | EXIT = ចេញ | ដោយ លូលូឡា"
 
 msgid "Play"
 msgstr "លេង"
@@ -255,8 +259,12 @@ msgstr "ការកំណត់"
 msgid "Settings functionality coming soon!"
 msgstr "មុខងារកំណត់នឹងមកដល់ឆាប់ៗនេះ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "ធាតុ SkylineWebcams លេងពីភួងតែជាមួយកម្មវិធីជំនួយ streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper) ។"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"ធាតុ SkylineWebcams លេងពីភួងតែជាមួយកម្មវិធីជំនួយ streamlink wrapper "
+"(enigma2-plugin-extensions-streamlinkwrapper) ។"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,37 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "អ្នកកំពុងដំណើរការកំណែចុងក្រោយបំផុតរួចហើយ៖ {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "ធាតុ YouTube លេងពីភួងតែជាមួយកម្មវិធីជំនួយ yt-dlp wrapper (enigma2-plugin-extensions-ytdlpwrapper) ។"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"ធាតុ YouTube លេងពីភួងតែជាមួយកម្មវិធីជំនួយ yt-dlp wrapper (enigma2-plugin-"
+"extensions-ytdlpwrapper) ។"
 
 msgid "Your Favorites"
 msgstr "ចំណូលចិត្តរបស់អ្នក។"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ចំណូលចិត្តបាននាំចេញដោយជោគជ័យ! ចាប់ផ្ដើម Enigma2 ឡើងវិញ ដើម្បីមើលពួកវា។"
+#~ msgstr ""
+#~ "ចំណូលចិត្តបាននាំចេញដោយជោគជ័យ! ចាប់ផ្ដើម Enigma2 ឡើងវិញ ដើម្បីមើលពួកវា។"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "កំហុសក្នុងការលេង YouTube"

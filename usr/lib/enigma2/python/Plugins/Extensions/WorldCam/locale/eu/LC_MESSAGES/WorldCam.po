@@ -194,8 +194,12 @@ msgstr "Ez dago baliozko webcamrik erreprodukzio-zerrendan"
 msgid "No webcams to export"
 msgstr "Ez dago gogokorik esportatzeko"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Ados = Informazioa | CH-/CH+ = Aurrekoa/Hurrengoa | URDINA = Fav | PLAY/PAUSE = Aktibatu | STOP = Gelditu | EXIT = Irten | Egilea: Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Ados = Informazioa | CH-/CH+ = Aurrekoa/Hurrengoa | URDINA = Fav | "
+"PLAY/PAUSE = Aktibatu | STOP = Gelditu | EXIT = Irten | Egilea: Lululla"
 
 msgid "Play"
 msgstr "Jolastu"
@@ -255,8 +259,12 @@ msgstr "Ezarpenak"
 msgid "Settings functionality coming soon!"
 msgstr "Ezarpenen funtzionaltasuna laster egongo da!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams-eko sarrerak sortatik erreproduzitzen dira streamlink wrapper-en pluginarekin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-eko sarrerak sortatik erreproduzitzen dira streamlink "
+"wrapper-en pluginarekin (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Dagoeneko azken bertsioa exekutatzen ari zara: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube-ko sarrerak sortatik erreproduzitzen dira yt-dlp wrapper pluginarekin (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ko sarrerak sortatik erreproduzitzen dira yt-dlp wrapper "
+"pluginarekin (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Zure gogokoenak"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Gogokoak ongi esportatu dira! Berrabiarazi Enigma2 haiek ikusteko."

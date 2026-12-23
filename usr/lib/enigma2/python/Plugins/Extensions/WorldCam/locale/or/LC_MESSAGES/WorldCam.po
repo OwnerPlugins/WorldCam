@@ -194,8 +194,12 @@ msgstr "ପ୍ଲେ ଲିଷ୍ଟରେ କ valid ଣସି ବ valid ଧ ୱ
 msgid "No webcams to export"
 msgstr "ରପ୍ତାନି କରିବାକୁ କ favorites ଣସି ପସନ୍ଦ ନାହିଁ |"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ଠିକ ଅଛି = ସୂଚନା | CH- / CH + = ପୂର୍ବ / ପରବର୍ତ୍ତୀ | | ନୀଳ = ଫାଭ | ଖେଳ / PAUSE = ଟୋଗଲ୍ | | STOP = ବନ୍ଦ | | EXIT = ପ୍ରସ୍ଥାନ | ଲୁଲୁଲାଙ୍କ ଦ୍ୱାରା"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ଠିକ ଅଛି = ସୂଚନା | CH- / CH + = ପୂର୍ବ / ପରବର୍ତ୍ତୀ | | ନୀଳ = ଫାଭ | ଖେଳ / PAUSE"
+" = ଟୋଗଲ୍ | | STOP = ବନ୍ଦ | | EXIT = ପ୍ରସ୍ଥାନ | ଲୁଲୁଲାଙ୍କ ଦ୍ୱାରା"
 
 msgid "Play"
 msgstr "ଖେଳନ୍ତୁ |"
@@ -255,8 +259,12 @@ msgstr "ସେଟିଂସମୂହ"
 msgid "Settings functionality coming soon!"
 msgstr "ସେଟିଂ କାର୍ଯ୍ୟକାରିତା ଶୀଘ୍ର ଆସିବ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "ସ୍କାଏଲାଇନ୍ ୱେବକ୍ୟାମ୍ ଏଣ୍ଟ୍ରିଗୁଡିକ ପୁଷ୍ପରୁ କେବଳ ଷ୍ଟ୍ରିମ୍ ଲିଙ୍କ୍ ରାପର୍ ପ୍ଲଗଇନ୍ (enigma2-plugin-extensions-streamlinkwrapper) ସହିତ ଖେଳେ |"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"ସ୍କାଏଲାଇନ୍ ୱେବକ୍ୟାମ୍ ଏଣ୍ଟ୍ରିଗୁଡିକ ପୁଷ୍ପରୁ କେବଳ ଷ୍ଟ୍ରିମ୍ ଲିଙ୍କ୍ ରାପର୍ ପ୍ଲଗଇନ୍"
+" (enigma2-plugin-extensions-streamlinkwrapper) ସହିତ ଖେଳେ |"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr "WorldCam v {} |"
 msgid "You are already running the latest version: {}"
 msgstr "ଆପଣ ପୂର୍ବରୁ ସର୍ବଶେଷ ସଂସ୍କରଣ ଚଳାଉଛନ୍ତି: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "ୟୁଟ୍ୟୁବ୍ ଏଣ୍ଟ୍ରିଗୁଡ଼ିକ ପୁଷ୍ପରୁ କେବଳ yt-dlp ରାପର୍ ପ୍ଲଗଇନ୍ (enigma2-plugin-extensions-ytdlpwrapper) ସହିତ ଖେଳେ |"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"ୟୁଟ୍ୟୁବ୍ ଏଣ୍ଟ୍ରିଗୁଡ଼ିକ ପୁଷ୍ପରୁ କେବଳ yt-dlp ରାପର୍ ପ୍ଲଗଇନ୍ (enigma2-plugin-"
+"extensions-ytdlpwrapper) ସହିତ ଖେଳେ |"
 
 msgid "Your Favorites"
 msgstr "ତୁମର ପସନ୍ଦ"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "ପସନ୍ଦଗୁଡିକ ସଫଳତାର ସହିତ ରପ୍ତାନି ହେଲା! ସେମାନଙ୍କୁ ଦେଖିବା ପାଇଁ Enigma2 କୁ ପୁନ Rest ଆରମ୍ଭ କରନ୍ତୁ |"
+#~ msgstr ""
+#~ "ପସନ୍ଦଗୁଡିକ ସଫଳତାର ସହିତ ରପ୍ତାନି ହେଲା! ସେମାନଙ୍କୁ ଦେଖିବା ପାଇଁ Enigma2 କୁ ପୁନ "
+#~ "Rest ଆରମ୍ଭ କରନ୍ତୁ |"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "ୟୁଟ୍ୟୁବ୍ ପ୍ଲେକ୍ ତ୍ରୁଟି |"

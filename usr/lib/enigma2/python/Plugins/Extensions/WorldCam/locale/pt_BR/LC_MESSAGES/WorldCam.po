@@ -194,8 +194,12 @@ msgstr "Não há webcams válidas na playlist"
 msgid "No webcams to export"
 msgstr "Não há favoritos para exportar"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Informações | CH-/CH+ = Anterior/Próximo | AZUL = Favorito | PLAY/PAUSE = Alternar | PARAR = Parar | SAIR = Sair | por Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informações | CH-/CH+ = Anterior/Próximo | AZUL = Favorito | PLAY/PAUSE"
+" = Alternar | PARAR = Parar | SAIR = Sair | por Lululla"
 
 msgid "Play"
 msgstr "Jogar"
@@ -255,8 +259,12 @@ msgstr "Configurações"
 msgid "Settings functionality coming soon!"
 msgstr "Funcionalidade de configurações em breve!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "As entradas do SkylineWebcams são reproduzidas a partir do buquê apenas com o plugin streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"As entradas do SkylineWebcams são reproduzidas a partir do buquê apenas com "
+"o plugin streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,11 +303,33 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Você já está executando a versão mais recente: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "As entradas do YouTube são reproduzidas a partir do buquê apenas com o plug-in wrapper yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"As entradas do YouTube são reproduzidas a partir do buquê apenas com o plug-"
+"in wrapper yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Seus favoritos"
+
+msgid "Search"
+msgstr "Pesquisar"
+
+msgid "New search"
+msgstr "Nova pesquisa"
+
+msgid "Search: %s"
+msgstr "Pesquisa: %s"
+
+msgid "No results for: %s"
+msgstr "Sem resultados para: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Pesquisar webcams, cidades, países, categorias"
+
+msgid "No webcams found"
+msgstr "Nenhuma webcam encontrada"
 
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Favoritos exportados com sucesso! Reinicie o Enigma2 para vê-los."

@@ -194,8 +194,12 @@ msgstr "प्लेलिस्टमा कुनै वैध वेबक्
 msgid "No webcams to export"
 msgstr "निर्यात गर्न मनपर्ने छैन"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "ठीक = जानकारी | CH-/CH+ = अघिल्लो/अर्को | नीलो = मनपर्ने | प्ले/पज = टगल | STOP = रोक्नुहोस् | EXIT = निकास | लुलुल्ला द्वारा"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ठीक = जानकारी | CH-/CH+ = अघिल्लो/अर्को | नीलो = मनपर्ने | प्ले/पज = टगल | "
+"STOP = रोक्नुहोस् | EXIT = निकास | लुलुल्ला द्वारा"
 
 msgid "Play"
 msgstr "खेल्नुहोस्"
@@ -255,8 +259,12 @@ msgstr "सेटिङहरू"
 msgid "Settings functionality coming soon!"
 msgstr "सेटिङ कार्यक्षमता चाँडै आउँदैछ!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams प्रविष्टिहरू गुलदस्ताबाट मात्र स्ट्रिमलिङ्क र्यापर प्लगइन (enigma2-plugin-extensions-streamlinkwrapper) सँग खेल्छन्।"
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams प्रविष्टिहरू गुलदस्ताबाट मात्र स्ट्रिमलिङ्क र्यापर प्लगइन "
+"(enigma2-plugin-extensions-streamlinkwrapper) सँग खेल्छन्।"
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +303,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "तपाईं पहिले नै नवीनतम संस्करण चलाइरहनुभएको छ: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "YouTube प्रविष्टिहरू yt-dlp र्यापर प्लगइन (enigma2-plugin-extensions-ytdlpwrapper) सँग मात्र गुलदस्ताबाट प्ले हुन्छन्।"
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube प्रविष्टिहरू yt-dlp र्यापर प्लगइन (enigma2-plugin-extensions-"
+"ytdlpwrapper) सँग मात्र गुलदस्ताबाट प्ले हुन्छन्।"
 
 msgid "Your Favorites"
 msgstr "तपाईंको मनपर्नेहरू"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "मनपर्नेहरू सफलतापूर्वक निर्यात गरियो! तिनीहरूलाई हेर्न Enigma2 पुन: सुरु गर्नुहोस्।"
+#~ msgstr ""
+#~ "मनपर्नेहरू सफलतापूर्वक निर्यात गरियो! तिनीहरूलाई हेर्न Enigma2 पुन: सुरु "
+#~ "गर्नुहोस्।"
 
 #~ msgid "YouTube playback error"
 #~ msgstr "YouTube प्लेब्याक त्रुटि"

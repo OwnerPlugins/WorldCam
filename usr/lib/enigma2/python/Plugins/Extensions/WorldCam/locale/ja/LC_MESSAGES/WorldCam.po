@@ -162,8 +162,12 @@ msgstr "プレイリストに有効なウェブカメラがありません"
 msgid "No webcams to export"
 msgstr "エクスポートするお気に入りがありません"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = 情報 | CH-/CH+ = 前/次 |青 = お気に入り |再生/一時停止 = トグル |停止 = 停止 | EXIT = 終了 | by ルルラ"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = 情報 | CH-/CH+ = 前/次 |青 = お気に入り |再生/一時停止 = トグル |停止 = 停止 | EXIT = 終了 | by "
+"ルルラ"
 
 msgid "Play"
 msgstr "遊ぶ"
@@ -206,8 +210,13 @@ msgid "Skyline wrapper"
 msgstr "スカイラインラッパー"
 
 #, fuzzy
-msgid "SkylineWebcams and YouTube entries play from the bouquet only with streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams エントリは、streamlink ラッパー プラグイン (enigma2-plugin-extensions-streamlinkwrapper) を使用してのみブーケから再生されます。"
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams エントリは、streamlink ラッパー プラグイン (enigma2-plugin-extensions-"
+"streamlinkwrapper) を使用してのみブーケから再生されます。"
 
 #, fuzzy
 msgid "Stream not available"
@@ -279,11 +288,33 @@ msgstr "YouTube ラッパー"
 msgid "Your Favorites"
 msgstr "お気に入り"
 
+msgid "Search"
+msgstr "検索"
+
+msgid "New search"
+msgstr "新しい検索"
+
+msgid "Search: %s"
+msgstr "検索：%s"
+
+msgid "No results for: %s"
+msgstr "結果なし：%s"
+
+msgid "Search webcams, countries, categories"
+msgstr "ウェブカメラ、都市、国、カテゴリを検索"
+
+msgid "No webcams found"
+msgstr "ウェブカメラが見つかりません"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "設定機能は近日公開予定です。"
 
-#~ msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-#~ msgstr "YouTube エントリは、yt-dlp ラッパー プラグイン (enigma2-plugin-extensions-ytdlpwrapper) を使用してのみブーケから再生されます。"
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "YouTube エントリは、yt-dlp ラッパー プラグイン (enigma2-plugin-extensions-ytdlpwrapper) "
+#~ "を使用してのみブーケから再生されます。"
 
 #~ msgid "- Local YouTube playlist"
 #~ msgstr "- ローカル YouTube プレイリスト"

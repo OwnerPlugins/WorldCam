@@ -155,7 +155,8 @@ msgid "Language changed to %s"
 msgstr "Gjuha u ndryshua në %s"
 
 msgid "Live webcam viewer featuring global locations"
-msgstr "Shikues i drejtpërdrejtë i kamerës së internetit me vendndodhje globale"
+msgstr ""
+"Shikues i drejtpërdrejtë i kamerës së internetit me vendndodhje globale"
 
 msgid "Live webcams from around the world"
 msgstr "Uebkamera të drejtpërdrejta nga e gjithë bota"
@@ -194,8 +195,12 @@ msgstr "Nuk ka webkamera të vlefshme në listën e luajtjes"
 msgid "No webcams to export"
 msgstr "Nuk ka të preferuar për eksport"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "OK = Informacion | CH-/CH+ = Para/Tjetër | BLU = Fav | LUAJ/PAUZË = Ndrysho | STOP = Ndal | EXIT = Dalje | nga Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informacion | CH-/CH+ = Para/Tjetër | BLU = Fav | LUAJ/PAUZË = Ndrysho "
+"| STOP = Ndal | EXIT = Dalje | nga Lululla"
 
 msgid "Play"
 msgstr "Luaj"
@@ -255,8 +260,12 @@ msgstr "Cilësimet"
 msgid "Settings functionality coming soon!"
 msgstr "Funksionaliteti i cilësimeve vjen së shpejti!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "Regjistrimet e SkylineWebcams luhen nga buqeta vetëm me shtojcën streamlink wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Regjistrimet e SkylineWebcams luhen nga buqeta vetëm me shtojcën streamlink "
+"wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -295,14 +304,37 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Ju tashmë po ekzekutoni versionin më të fundit: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "Regjistrimet në YouTube luhen nga buqeta vetëm me shtesën yt-dlp wrapper (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Regjistrimet në YouTube luhen nga buqeta vetëm me shtesën yt-dlp wrapper "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Të preferuarat tuaja"
 
+msgid "Search"
+msgstr "Kërko"
+
+msgid "New search"
+msgstr "Kërkim i ri"
+
+msgid "Search: %s"
+msgstr "Kërkim: %s"
+
+msgid "No results for: %s"
+msgstr "Asnjë rezultat për: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Kërko kamera, qytete, shtete, kategori"
+
+msgid "No webcams found"
+msgstr "Nuk u gjet asnjë kamerë"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Të preferuarat u eksportuan me sukses! Rinisni Enigma2 për t'i parë ato."
+#~ msgstr ""
+#~ "Të preferuarat u eksportuan me sukses! Rinisni Enigma2 për t'i parë ato."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "Gabim riprodhimi në YouTube"

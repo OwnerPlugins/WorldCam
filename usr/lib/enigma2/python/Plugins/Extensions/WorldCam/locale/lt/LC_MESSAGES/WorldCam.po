@@ -156,7 +156,8 @@ msgid "Language changed to %s"
 msgstr "Kalba pakeista į %s"
 
 msgid "Live webcam viewer featuring global locations"
-msgstr "Tiesioginė žiniatinklio kameros peržiūros priemonė su pasaulio vietovėmis"
+msgstr ""
+"Tiesioginė žiniatinklio kameros peržiūros priemonė su pasaulio vietovėmis"
 
 msgid "Live webcams from around the world"
 msgstr "Tiesioginės internetinės kameros iš viso pasaulio"
@@ -195,8 +196,12 @@ msgstr "Grojaraštyje nėra galiojančių internetinių kamerų"
 msgid "No webcams to export"
 msgstr "Nėra mėgstamų eksportuoti"
 
-msgid "OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = Stop | EXIT = Exit | by Lululla"
-msgstr "Gerai = Informacija | CH-/CH+ = Ankstesnis/Kitas | MĖLYNA = Fav | PLAY/PAUSE = Perjungti | STOP = Stop | EXIT = Išeiti | pateikė Lululla"
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Gerai = Informacija | CH-/CH+ = Ankstesnis/Kitas | MĖLYNA = Fav | PLAY/PAUSE"
+" = Perjungti | STOP = Stop | EXIT = Išeiti | pateikė Lululla"
 
 msgid "Play"
 msgstr "Žaisti"
@@ -256,8 +261,12 @@ msgstr "Nustatymai"
 msgid "Settings functionality coming soon!"
 msgstr "Nustatymų funkcija netrukus!"
 
-msgid "SkylineWebcams entries play from the bouquet only with the streamlink wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
-msgstr "SkylineWebcams įrašai paleidžiami iš puokštės tik naudojant „streamlink wrapper“ papildinį (enigma2-plugin-extensions-streamlinkwrapper)."
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams įrašai paleidžiami iš puokštės tik naudojant „streamlink "
+"wrapper“ papildinį (enigma2-plugin-extensions-streamlinkwrapper)."
 
 #, fuzzy
 msgid "Stream not available"
@@ -296,14 +305,38 @@ msgstr ""
 msgid "You are already running the latest version: {}"
 msgstr "Jau naudojate naujausią versiją: {}"
 
-msgid "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin (enigma2-plugin-extensions-ytdlpwrapper)."
-msgstr "„YouTube“ įrašai iš puokštės leidžiami tik naudojant yt-dlp įvyniojimo papildinį (enigma2-plugin-extensions-ytdlpwrapper)."
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"„YouTube“ įrašai iš puokštės leidžiami tik naudojant yt-dlp įvyniojimo "
+"papildinį (enigma2-plugin-extensions-ytdlpwrapper)."
 
 msgid "Your Favorites"
 msgstr "Jūsų mėgstamiausi"
 
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
-#~ msgstr "Mėgstamiausi sėkmingai eksportuoti! Iš naujo paleiskite Enigma2, kad pamatytumėte juos."
+#~ msgstr ""
+#~ "Mėgstamiausi sėkmingai eksportuoti! Iš naujo paleiskite Enigma2, kad "
+#~ "pamatytumėte juos."
 
 #~ msgid "YouTube playback error"
 #~ msgstr "„YouTube“ atkūrimo klaida"
