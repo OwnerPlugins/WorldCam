@@ -332,6 +332,18 @@ msgstr "חפש מצלמות, ערים, מדינות, קטגוריות"
 msgid "No webcams found"
 msgstr "לא נמצאו מצלמות"
 
+msgid "History"
+msgstr "היסטוריה"
+
+msgid "Clear all"
+msgstr "נקה הכול"
+
+msgid "No webcams watched yet"
+msgstr "עדיין לא נצפו מצלמות"
+
+msgid "Clear the whole history?"
+msgstr "לנקות את כל ההיסטוריה?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "המועדפים יוצאו בהצלחה! הפעל מחדש את Enigma2 כדי לראות אותם."
 

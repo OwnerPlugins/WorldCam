@@ -59,7 +59,7 @@ from .scraper import (
     SKYLINE_LANGUAGES, SkylineScraper, get_thumbnail_path, download_all_thumbnails
 )
 from .utils import (
-    CATEGORY_ICONS, FavoritesManager, Logger, b64decoder, disable_summary, get_category_icon,
+    CATEGORY_ICONS, FavoritesManager, HistoryManager, Logger, b64decoder, disable_summary, get_category_icon,
     get_country_code, get_current_language, get_flag_path, get_system_language,
     language_flag_mapping, reload_services, set_current_language, timer_connect,
 )
@@ -499,6 +499,7 @@ class WorldCamMainScreen(WebcamBaseScreen):
         self.categories = [
             {"key": "user_lists", "name": _("User Lists"), "icon": "user_lists.png", "screen": WorldCamLocalScreen},
             {"key": "favorites", "name": _("Favorites"), "icon": "favorite.png", "screen": WorldCamFavoritesScreen},
+            {"key": "history", "name": _("History"), "icon": "history.png", "screen": WorldCamHistoryScreen},
             {"key": "continents", "name": _("Continents"), "icon": "continents.png", "screen": WorldCamContinentScreen},
             {"key": "countries", "name": _("Countries"), "icon": "countries.png", "screen": WorldCamCountryScreen},
             {"key": "categories", "name": _("Categories"), "icon": "categories.png", "screen": WorldCamCategoryScreen},
@@ -718,6 +719,84 @@ class WorldCamFavoritesScreen(WebcamBaseScreen):
             
         self.session.open(MessageBox, message, MessageBox.TYPE_INFO if success else MessageBox.TYPE_ERROR)
 
+
+
+class WorldCamHistoryScreen(WebcamBaseScreen):
+    """Recently watched webcams (newest first)."""
+
+    def __init__(self, session, lang=None):
+        super().__init__(session, lang)
+        disable_summary(self)
+        self["title"] = Label(_("History"))
+        self["flag_icon"] = Pixmap()
+        self["language_label"] = Label(self.lang.upper())
+        self["paypal"] = Label(paypal())
+        self["key_red"] = Button(_("Exit"))
+        self["key_green"] = Button(_("Add/Remove"))
+        self["key_yellow"] = Button(_("Remove"))
+        self["key_blue"] = Button(_("Clear all"))
+        self["actions"] = HelpableActionMap(self, "WorldCamActions", {
+            "ok": self.on_item_selected, "cancel": self.close, "red": self.close,
+            "green": self.toggle_favorite, "yellow": self.remove_item,
+            "blue": self.ask_clear})
+        self.history = []
+        self.onLayoutFinish.append(self.load_history)
+        self.onLayoutFinish.append(self.set_flag_icon)
+
+    def load_history(self):
+        self.history = HistoryManager.load()
+        if not self.history:
+            showlist([], self["list"])
+            self["title"].setText(_("No webcams watched yet"))
+            return
+        self["title"].setText(_("History"))
+        rows = []
+        for h in self.history:
+            row = dict(h)
+            if h.get("time"):
+                row["name"] = "%s  (%s)" % (h.get("name", ""), h["time"])
+            rows.append(row)
+        showlist(rows, self["list"])
+        self["list"].setCurrentIndex(0)
+
+    def _selected(self):
+        index = self["list"].getCurrentIndex()
+        if index is None or index < 0 or index >= len(self.history):
+            return None, None
+        return index, self.history[index]
+
+    def on_item_selected(self):
+        index, _cam = self._selected()
+        if _cam is None:
+            return
+        self.session.openWithCallback(lambda *a: self.load_history(), WorldCamPlayer,
+                                      webcams=self.history, current_index=index)
+
+    def toggle_favorite(self):
+        _i, webcam = self._selected()
+        if not webcam:
+            return
+        if FavoritesManager.is_favorite(webcam["url"]):
+            FavoritesManager.remove_favorite(webcam["url"])
+            self.session.open(MessageBox, _("Removed from favorites"), MessageBox.TYPE_INFO, timeout=3)
+        else:
+            FavoritesManager.add_favorite(webcam["name"], webcam["url"], webcam.get("thumbnail"))
+            self.session.open(MessageBox, _("Added to favorites!"), MessageBox.TYPE_INFO, timeout=3)
+
+    def remove_item(self):
+        _i, webcam = self._selected()
+        if webcam and HistoryManager.remove(webcam["url"]):
+            self.load_history()
+
+    def ask_clear(self):
+        if self.history:
+            self.session.openWithCallback(self._clear_confirmed, MessageBox,
+                                          _("Clear the whole history?"), MessageBox.TYPE_YESNO)
+
+    def _clear_confirmed(self, answer):
+        if answer:
+            HistoryManager.clear()
+            self.load_history()
 
 class WorldCamLocalScreen(WebcamBaseScreen):
     def __init__(self, session, lang=None):
@@ -1277,11 +1356,12 @@ class WorldCamSearchScreen(WebcamBaseScreen):
         self["paypal"] = Label(paypal())
         self["key_red"] = Button(_("Exit"))
         self["key_green"] = Button(_("New search"))
-        self["key_yellow"] = Button()
-        self["key_blue"] = Button()
+        self["key_yellow"] = Button(_("Add/Remove"))
+        self["key_blue"] = Button(_("Menu"))
         self["actions"] = HelpableActionMap(self, "WorldCamActions", {
             "ok": self.on_item_selected, "cancel": self.close,
-            "red": self.close, "green": self.new_search})
+            "red": self.close, "green": self.new_search,
+            "yellow": self.toggle_favorite, "blue": self.open_context_menu})
         self.onLayoutFinish.append(self.start_search)
         self.onLayoutFinish.append(self.set_flag_icon)
 
@@ -1356,6 +1436,46 @@ class WorldCamSearchScreen(WebcamBaseScreen):
             self.session.open(WorldCamWebcamScreen, r["data"], lang=self.lang)
         else:
             self.session.open(WorldCamPlayer, webcams=self.webcams, current_index=self.webcams.index(r["data"]))
+
+    def _selected_webcam(self):
+        """The selected webcam, or None on a continent/country/category row."""
+        index = self["list"].getCurrentIndex()
+        if index is None or index < 0 or index >= len(self.results):
+            return None
+        r = self.results[index]
+        return r["data"] if r["kind"] == "webcam" else None
+
+    def toggle_favorite(self):
+        webcam = self._selected_webcam()
+        if not webcam:
+            return
+        if FavoritesManager.is_favorite(webcam["url"]):
+            FavoritesManager.remove_favorite(webcam["url"])
+            self.session.open(MessageBox, _("Removed from favorites"), MessageBox.TYPE_INFO, timeout=3)
+        else:
+            FavoritesManager.add_favorite(webcam["name"], webcam["url"], webcam.get("thumbnail"))
+            self.session.open(MessageBox, _("Added to favorites!"), MessageBox.TYPE_INFO, timeout=3)
+
+    def open_context_menu(self):
+        webcam = self._selected_webcam()
+        if not webcam:
+            return
+        is_fav = FavoritesManager.is_favorite(webcam["url"])
+        menu_items = [
+            (_("Remove from favorites"), "remove_fav") if is_fav else (_("Add to favorites"), "add_fav"),
+            (_("Play"), "play")]
+        self.session.openWithCallback(lambda choice: self._context_menu_callback(choice, webcam),
+                                      ChoiceBox, title=webcam["name"], list=menu_items)
+
+    def _context_menu_callback(self, choice, webcam):
+        if choice is None:
+            return
+        if choice[1] == "add_fav":
+            FavoritesManager.add_favorite(webcam["name"], webcam["url"], webcam.get("thumbnail"))
+        elif choice[1] == "remove_fav":
+            FavoritesManager.remove_favorite(webcam["url"])
+        elif choice[1] == "play" and webcam in self.webcams:
+            self.session.open(WorldCamPlayer, webcams=self.webcams, current_index=self.webcams.index(webcam))
 
     def new_search(self):
         from Screens.VirtualKeyBoard import VirtualKeyBoard

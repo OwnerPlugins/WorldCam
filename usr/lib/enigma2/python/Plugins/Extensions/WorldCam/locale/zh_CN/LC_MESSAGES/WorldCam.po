@@ -289,3 +289,15 @@ msgstr "搜索摄像头、城市、国家、类别"
 
 msgid "No webcams found"
 msgstr "未找到摄像头"
+
+msgid "History"
+msgstr "历史记录"
+
+msgid "Clear all"
+msgstr "全部清除"
+
+msgid "No webcams watched yet"
+msgstr "尚未观看任何摄像头"
+
+msgid "Clear the whole history?"
+msgstr "清除全部历史记录？"

@@ -332,6 +332,18 @@ msgstr "Претражи веб камере, градове, земље, кат
 msgid "No webcams found"
 msgstr "Нису пронађене веб камере"
 
+msgid "History"
+msgstr "Историја"
+
+msgid "Clear all"
+msgstr "Обриши све"
+
+msgid "No webcams watched yet"
+msgstr "Још нисте гледали веб камере"
+
+msgid "Clear the whole history?"
+msgstr "Обрисати целу историју?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Фаворити су успешно извезени! Поново покрените Енигма2 да бисте их видели."

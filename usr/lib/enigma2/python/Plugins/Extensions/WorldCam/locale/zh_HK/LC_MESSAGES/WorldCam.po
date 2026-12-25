@@ -329,6 +329,18 @@ msgstr "搜尋攝影機、城市、國家、類別"
 msgid "No webcams found"
 msgstr "找不到攝影機"
 
+msgid "History"
+msgstr "歷史紀錄"
+
+msgid "Clear all"
+msgstr "全部清除"
+
+msgid "No webcams watched yet"
+msgstr "尚未觀看任何攝影機"
+
+msgid "Clear the whole history?"
+msgstr "清除全部歷史紀錄？"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "收藏夾匯出成功！重新啟動 Enigma2 即可看到它們。"
 

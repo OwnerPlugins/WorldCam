@@ -332,6 +332,18 @@ msgstr "Sök webbkameror, städer, länder, kategorier"
 msgid "No webcams found"
 msgstr "Inga webbkameror hittades"
 
+msgid "History"
+msgstr "Historik"
+
+msgid "Clear all"
+msgstr "Rensa allt"
+
+msgid "No webcams watched yet"
+msgstr "Inga webbkameror visade ännu"
+
+msgid "Clear the whole history?"
+msgstr "Rensa hela historiken?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr "Favoriter har exporterats! Starta om Enigma2 för att se dem."
 

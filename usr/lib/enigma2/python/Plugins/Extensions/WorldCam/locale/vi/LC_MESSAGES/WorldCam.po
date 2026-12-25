@@ -306,6 +306,18 @@ msgstr "Tìm webcam, thành phố, quốc gia, danh mục"
 msgid "No webcams found"
 msgstr "Không tìm thấy webcam"
 
+msgid "History"
+msgstr "Lịch sử"
+
+msgid "Clear all"
+msgstr "Xóa tất cả"
+
+msgid "No webcams watched yet"
+msgstr "Chưa xem webcam nào"
+
+msgid "Clear the whole history?"
+msgstr "Xóa toàn bộ lịch sử?"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "Chức năng cài đặt sắp ra mắt!"
 

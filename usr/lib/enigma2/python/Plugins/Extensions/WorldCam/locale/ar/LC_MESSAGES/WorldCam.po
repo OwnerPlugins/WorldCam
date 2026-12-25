@@ -281,3 +281,15 @@ msgstr "ابحث عن كاميرات، مدن، دول، فئات"
 
 msgid "No webcams found"
 msgstr "لم يتم العثور على كاميرات"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Clear all"
+msgstr "مسح الكل"
+
+msgid "No webcams watched yet"
+msgstr "لم تشاهد أي كاميرا بعد"
+
+msgid "Clear the whole history?"
+msgstr "مسح السجل بالكامل؟"

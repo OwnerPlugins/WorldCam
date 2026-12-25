@@ -332,6 +332,18 @@ msgstr "Kërko kamera, qytete, shtete, kategori"
 msgid "No webcams found"
 msgstr "Nuk u gjet asnjë kamerë"
 
+msgid "History"
+msgstr "Historiku"
+
+msgid "Clear all"
+msgstr "Fshi të gjitha"
+
+msgid "No webcams watched yet"
+msgstr "Ende asnjë kamerë e parë"
+
+msgid "Clear the whole history?"
+msgstr "Të fshihet i gjithë historiku?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Të preferuarat u eksportuan me sukses! Rinisni Enigma2 për t'i parë ato."

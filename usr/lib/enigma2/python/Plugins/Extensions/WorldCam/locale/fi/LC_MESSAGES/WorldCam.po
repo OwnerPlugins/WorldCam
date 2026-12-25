@@ -333,6 +333,18 @@ msgstr "Hae webkameroita, kaupunkeja, maita, luokkia"
 msgid "No webcams found"
 msgstr "Webkameroita ei löytynyt"
 
+msgid "History"
+msgstr "Historia"
+
+msgid "Clear all"
+msgstr "Tyhjennä kaikki"
+
+msgid "No webcams watched yet"
+msgstr "Ei vielä katsottuja webkameroita"
+
+msgid "Clear the whole history?"
+msgstr "Tyhjennetäänkö koko historia?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Suosikkien vienti onnistui! Käynnistä Enigma2 uudelleen nähdäksesi ne."

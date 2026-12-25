@@ -331,6 +331,18 @@ msgstr ""
 msgid "No webcams found"
 msgstr ""
 
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "ចំណូលចិត្តបាននាំចេញដោយជោគជ័យ! ចាប់ផ្ដើម Enigma2 ឡើងវិញ ដើម្បីមើលពួកវា។"

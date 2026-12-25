@@ -42,6 +42,7 @@ from .scraper import SkylineScraper
 from .utils import (
     AspectManager,
     FavoritesManager,
+    HistoryManager,
     Logger,
     disable_summary,
     is_youtube_url,
@@ -409,22 +410,30 @@ class WorldCamPlayer(
                 return f"http://127.0.0.1:8088/{target_url}"
             return f"{wrapper}://{target_url}"
 
-        if is_youtube_url(url):
+        def youtube_stream(target_url):
             wrapper = config.plugins.WorldCam.youtube_wrapper.value
-            if wrapper == "auto":
-                wrapper = "yt-dlp"
-            return apply_wrapper(url, wrapper), None
+            if wrapper in ("yt-dlp", "auto"):
+                # Resolve the direct stream with yt-dlp here (no wrapper plugin needed)
+                from .youtube_helper import resolve_youtube
+                resolved, err = resolve_youtube(target_url)
+                if resolved:
+                    return resolved, None
+                self.logger.warning("yt-dlp resolve failed (%s), using the %s wrapper" % (
+                    err, "streamlink" if wrapper == "auto" else "yt-dlp"))
+                # auto: fall back to streamlink; yt-dlp: to the yt-dlp wrapper plugin
+                wrapper = "streamlink" if wrapper == "auto" else "yt-dlp"
+            return apply_wrapper(target_url, wrapper), None
+
+        if is_youtube_url(url):
+            return youtube_stream(url)
 
         stream_url = self.scraper.get_stream_url(url)
         if not stream_url:
             return None, _("Could not extract video stream")
-            
+
         if is_youtube_url(stream_url):
-            wrapper = config.plugins.WorldCam.youtube_wrapper.value
-            if wrapper == "auto":
-                wrapper = "yt-dlp"
-            return apply_wrapper(stream_url, wrapper), None
-            
+            return youtube_stream(stream_url)
+
         return stream_url, None
 
     def _stream_resolved(self, result, request_id, title):
@@ -437,6 +446,10 @@ class WorldCamPlayer(
         resolved, error = result
         if resolved:
             self.logger.info(f"Stream URL: {resolved[:80]}...")
+            try:
+                HistoryManager.add(self.get_current_webcam())
+            except Exception as e:
+                self.logger.warning("History not saved: %s" % str(e))
             self.play_stream(resolved, title)
             return
 

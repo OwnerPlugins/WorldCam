@@ -305,6 +305,18 @@ msgstr ""
 msgid "No webcams found"
 msgstr ""
 
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "সেটিংস কার্যকারিতা শীঘ্রই আসছে!"
 

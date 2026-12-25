@@ -332,6 +332,18 @@ msgstr "Caută camere web, orașe, țări, categorii"
 msgid "No webcams found"
 msgstr "Nu s-au găsit camere web"
 
+msgid "History"
+msgstr "Istoric"
+
+msgid "Clear all"
+msgstr "Șterge tot"
+
+msgid "No webcams watched yet"
+msgstr "Nicio cameră web vizionată încă"
+
+msgid "Clear the whole history?"
+msgstr "Ștergi tot istoricul?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Favoritele au fost exportate cu succes! Reporniți Enigma2 pentru a le vedea."

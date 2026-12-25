@@ -348,6 +348,18 @@ msgstr "Hľadať webkamery, mestá, krajiny, kategórie"
 msgid "No webcams found"
 msgstr "Nenašli sa žiadne webkamery"
 
+msgid "History"
+msgstr "História"
+
+msgid "Clear all"
+msgstr "Vymazať všetko"
+
+msgid "No webcams watched yet"
+msgstr "Zatiaľ žiadne pozreté webkamery"
+
+msgid "Clear the whole history?"
+msgstr "Vymazať celú históriu?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Obľúbené položky boli úspešne exportované! Reštartujte Enigmu2, aby ste ich "

@@ -306,6 +306,18 @@ msgstr "ウェブカメラ、都市、国、カテゴリを検索"
 msgid "No webcams found"
 msgstr "ウェブカメラが見つかりません"
 
+msgid "History"
+msgstr "履歴"
+
+msgid "Clear all"
+msgstr "すべて消去"
+
+msgid "No webcams watched yet"
+msgstr "まだ視聴したウェブカメラはありません"
+
+msgid "Clear the whole history?"
+msgstr "履歴をすべて消去しますか？"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "設定機能は近日公開予定です。"
 

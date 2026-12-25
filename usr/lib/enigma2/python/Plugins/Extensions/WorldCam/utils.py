@@ -309,6 +309,61 @@ def resolve_skyline_youtube(urls):
     return found
 
 
+HISTORY_FILE = join(
+    eEnv.resolve("${sysconfdir}/enigma2"), "worldcam_history.json")
+HISTORY_MAX = 50
+
+
+class HistoryManager:
+    """Recently watched webcams, newest first (max HISTORY_MAX)."""
+
+    @staticmethod
+    def load():
+        if not exists(HISTORY_FILE):
+            return []
+        try:
+            with open(HISTORY_FILE, "r", encoding="utf-8") as f:
+                data = load(f)
+            return data if isinstance(data, list) else []
+        except Exception as e:
+            Logger().error("Error loading history: %s" % str(e))
+            return []
+
+    @staticmethod
+    def save(items):
+        try:
+            with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+                dump(items[:HISTORY_MAX], f, indent=4, ensure_ascii=False)
+            return True
+        except Exception as e:
+            Logger().error("Error saving history: %s" % str(e))
+            return False
+
+    @staticmethod
+    def add(webcam):
+        """Put a watched webcam on top of the history."""
+        url = (webcam or {}).get("url")
+        if not url:
+            return False
+        items = [h for h in HistoryManager.load() if h.get("url") != url]
+        entry = {"name": webcam.get("name", ""), "url": url,
+                 "time": strftime("%Y-%m-%d %H:%M")}
+        if webcam.get("thumbnail"):
+            entry["thumbnail"] = webcam["thumbnail"]
+        items.insert(0, entry)
+        return HistoryManager.save(items)
+
+    @staticmethod
+    def remove(url):
+        items = HistoryManager.load()
+        new_items = [h for h in items if h.get("url") != url]
+        return len(new_items) != len(items) and HistoryManager.save(new_items)
+
+    @staticmethod
+    def clear():
+        return HistoryManager.save([])
+
+
 class FavoritesManager:
     @staticmethod
     def _migrate_old_file():

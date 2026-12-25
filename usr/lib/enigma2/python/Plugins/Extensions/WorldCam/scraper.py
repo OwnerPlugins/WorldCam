@@ -202,9 +202,15 @@ class SkylineScraper:
                 elif relative_url.startswith("http"):
                     return relative_url
 
-            yt_match = search(r'videoId\s*:\s*[\'"]([^\'"]+)[\'"]', content)
+            yt_match = search(r'videoId\s*:\s*[\'"]([\w-]{11})[\'"]', content)
             if yt_match:
                 return "https://www.youtube.com/watch?v=" + yt_match.group(1)
+
+            # "From the Web" pages may embed YouTube in an <iframe>
+            # (youtube.com/embed/ID or youtube-nocookie.com/embed/ID)
+            yt_embed = search(r'youtube(?:-nocookie)?\.com/embed/([\w-]{11})', content)
+            if yt_embed:
+                return "https://www.youtube.com/watch?v=" + yt_embed.group(1)
         except Exception as e:
             self.logger.error(f"Error parsing stream URL from {webcam_page_url}: {str(e)}")
         return None

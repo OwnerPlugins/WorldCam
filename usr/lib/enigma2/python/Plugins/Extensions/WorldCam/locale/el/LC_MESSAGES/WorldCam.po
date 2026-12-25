@@ -292,3 +292,15 @@ msgstr "Αναζήτηση webcam, πόλεων, χωρών, κατηγοριώ�
 
 msgid "No webcams found"
 msgstr "Δεν βρέθηκαν webcam"
+
+msgid "History"
+msgstr "Ιστορικό"
+
+msgid "Clear all"
+msgstr "Διαγραφή όλων"
+
+msgid "No webcams watched yet"
+msgstr "Δεν έχετε δει ακόμη webcam"
+
+msgid "Clear the whole history?"
+msgstr "Διαγραφή όλου του ιστορικού;"

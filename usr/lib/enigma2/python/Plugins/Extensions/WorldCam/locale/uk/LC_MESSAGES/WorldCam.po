@@ -284,3 +284,15 @@ msgstr "Пошук вебкамер, міст, країн, категорій"
 
 msgid "No webcams found"
 msgstr "Вебкамери не знайдено"
+
+msgid "History"
+msgstr "Історія"
+
+msgid "Clear all"
+msgstr "Очистити все"
+
+msgid "No webcams watched yet"
+msgstr "Ви ще не переглядали вебкамери"
+
+msgid "Clear the whole history?"
+msgstr "Очистити всю історію?"

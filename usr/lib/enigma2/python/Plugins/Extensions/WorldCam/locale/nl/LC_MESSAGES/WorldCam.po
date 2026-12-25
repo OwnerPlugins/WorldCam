@@ -292,3 +292,15 @@ msgstr "Zoek webcams, steden, landen, categorieën"
 
 msgid "No webcams found"
 msgstr "Geen webcams gevonden"
+
+msgid "History"
+msgstr "Geschiedenis"
+
+msgid "Clear all"
+msgstr "Alles wissen"
+
+msgid "No webcams watched yet"
+msgstr "Nog geen webcams bekeken"
+
+msgid "Clear the whole history?"
+msgstr "Hele geschiedenis wissen?"

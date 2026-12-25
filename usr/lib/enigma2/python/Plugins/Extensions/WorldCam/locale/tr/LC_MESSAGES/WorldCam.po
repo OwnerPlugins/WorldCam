@@ -283,3 +283,15 @@ msgstr "Web kamerası, şehir, ülke, kategori ara"
 
 msgid "No webcams found"
 msgstr "Web kamerası bulunamadı"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Clear all"
+msgstr "Tümünü temizle"
+
+msgid "No webcams watched yet"
+msgstr "Henüz izlenen web kamerası yok"
+
+msgid "Clear the whole history?"
+msgstr "Tüm geçmiş temizlensin mi?"

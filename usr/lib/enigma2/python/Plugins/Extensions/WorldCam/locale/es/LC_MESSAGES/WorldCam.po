@@ -283,3 +283,15 @@ msgstr "Buscar webcams, ciudades, países, categorías"
 
 msgid "No webcams found"
 msgstr "No se encontraron webcams"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Clear all"
+msgstr "Borrar todo"
+
+msgid "No webcams watched yet"
+msgstr "Aún no has visto webcams"
+
+msgid "Clear the whole history?"
+msgstr "¿Borrar todo el historial?"

@@ -332,6 +332,18 @@ msgstr "Iskanje spletnih kamer, mest, držav, kategorij"
 msgid "No webcams found"
 msgstr "Ni najdenih spletnih kamer"
 
+msgid "History"
+msgstr "Zgodovina"
+
+msgid "Clear all"
+msgstr "Počisti vse"
+
+msgid "No webcams watched yet"
+msgstr "Še niste gledali spletnih kamer"
+
+msgid "Clear the whole history?"
+msgstr "Počistim celotno zgodovino?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "Priljubljene so uspešno izvožene! Znova zaženite Enigmo2, da jih vidite."

@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/Belfagor2005/WorldCam">
-    <img src="https://img.shields.io/badge/Version-8.2-blue.svg" alt="Version">
+    <img src="https://img.shields.io/badge/Version-8.3-blue.svg" alt="Version">
   </a>
   <a href="https://www.enigma2.net">
     <img src="https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg" alt="Enigma2">
@@ -40,6 +40,21 @@ Completely rewritten and optimized since version **8.0**, the plugin now offers 
 </p>
 
 ---
+## 🚀 What's new in version 8.3
+
+🕘 **Added: watch history**
+New **History** entry in the main menu with the last 50 webcams watched (newest first, with date and time).
+**OK** plays · **Green** adds/removes from Favorites · **Yellow** removes the entry · **Blue** clears the whole history.
+
+⭐ **Added: favorites from Global Search**
+In the search results **Yellow** adds/removes the selected webcam from Favorites and **Blue** opens a menu (Add/Remove favorites, Play).
+
+🛠️ **Fixed: YouTube cams in "From the Web"**
+Pages that embed YouTube in an `<iframe>` (`youtube.com/embed` or `youtube-nocookie.com/embed`) now play in the plugin and are exported to bouquets as YouTube links.
+
+🛠️ **Fixed: YouTube playback**
+With the YouTube wrapper set to **yt-dlp** or **Auto** the player resolves the stream with yt-dlp directly; if that fails it falls back to the yt-dlp wrapper (yt-dlp) or to Streamlink (Auto).
+
 ## 🚀 What's new in version 8.2
 
 🔍 **Global search (Green button)**

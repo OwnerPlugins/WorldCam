@@ -348,6 +348,18 @@ msgstr "Webkamerák, városok, országok, kategóriák keresése"
 msgid "No webcams found"
 msgstr "Nem található webkamera"
 
+msgid "History"
+msgstr "Előzmények"
+
+msgid "Clear all"
+msgstr "Összes törlése"
+
+msgid "No webcams watched yet"
+msgstr "Még nem néztél webkamerát"
+
+msgid "Clear the whole history?"
+msgstr "Törlöd az összes előzményt?"
+
 #~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
 #~ msgstr ""
 #~ "A kedvencek sikeresen exportálva! A megtekintéséhez indítsa újra az "

@@ -292,3 +292,15 @@ msgstr "Hledat webkamery, města, země, kategorie"
 
 msgid "No webcams found"
 msgstr "Nenalezeny žádné webkamery"
+
+msgid "History"
+msgstr "Historie"
+
+msgid "Clear all"
+msgstr "Vymazat vše"
+
+msgid "No webcams watched yet"
+msgstr "Zatím žádné zhlédnuté webkamery"
+
+msgid "Clear the whole history?"
+msgstr "Vymazat celou historii?"

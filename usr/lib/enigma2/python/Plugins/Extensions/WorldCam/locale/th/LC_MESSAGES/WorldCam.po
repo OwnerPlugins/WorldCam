@@ -305,6 +305,18 @@ msgstr "ค้นหาเว็บแคม เมือง ประเทศ 
 msgid "No webcams found"
 msgstr "ไม่พบเว็บแคม"
 
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Clear all"
+msgstr "ล้างทั้งหมด"
+
+msgid "No webcams watched yet"
+msgstr "ยังไม่ได้ดูเว็บแคม"
+
+msgid "Clear the whole history?"
+msgstr "ล้างประวัติทั้งหมดหรือไม่?"
+
 #~ msgid "Settings functionality coming soon!"
 #~ msgstr "ฟังก์ชั่นการตั้งค่าจะมาเร็ว ๆ นี้!"
 

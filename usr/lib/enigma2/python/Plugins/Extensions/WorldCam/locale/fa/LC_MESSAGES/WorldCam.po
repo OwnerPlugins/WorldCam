@@ -283,3 +283,15 @@ msgstr "جستجوی وب‌کم، شهر، کشور، دسته"
 
 msgid "No webcams found"
 msgstr "وب‌کمی یافت نشد"
+
+msgid "History"
+msgstr "تاریخچه"
+
+msgid "Clear all"
+msgstr "پاک کردن همه"
+
+msgid "No webcams watched yet"
+msgstr "هنوز وب‌کمی دیده نشده"
+
+msgid "Clear the whole history?"
+msgstr "کل تاریخچه پاک شود؟"
