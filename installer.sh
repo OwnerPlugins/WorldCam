@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.5'
-changelog='Fixed flickering on OpenPLi; original pictures restored'
+version='8.6'
+changelog='Fixed crash on update and on About in some languages (Polish, Russian, Italian...)'
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

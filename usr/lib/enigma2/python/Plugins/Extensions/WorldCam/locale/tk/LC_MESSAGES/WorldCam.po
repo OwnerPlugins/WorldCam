@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "Eksport şowsuz:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "% D web kameralaryny '% s' -e eksport etdi"
+msgstr "%d web kameralaryny '%s' -e eksport etdi"
 
 msgid "Favorites"
 msgstr "Halanýanlar"

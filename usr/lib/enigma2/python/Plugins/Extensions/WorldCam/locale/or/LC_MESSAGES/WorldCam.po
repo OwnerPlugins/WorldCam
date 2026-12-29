@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "ରପ୍ତାନି ବିଫଳ ହେଲା:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "% D ୱେବକ୍ୟାମକୁ '% s' କୁ ରପ୍ତାନି କରାଯାଇଛି |"
+msgstr "%d ୱେବକ୍ୟାମକୁ '%s' କୁ ରପ୍ତାନି କରାଯାଇଛି |"
 
 msgid "Favorites"
 msgstr "ପସନ୍ଦଗୁଡିକ"

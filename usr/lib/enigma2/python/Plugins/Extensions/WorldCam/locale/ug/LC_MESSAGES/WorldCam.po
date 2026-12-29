@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "ئېكسپورت مەغلۇپ بولدى:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "% D تور كامېراسى '% s' غا چىقىرىلدى"
+msgstr "%d تور كامېراسى '%s' غا چىقىرىلدى"
 
 msgid "Favorites"
 msgstr "ياقتۇرىدىغانلار"

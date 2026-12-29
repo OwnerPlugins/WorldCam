@@ -8,11 +8,13 @@ from Components.config import config, ConfigSubsection, ConfigSelection
 from Components.Language import language
 from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 
+from .safe_text import checked
+
 __author__ = "Lululla"
 __email__ = "ekekaz@gmail.com"
 __copyright__ = 'Copyright (c) 2024 Lululla'
 __license__ = "GPL-v2"
-__version__ = "8.5"
+__version__ = "8.6"
 
 PLUGIN_VERSION = __version__
 PLUGIN_PATH = dirname(__file__)
@@ -34,7 +36,7 @@ def _(txt):
         return ""
     translated = gettext.dgettext(PluginLanguageDomain, txt)
     if translated:
-        return translated
+        return checked(txt, translated)
     print(f"[{PluginLanguageDomain}] fallback to default translation for {txt}")
     return gettext.gettext(txt)
 

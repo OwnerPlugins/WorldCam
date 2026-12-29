@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "निर्यात असफल भयो:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "'%s' मा %d वेबक्यामहरू निर्यात गरियो"
+msgstr ""
 
 msgid "Favorites"
 msgstr "मनपर्नेहरू"

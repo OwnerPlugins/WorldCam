@@ -84,7 +84,7 @@ msgid "Export workers"
 msgstr "রপ্তানি"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "'%s' এ %d ওয়েবক্যাম রপ্তানি করা হয়েছে"
+msgstr ""
 
 #, fuzzy
 msgid "Exporting... Please wait"

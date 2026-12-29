@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "Экспорт уңышсыз:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "% D веб-камераларны '% s' га экспортладылар"
+msgstr "%d веб-камераларны '%s' га экспортладылар"
 
 msgid "Favorites"
 msgstr "Фаворитлар"
