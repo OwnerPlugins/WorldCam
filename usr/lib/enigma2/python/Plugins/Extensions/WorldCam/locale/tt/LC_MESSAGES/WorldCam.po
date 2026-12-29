@@ -146,13 +146,13 @@ msgid "Forum support: www.corvoboys.org"
 msgstr "Форум ярдәме: www.corvoboys.org"
 
 msgid "GitHub: %s"
-msgstr "GitHub:% s"
+msgstr "GitHub:%s"
 
 msgid "Included playlists and sources:"
 msgstr "Плейлистлар һәм чыганаклар кертелгән:"
 
 msgid "Language changed to %s"
-msgstr "Тел% s итеп үзгәрде"
+msgstr "Тел%s итеп үзгәрде"
 
 msgid "Live webcam viewer featuring global locations"
 msgstr "Глобаль урнашкан веб-камера тамашачысы"
@@ -226,7 +226,7 @@ msgid "Removed from favorites"
 msgstr "Фаворитлардан алынды"
 
 msgid "Removed from favorites: %s"
-msgstr "Фаворитлардан алынды:% s"
+msgstr "Фаворитлардан алынды:%s"
 
 #, fuzzy
 msgid "Resolving YouTube stream..."
@@ -283,7 +283,7 @@ msgid "Update Aborted!"
 msgstr "Яңартылган!"
 
 msgid "Update encountered an error (code: %s)"
-msgstr "Яңарту хата белән очрашты (код:% s)"
+msgstr "Яңарту хата белән очрашты (код:%s)"
 
 msgid "Update plugin"
 msgstr "Плагинны яңарту"
@@ -295,7 +295,7 @@ msgid "User Lists"
 msgstr "Кулланучылар исемлеге"
 
 msgid "WorldCam v%s"
-msgstr "WorldCam v% s"
+msgstr "WorldCam v%s"
 
 msgid "WorldCam v{}"
 msgstr "WorldCam v {}"

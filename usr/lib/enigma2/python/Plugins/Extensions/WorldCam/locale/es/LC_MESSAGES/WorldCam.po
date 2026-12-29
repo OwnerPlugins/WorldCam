@@ -56,7 +56,7 @@ msgid "Error switching webcam"
 msgstr "Error al cambiar la cámara web"
 
 msgid "Exit"
-msgstr "Salida"
+msgstr "Salir"
 
 msgid "Export"
 msgstr "Exportar"
@@ -154,7 +154,7 @@ msgstr ""
 "Lululla"
 
 msgid "Play"
-msgstr "Jugar"
+msgstr "Reproducir"
 
 msgid "Play/pause not supported for this stream"
 msgstr "Reproducir/pausar no es compatible con esta transmisión"
@@ -175,7 +175,7 @@ msgid "Removed from favorites"
 msgstr "Eliminado de favoritos"
 
 msgid "Save"
-msgstr "Ahorrar"
+msgstr "Guardar"
 
 msgid "Select"
 msgstr "Seleccionar"

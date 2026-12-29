@@ -175,7 +175,7 @@ msgid "Removed from favorites"
 msgstr "Usunięto z ulubionych"
 
 msgid "Save"
-msgstr "Ratować"
+msgstr "Zapisz"
 
 msgid "Select"
 msgstr "Wybierz"

@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "ਨਿਰਯਾਤ ਅਸਫਲ:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "'%s' ਵਿੱਚ %d ਵੈਬਕੈਮ ਨਿਰਯਾਤ ਕੀਤੇ ਗਏ"
+msgstr ""
 
 msgid "Favorites"
 msgstr "ਮਨਪਸੰਦ"

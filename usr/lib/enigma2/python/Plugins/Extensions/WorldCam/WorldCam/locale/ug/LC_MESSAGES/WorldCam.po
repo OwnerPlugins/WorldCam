@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "ئېكسپورت مەغلۇپ بولدى:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "% D تور كامېراسى '% s' غا چىقىرىلدى"
+msgstr "%d تور كامېراسى '%s' غا چىقىرىلدى"
 
 msgid "Favorites"
 msgstr "ياقتۇرىدىغانلار"
@@ -146,13 +146,13 @@ msgid "Forum support: www.corvoboys.org"
 msgstr "مۇنبەرنى قوللاش: www.corvoboys.org"
 
 msgid "GitHub: %s"
-msgstr "GitHub:% s"
+msgstr "GitHub:%s"
 
 msgid "Included playlists and sources:"
 msgstr "قويۇش تىزىملىكى ۋە مەنبەلەرنى ئۆز ئىچىگە ئالىدۇ:"
 
 msgid "Language changed to %s"
-msgstr "تىل% s غا ئۆزگەردى"
+msgstr "تىل%s غا ئۆزگەردى"
 
 msgid "Live webcam viewer featuring global locations"
 msgstr "يەر شارى ئورۇنلىرى بار نەق مەيدان كامېرا كۆرگۈچى"
@@ -226,7 +226,7 @@ msgid "Removed from favorites"
 msgstr "ياقتۇرىدىغانلاردىن ئۆچۈرۈلدى"
 
 msgid "Removed from favorites: %s"
-msgstr "ياقتۇرىدىغانلاردىن چىقىرىۋېتىلدى:% s"
+msgstr "ياقتۇرىدىغانلاردىن چىقىرىۋېتىلدى:%s"
 
 #, fuzzy
 msgid "Resolving YouTube stream..."
@@ -283,7 +283,7 @@ msgid "Update Aborted!"
 msgstr "يېڭىلانغان ئەمەلدىن قالدۇرۇلدى!"
 
 msgid "Update encountered an error (code: %s)"
-msgstr "يېڭىلاش خاتالىققا يولۇقتى (كود:% s)"
+msgstr "يېڭىلاش خاتالىققا يولۇقتى (كود:%s)"
 
 msgid "Update plugin"
 msgstr "قىستۇرمىنى يېڭىلاڭ"
@@ -295,7 +295,7 @@ msgid "User Lists"
 msgstr "ئىشلەتكۈچى تىزىملىكى"
 
 msgid "WorldCam v%s"
-msgstr "WorldCam v% s"
+msgstr "WorldCam v%s"
 
 msgid "WorldCam v{}"
 msgstr "WorldCam v {}"

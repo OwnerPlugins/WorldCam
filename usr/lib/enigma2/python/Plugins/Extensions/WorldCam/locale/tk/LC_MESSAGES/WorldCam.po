@@ -146,13 +146,13 @@ msgid "Forum support: www.corvoboys.org"
 msgstr "Forum goldawy: www.corvoboys.org"
 
 msgid "GitHub: %s"
-msgstr "GitHub:% s"
+msgstr "GitHub:%s"
 
 msgid "Included playlists and sources:"
 msgstr "Goşulan sanaw sanawlary we çeşmeler:"
 
 msgid "Language changed to %s"
-msgstr "Dil% s üýtgedi"
+msgstr "Dil%s üýtgedi"
 
 msgid "Live webcam viewer featuring global locations"
 msgstr "Global ýerleri görkezýän göni web kamera tomaşaçysy"
@@ -226,7 +226,7 @@ msgid "Removed from favorites"
 msgstr "Halanýanlardan aýryldy"
 
 msgid "Removed from favorites: %s"
-msgstr "Halanýanlardan aýryldy:% s"
+msgstr "Halanýanlardan aýryldy:%s"
 
 #, fuzzy
 msgid "Resolving YouTube stream..."
@@ -283,7 +283,7 @@ msgid "Update Aborted!"
 msgstr "Täzelenme ýatyryldy!"
 
 msgid "Update encountered an error (code: %s)"
-msgstr "Täzelenme säwlik bilen ýüzbe-ýüz boldy (kod:% s)"
+msgstr "Täzelenme säwlik bilen ýüzbe-ýüz boldy (kod:%s)"
 
 msgid "Update plugin"
 msgstr "Plagini täzeläň"
@@ -295,7 +295,7 @@ msgid "User Lists"
 msgstr "Ulanyjy sanawlary"
 
 msgid "WorldCam v%s"
-msgstr "WorldCam v% s"
+msgstr "WorldCam v%s"
 
 msgid "WorldCam v{}"
 msgstr "WorldCam v {}"
