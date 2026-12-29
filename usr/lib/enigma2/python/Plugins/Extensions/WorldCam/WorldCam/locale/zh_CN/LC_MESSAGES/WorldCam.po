@@ -1,0 +1,303 @@
+# zh_CN translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: zh_CN <ekekaz@gmail.com>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "关于"
+
+msgid "Add to favorites"
+msgstr "添加到收藏夹"
+
+msgid "Add/Remove"
+msgstr "添加/删除"
+
+msgid "Added to favorites!"
+msgstr "已添加至收藏夹！"
+
+msgid "Categories"
+msgstr "类别"
+
+msgid "Change language"
+msgstr "更改语言"
+
+msgid "Continents"
+msgstr "大陆"
+
+msgid "Could not extract video stream"
+msgstr "无法提取视频流"
+
+msgid "Countries"
+msgstr "国家"
+
+msgid "Country"
+msgstr "国家"
+
+msgid "Empty or missing playlist"
+msgstr "播放列表为空或缺失"
+
+msgid "Error adding favorite"
+msgstr "添加收藏夹时出错"
+
+msgid "Error removing favorite"
+msgstr "删除收藏夹时出错"
+
+msgid "Error switching webcam"
+msgstr "切换网络摄像头时出错"
+
+msgid "Exit"
+msgstr "出口"
+
+msgid "Export"
+msgstr "出口"
+
+msgid "Export All to Bouquet"
+msgstr "全部导出到花束"
+
+msgid "Export delay"
+msgstr "出口延迟"
+
+msgid "Export failed"
+msgstr "导出失败"
+
+msgid "Export failed: "
+msgstr "导出失败： "
+
+msgid "Export workers"
+msgstr "出口工人"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "已将 %d 个网络摄像头导出到“%s”"
+
+msgid "Exporting... Please wait"
+msgstr "正在导出...请稍候"
+
+msgid "Favorites"
+msgstr "收藏夹"
+
+msgid "Image Type"
+msgstr "图片类型"
+
+msgid "Language changed to %s"
+msgstr "语言更改为 %s"
+
+msgid ""
+"Like this plugin?\n"
+"Buy me a coffee by scanning QR code.\n"
+"Your support keeps development alive!\n"
+msgstr ""
+"喜欢这个插件吗？\n"
+"扫描二维码给我买杯咖啡。\n"
+"您的支持让开发充满活力！\n"
+
+msgid "Live webcams from around the world"
+msgstr "来自世界各地的实时网络摄像头"
+
+msgid "Loading stream..."
+msgstr "无法提取 YouTube 流"
+
+msgid "Loading..."
+msgstr "正在升级..."
+
+msgid "Menu"
+msgstr "菜单"
+
+msgid ""
+"New version %(version)s available\n"
+"\n"
+"Changelog:\n"
+"%(changelog)s\n"
+"\n"
+"Do you want to install it now?"
+msgstr ""
+"新版本 %(version)s 可用\n"
+"\n"
+"更改日志：\n"
+"%(changelog)s\n"
+"\n"
+"您想立即安装吗？"
+
+msgid "No favorites to export"
+msgstr "没有可导出的收藏夹"
+
+msgid "No favorites yet"
+msgstr "还没有收藏夹"
+
+msgid "No playlists found"
+msgstr "未找到播放列表"
+
+msgid "No valid streams found"
+msgstr "未找到播放列表"
+
+msgid "No valid webcams in playlist"
+msgstr "播放列表中没有有效的网络摄像头"
+
+msgid "No webcams to export"
+msgstr "没有可导出的收藏夹"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr "确定=信息| CH-/CH+ = 上一个/下一个 |蓝色 = 最爱 |播放/暂停=切换|停止=停止|退出=退出|通过卢卢拉"
+
+msgid "Play"
+msgstr "玩"
+
+msgid "Play/pause not supported for this stream"
+msgstr "此流不支持播放/暂停"
+
+msgid "Playback error"
+msgstr "播放错误"
+
+msgid "Playback failed!"
+msgstr "播放失败！"
+
+msgid "Remove"
+msgstr "消除"
+
+msgid "Remove from favorites"
+msgstr "从收藏夹中删除"
+
+msgid "Removed from favorites"
+msgstr "已从收藏夹中删除"
+
+msgid "Save"
+msgstr "节省"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Select an option"
+msgstr "选择一个选项"
+
+msgid "Select language"
+msgstr "选择语言"
+
+msgid "Settings"
+msgstr "设置"
+
+msgid "Skyline wrapper"
+msgstr "天际线包装纸"
+
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams 和 YouTube 条目仅通过 Streamlink 和 StreamLink 包装器插件 "
+"(enigma2-plugin-extensions-streamlinkwrapper) 从花束中播放。"
+
+msgid "Stream not available"
+msgstr "YouTube 流不可用"
+
+msgid "Top Webcams"
+msgstr "热门网络摄像头"
+
+msgid ""
+"Unable to fetch version info:\n"
+"{}"
+msgstr ""
+"无法获取版本信息：\n"
+"{}"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Update Aborted!"
+msgstr "更新中止！"
+
+msgid ""
+"Update completed successfully!\n"
+"\n"
+"Restart Enigma2 to use the new version."
+msgstr ""
+"更新成功完成！\n"
+"\n"
+"重新启动 Enigma2 以使用新版本。"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "更新遇到错误（代码：%s）"
+
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr ""
+"更新失败：\n"
+"%s"
+
+msgid "Update plugin"
+msgstr "更新插件"
+
+msgid "Upgrading..."
+msgstr "正在升级..."
+
+msgid "User Lists"
+msgstr "用户列表"
+
+msgid "WorldCam Settings"
+msgstr "世界摄像机设置"
+
+msgid "WorldCam v{}"
+msgstr "WorldCam v{}"
+
+msgid ""
+"WorldCam v%s\n"
+"\n"
+"Live webcam viewer featuring global locations\n"
+"\n"
+"Developed by Lululla"
+msgstr ""
+"WorldCam v%s\n"
+"\n"
+"具有全球位置的实时网络摄像头查看器\n"
+"\n"
+"由 Lululla 开发"
+
+msgid "You are already running the latest version: {}"
+msgstr "您已经在运行最新版本：{}"
+
+msgid "Your Favorites"
+msgstr "您的最爱"
+
+msgid "YouTube wrapper"
+msgstr "YouTube 包装器"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "New search"
+msgstr "新搜索"
+
+msgid "Search: %s"
+msgstr "搜索：%s"
+
+msgid "No results for: %s"
+msgstr "没有结果：%s"
+
+msgid "Search webcams, countries, categories"
+msgstr "搜索摄像头、城市、国家、类别"
+
+msgid "No webcams found"
+msgstr "未找到摄像头"
+
+msgid "History"
+msgstr "历史记录"
+
+msgid "Clear all"
+msgstr "全部清除"
+
+msgid "No webcams watched yet"
+msgstr "尚未观看任何摄像头"
+
+msgid "Clear the whole history?"
+msgstr "清除全部历史记录？"

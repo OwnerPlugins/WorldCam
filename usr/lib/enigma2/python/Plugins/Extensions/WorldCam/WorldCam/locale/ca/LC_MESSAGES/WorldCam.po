@@ -1,0 +1,359 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Catalan <ca@dodds.net>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Llista de reproducció local de YouTube"
+
+msgid "- Local webcam list"
+msgstr "- Llista de càmeres web locals"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Online Direct i càmeres web de YouTube"
+
+msgid "- Online webcam list"
+msgstr "- Llista de càmeres web en línia"
+
+msgid "- Other sources"
+msgstr "- Altres fonts"
+
+msgid "AFRICA"
+msgstr "ÀFRICA"
+
+msgid "AMERICAS"
+msgstr "AMÈRICES"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Add to favorites"
+msgstr "Afegeix als preferits"
+
+msgid "Add/Remove"
+msgstr "Afegeix/Elimina"
+
+msgid "Added to favorites!"
+msgstr "S'ha afegit als preferits!"
+
+msgid "Categories"
+msgstr ""
+
+msgid "Change language"
+msgstr "Canvia l'idioma"
+
+msgid "Continents"
+msgstr ""
+
+msgid "Could not extract video stream"
+msgstr "No s'ha pogut extreure el flux de vídeo"
+
+msgid "Countries"
+msgstr "Països"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Developed by Lululla"
+msgstr "Desenvolupat per Lululla"
+
+msgid "EUROPE"
+msgstr "EUROPA"
+
+msgid "Empty playlist file"
+msgstr "Fitxer de llista de reproducció buida"
+
+msgid "Error adding favorite"
+msgstr "S'ha produït un error en afegir el favorit"
+
+msgid "Error changing language"
+msgstr "S'ha produït un error en canviar l'idioma"
+
+msgid "Error loading categories"
+msgstr "S'ha produït un error en carregar les categories"
+
+msgid "Error loading continents"
+msgstr "S'ha produït un error en carregar els continents"
+
+msgid "Error loading countries"
+msgstr "S'ha produït un error en carregar els països"
+
+msgid "Error loading favorites"
+msgstr "S'ha produït un error en carregar els preferits"
+
+msgid "Error loading locations"
+msgstr "S'ha produït un error en carregar les ubicacions"
+
+msgid "Error loading playlist"
+msgstr "S'ha produït un error en carregar la llista de reproducció"
+
+msgid "Error loading playlists"
+msgstr "S'ha produït un error en carregar les llistes de reproducció"
+
+msgid "Error loading top webcams"
+msgstr "S'ha produït un error en carregar les càmeres web principals"
+
+msgid "Error loading webcams"
+msgstr "S'ha produït un error en carregar les càmeres web"
+
+msgid "Error opening language selection"
+msgstr "S'ha produït un error en obrir la selecció d'idioma"
+
+msgid "Error opening playlist"
+msgstr "S'ha produït un error en obrir la llista de reproducció"
+
+msgid "Error removing favorite"
+msgstr "S'ha produït un error en eliminar el favorit"
+
+msgid "Error switching webcam"
+msgstr "S'ha produït un error en canviar la càmera web"
+
+msgid "Exit"
+msgstr "Sortida"
+
+msgid "Export"
+msgstr "Exporta"
+
+msgid "Export All to Bouquet"
+msgstr "Exporta-ho tot a Bouquet"
+
+msgid "Export failed:"
+msgstr "Ha fallat l'exportació:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "S'han exportat %d càmeres web a '%s'"
+
+msgid "Favorites"
+msgstr "Preferits"
+
+msgid "File not found"
+msgstr "No s'ha trobat el fitxer"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Suport al fòrum: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Llistes de reproducció i fonts incloses:"
+
+msgid "Language changed to %s"
+msgstr "L'idioma ha canviat a %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Visor de càmeres web en directe amb ubicacions globals"
+
+msgid "Live webcams from around the world"
+msgstr "Càmeres web en directe d'arreu del món"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "No s'ha pogut extreure el flux de YouTube"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "S'està actualitzant..."
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "No favorites to export"
+msgstr "No hi ha cap favorit per exportar"
+
+msgid "No favorites yet"
+msgstr "Encara no hi ha cap favorit"
+
+msgid "No playlists available"
+msgstr "No hi ha llistes de reproducció disponibles"
+
+msgid "No playlists found"
+msgstr "No s'han trobat llistes de reproducció"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "No s'han trobat llistes de reproducció"
+
+msgid "No valid webcams in playlist"
+msgstr "No hi ha càmeres web vàlides a la llista de reproducció"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "No hi ha cap favorit per exportar"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"D'acord = Informació | CH-/CH+ = Anterior/Següent | BLAU = Fav | PLAY/PAUSE "
+"= Canviar | STOP = Aturar | EXIT = Sortir | per Lululla"
+
+msgid "Play"
+msgstr "Jugar"
+
+msgid "Play/pause not supported for this stream"
+msgstr "La reproducció/pausa no és compatible amb aquesta reproducció"
+
+msgid "Playback error"
+msgstr "Error de reproducció"
+
+msgid "Playback failed!"
+msgstr "La reproducció ha fallat!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Desenvolupat per Enigma2 i Python"
+
+msgid "Remove"
+msgstr "Eliminar"
+
+msgid "Remove from favorites"
+msgstr "Elimina dels preferits"
+
+msgid "Removed from favorites"
+msgstr "S'ha eliminat dels preferits"
+
+msgid "Removed from favorites: %s"
+msgstr "S'ha eliminat dels preferits: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "No s'ha pogut extreure el flux de YouTube"
+
+msgid "Select"
+msgstr "Seleccioneu"
+
+msgid "Select a valid category"
+msgstr "Seleccioneu una categoria vàlida"
+
+msgid "Select a valid location"
+msgstr "Seleccioneu una ubicació vàlida"
+
+msgid "Select a valid playlist"
+msgstr "Seleccioneu una llista de reproducció vàlida"
+
+msgid "Select a valid webcam"
+msgstr "Seleccioneu una càmera web vàlida"
+
+msgid "Select an option"
+msgstr "Seleccioneu una opció"
+
+msgid "Select language"
+msgstr "Seleccioneu l'idioma"
+
+msgid "Settings"
+msgstr "Configuració"
+
+msgid "Settings functionality coming soon!"
+msgstr "La funció de configuració estarà disponible aviat!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Les entrades de SkylineWebcams es reprodueixen des del ram només amb el "
+"connector d'embolcall de streamlink (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "El flux de YouTube no està disponible"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Error tècnic a Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Càmeres web principals"
+
+msgid "Update"
+msgstr "Actualització"
+
+msgid "Update Aborted!"
+msgstr "Actualització avortada!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "L'actualització ha trobat un error (codi: %s)"
+
+msgid "Update plugin"
+msgstr "Actualitza el connector"
+
+msgid "Upgrading..."
+msgstr "S'està actualitzant..."
+
+msgid "User Lists"
+msgstr "Llistes d'usuaris"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Ja esteu executant la darrera versió: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Les entrades de YouTube es reprodueixen des del ram només amb el connector "
+"d'embolcall yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Els teus preferits"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Els preferits s'han exportat correctament! Reinicieu Enigma2 per veure'ls."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Error de reproducció de YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL de YouTube no vàlid"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp no trobat. Instal·leu-lo."

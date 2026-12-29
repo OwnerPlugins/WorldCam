@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Telugu <(nothing)>\n"
+"Language: te\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- స్థానిక YouTube ప్లేజాబితా"
+
+msgid "- Local webcam list"
+msgstr "- స్థానిక వెబ్‌క్యామ్ జాబితా"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- ఆన్‌లైన్ డైరెక్ట్ మరియు యూట్యూబ్ వెబ్‌క్యామ్‌లు"
+
+msgid "- Online webcam list"
+msgstr "- ఆన్‌లైన్ వెబ్‌క్యామ్ జాబితా"
+
+msgid "- Other sources"
+msgstr "- ఇతర వనరులు"
+
+msgid "AFRICA"
+msgstr "ఆఫ్రికా"
+
+msgid "AMERICAS"
+msgstr "అమెరికా"
+
+msgid "About"
+msgstr "గురించి"
+
+msgid "Add to favorites"
+msgstr "ఇష్టమైన వాటికి జోడించండి"
+
+msgid "Add/Remove"
+msgstr "జోడించండి/తీసివేయండి"
+
+msgid "Added to favorites!"
+msgstr "ఇష్టమైన వాటికి జోడించబడింది!"
+
+msgid "Categories"
+msgstr "వర్గాలు"
+
+msgid "Change language"
+msgstr "భాషను మార్చండి"
+
+msgid "Continents"
+msgstr "ఖండాలు"
+
+msgid "Could not extract video stream"
+msgstr "వీడియో స్ట్రీమ్‌ని సంగ్రహించడం సాధ్యపడలేదు"
+
+msgid "Countries"
+msgstr "దేశాలు"
+
+msgid "Country"
+msgstr "దేశం"
+
+msgid "Developed by Lululla"
+msgstr "లులుల్లాచే అభివృద్ధి చేయబడింది"
+
+msgid "EUROPE"
+msgstr "యూరోప్"
+
+msgid "Empty playlist file"
+msgstr "ప్లేజాబితా ఫైల్ ఖాళీ"
+
+msgid "Error adding favorite"
+msgstr "ఇష్టమైనవి జోడించడంలో లోపం"
+
+msgid "Error changing language"
+msgstr "భాషను మార్చడంలో లోపం ఏర్పడింది"
+
+msgid "Error loading categories"
+msgstr "వర్గాలను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading continents"
+msgstr "ఖండాలను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading countries"
+msgstr "దేశాలను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading favorites"
+msgstr "ఇష్టమైనవి లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading locations"
+msgstr "స్థానాలను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading playlist"
+msgstr "ప్లేజాబితాను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading playlists"
+msgstr "ప్లేజాబితాలను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading top webcams"
+msgstr "టాప్ వెబ్‌క్యామ్‌లను లోడ్ చేయడంలో లోపం"
+
+msgid "Error loading webcams"
+msgstr "వెబ్‌క్యామ్‌లను లోడ్ చేయడంలో లోపం"
+
+msgid "Error opening language selection"
+msgstr "భాష ఎంపికను తెరవడంలో లోపం ఏర్పడింది"
+
+msgid "Error opening playlist"
+msgstr "ప్లేజాబితాను తెరవడంలో లోపం"
+
+msgid "Error removing favorite"
+msgstr "ఇష్టమైనదాన్ని తీసివేయడంలో లోపం"
+
+msgid "Error switching webcam"
+msgstr "వెబ్‌క్యామ్ మారడంలో లోపం"
+
+msgid "Exit"
+msgstr "నిష్క్రమించు"
+
+msgid "Export"
+msgstr "ఎగుమతి చేయండి"
+
+msgid "Export All to Bouquet"
+msgstr "అన్నింటినీ బొకేకి ఎగుమతి చేయండి"
+
+msgid "Export failed:"
+msgstr "ఎగుమతి విఫలమైంది:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d వెబ్‌క్యామ్‌లు '%s'కి ఎగుమతి చేయబడ్డాయి"
+
+msgid "Favorites"
+msgstr "ఇష్టమైనవి"
+
+msgid "File not found"
+msgstr "ఫైల్ కనుగొనబడలేదు"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "ఫోరమ్ మద్దతు: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "ప్లేజాబితాలు మరియు మూలాలు ఉన్నాయి:"
+
+msgid "Language changed to %s"
+msgstr "భాష %sకి మార్చబడింది"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "గ్లోబల్ స్థానాలను ఫీచర్ చేసే లైవ్ వెబ్‌క్యామ్ వ్యూయర్"
+
+msgid "Live webcams from around the world"
+msgstr "ప్రపంచవ్యాప్తంగా ఉన్న లైవ్ వెబ్‌క్యామ్‌లు"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "YouTube స్ట్రీమ్‌ను సంగ్రహించడం సాధ్యపడలేదు"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "అప్‌గ్రేడ్ అవుతోంది..."
+
+msgid "Menu"
+msgstr "మెనూ"
+
+msgid "No favorites to export"
+msgstr "ఎగుమతి చేయడానికి ఇష్టమైనవి లేవు"
+
+msgid "No favorites yet"
+msgstr "ఇంకా ఇష్టమైనవి లేవు"
+
+msgid "No playlists available"
+msgstr "ప్లేజాబితాలు అందుబాటులో లేవు"
+
+msgid "No playlists found"
+msgstr "ప్లేజాబితాలు ఏవీ కనుగొనబడలేదు"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "ప్లేజాబితాలు ఏవీ కనుగొనబడలేదు"
+
+msgid "No valid webcams in playlist"
+msgstr "ప్లేజాబితాలో చెల్లుబాటు అయ్యే వెబ్‌క్యామ్‌లు లేవు"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "ఎగుమతి చేయడానికి ఇష్టమైనవి లేవు"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = సమాచారం | CH-/CH+ = మునుపటి/తదుపరి | BLUE = ఇష్టమైన | PLAY/PAUSE = "
+"టోగుల్ | STOP = ఆపు | EXIT = నిష్క్రమించు | లులుల్లా ద్వారా"
+
+msgid "Play"
+msgstr "ఆడండి"
+
+msgid "Play/pause not supported for this stream"
+msgstr "ఈ స్ట్రీమ్‌కు ప్లే/పాజ్ మద్దతు లేదు"
+
+msgid "Playback error"
+msgstr "ప్లేబ్యాక్ లోపం"
+
+msgid "Playback failed!"
+msgstr "ప్లేబ్యాక్ విఫలమైంది!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 మరియు Python ద్వారా ఆధారితం"
+
+msgid "Remove"
+msgstr "తొలగించు"
+
+msgid "Remove from favorites"
+msgstr "ఇష్టమైన వాటి నుండి తీసివేయండి"
+
+msgid "Removed from favorites"
+msgstr "ఇష్టమైన వాటి నుండి తీసివేయబడింది"
+
+msgid "Removed from favorites: %s"
+msgstr "ఇష్టమైన వాటి నుండి తీసివేయబడింది: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "YouTube స్ట్రీమ్‌ను సంగ్రహించడం సాధ్యపడలేదు"
+
+msgid "Select"
+msgstr "ఎంచుకోండి"
+
+msgid "Select a valid category"
+msgstr "చెల్లుబాటు అయ్యే వర్గాన్ని ఎంచుకోండి"
+
+msgid "Select a valid location"
+msgstr "చెల్లుబాటు అయ్యే స్థానాన్ని ఎంచుకోండి"
+
+msgid "Select a valid playlist"
+msgstr "చెల్లుబాటు అయ్యే ప్లేజాబితాను ఎంచుకోండి"
+
+msgid "Select a valid webcam"
+msgstr "చెల్లుబాటు అయ్యే వెబ్‌క్యామ్‌ను ఎంచుకోండి"
+
+msgid "Select an option"
+msgstr "ఒక ఎంపికను ఎంచుకోండి"
+
+msgid "Select language"
+msgstr "భాషను ఎంచుకోండి"
+
+msgid "Settings"
+msgstr "సెట్టింగ్‌లు"
+
+msgid "Settings functionality coming soon!"
+msgstr "సెట్టింగ్‌ల కార్యాచరణ త్వరలో వస్తుంది!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"స్కైలైన్‌వెబ్‌క్యామ్‌ల ఎంట్రీలు గుత్తి నుండి స్ట్రీమ్‌లింక్ రేపర్ ప్లగ్ఇన్ "
+"(enigma2-plugin-extensions-streamlinkwrapper)తో మాత్రమే ప్లే అవుతాయి."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube స్ట్రీమ్ అందుబాటులో లేదు"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Webcam.plలో సాంకేతిక లోపం"
+
+msgid "Top Webcams"
+msgstr "అగ్ర వెబ్‌క్యామ్‌లు"
+
+msgid "Update"
+msgstr "నవీకరించు"
+
+msgid "Update Aborted!"
+msgstr "నవీకరణ రద్దు చేయబడింది!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "నవీకరణ లోపాన్ని ఎదుర్కొంది (కోడ్: %s)"
+
+msgid "Update plugin"
+msgstr "ప్లగిన్‌ని నవీకరించండి"
+
+msgid "Upgrading..."
+msgstr "అప్‌గ్రేడ్ అవుతోంది..."
+
+msgid "User Lists"
+msgstr "వినియోగదారు జాబితాలు"
+
+msgid "WorldCam v%s"
+msgstr "వరల్డ్‌క్యామ్ v%s"
+
+msgid "WorldCam v{}"
+msgstr "వరల్డ్‌క్యామ్ v{}"
+
+msgid "You are already running the latest version: {}"
+msgstr "మీరు ఇప్పటికే తాజా సంస్కరణను అమలు చేస్తున్నారు: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ఎంట్రీలు yt-dlp ర్యాపర్ ప్లగ్ఇన్ (enigma2-plugin-extensions-"
+"ytdlpwrapper)తో మాత్రమే బొకే నుండి ప్లే అవుతాయి."
+
+msgid "Your Favorites"
+msgstr "మీ ఇష్టమైనవి"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "ఇష్టమైనవి విజయవంతంగా ఎగుమతి చేయబడ్డాయి! వాటిని చూడటానికి Enigma2ని "
+#~ "పునఃప్రారంభించండి."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube ప్లేబ్యాక్ లోపం"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "చెల్లని YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp కనుగొనబడలేదు. దయచేసి దీన్ని ఇన్‌స్టాల్ చేయండి."

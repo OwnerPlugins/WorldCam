@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Albanian <translation-team-sq@lists.sourceforge.net>\n"
+"Language: sq\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Lista e luajtjes lokale në YouTube"
+
+msgid "- Local webcam list"
+msgstr "- Lista lokale e kamerave të internetit"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Kamerat në internet Direct dhe YouTube"
+
+msgid "- Online webcam list"
+msgstr "- Lista e kamerave në internet"
+
+msgid "- Other sources"
+msgstr "- Burime të tjera"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKA"
+
+msgid "About"
+msgstr "Rreth"
+
+msgid "Add to favorites"
+msgstr "Shtoni në të preferuarat"
+
+msgid "Add/Remove"
+msgstr "Shto/Hiq"
+
+msgid "Added to favorites!"
+msgstr "Shtuar në të preferuarat!"
+
+msgid "Categories"
+msgstr "Kategoritë"
+
+msgid "Change language"
+msgstr "Ndrysho gjuhën"
+
+msgid "Continents"
+msgstr "Kontinentet"
+
+msgid "Could not extract video stream"
+msgstr "Transmetimi i videos nuk mund të nxirret"
+
+msgid "Countries"
+msgstr "shtetet"
+
+msgid "Country"
+msgstr "Vendi"
+
+msgid "Developed by Lululla"
+msgstr "Zhvilluar nga Lululla"
+
+msgid "EUROPE"
+msgstr "EVROPA"
+
+msgid "Empty playlist file"
+msgstr "Skedari bosh i listës së luajtjes"
+
+msgid "Error adding favorite"
+msgstr "Gabim në shtimin e të preferuarit"
+
+msgid "Error changing language"
+msgstr "Gabim gjatë ndryshimit të gjuhës"
+
+msgid "Error loading categories"
+msgstr "Gabim gjatë ngarkimit të kategorive"
+
+msgid "Error loading continents"
+msgstr "Gabim gjatë ngarkimit të kontinenteve"
+
+msgid "Error loading countries"
+msgstr "Gabim gjatë ngarkimit të vendeve"
+
+msgid "Error loading favorites"
+msgstr "Gabim gjatë ngarkimit të të preferuarave"
+
+msgid "Error loading locations"
+msgstr "Gabim gjatë ngarkimit të vendndodhjeve"
+
+msgid "Error loading playlist"
+msgstr "Gabim gjatë ngarkimit të listës së luajtjes"
+
+msgid "Error loading playlists"
+msgstr "Gabim gjatë ngarkimit të listave për luajtje"
+
+msgid "Error loading top webcams"
+msgstr "Gabim gjatë ngarkimit të kamerave kryesore të uebit"
+
+msgid "Error loading webcams"
+msgstr "Gabim gjatë ngarkimit të kamerave në internet"
+
+msgid "Error opening language selection"
+msgstr "Gabim në hapjen e përzgjedhjes së gjuhës"
+
+msgid "Error opening playlist"
+msgstr "Gabim në hapjen e listës së luajtjes"
+
+msgid "Error removing favorite"
+msgstr "Gabim gjatë heqjes së të preferuarit"
+
+msgid "Error switching webcam"
+msgstr "Gabim gjatë ndërrimit të kamerës së internetit"
+
+msgid "Exit"
+msgstr "Dilni"
+
+msgid "Export"
+msgstr "Eksporto"
+
+msgid "Export All to Bouquet"
+msgstr "Eksporto të gjitha në buqetë"
+
+msgid "Export failed:"
+msgstr "Eksporti dështoi:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d uebkamera u eksportuan në \\\"%s\\\""
+
+msgid "Favorites"
+msgstr "Të preferuarat"
+
+msgid "File not found"
+msgstr "Skedari nuk u gjet"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Mbështetja e forumit: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Listat e luajtjes dhe burimet e përfshira:"
+
+msgid "Language changed to %s"
+msgstr "Gjuha u ndryshua në %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr ""
+"Shikues i drejtpërdrejtë i kamerës së internetit me vendndodhje globale"
+
+msgid "Live webcams from around the world"
+msgstr "Uebkamera të drejtpërdrejta nga e gjithë bota"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Transmetimi në YouTube nuk mund të nxirret"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Po përmirësohet..."
+
+msgid "Menu"
+msgstr "Menyja"
+
+msgid "No favorites to export"
+msgstr "Nuk ka të preferuar për eksport"
+
+msgid "No favorites yet"
+msgstr "Ende nuk ka të preferuar"
+
+msgid "No playlists available"
+msgstr "Nuk ka lista luajtjeje të disponueshme"
+
+msgid "No playlists found"
+msgstr "Nuk u gjet asnjë listë luajtjeje"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Nuk u gjet asnjë listë luajtjeje"
+
+msgid "No valid webcams in playlist"
+msgstr "Nuk ka webkamera të vlefshme në listën e luajtjes"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Nuk ka të preferuar për eksport"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informacion | CH-/CH+ = Para/Tjetër | BLU = Fav | LUAJ/PAUZË = Ndrysho "
+"| STOP = Ndal | EXIT = Dalje | nga Lululla"
+
+msgid "Play"
+msgstr "Luaj"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Luajtja/ndërprerja nuk mbështetet për këtë transmetim"
+
+msgid "Playback error"
+msgstr "Gabim riprodhimi"
+
+msgid "Playback failed!"
+msgstr "Riprodhimi dështoi!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Mundësuar nga Enigma2 dhe Python"
+
+msgid "Remove"
+msgstr "Hiq"
+
+msgid "Remove from favorites"
+msgstr "Hiq nga të preferuarat"
+
+msgid "Removed from favorites"
+msgstr "U hoq nga të preferuarat"
+
+msgid "Removed from favorites: %s"
+msgstr "U hoq nga të preferuarat: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Transmetimi në YouTube nuk mund të nxirret"
+
+msgid "Select"
+msgstr "Zgjidhni"
+
+msgid "Select a valid category"
+msgstr "Zgjidhni një kategori të vlefshme"
+
+msgid "Select a valid location"
+msgstr "Zgjidhni një vendndodhje të vlefshme"
+
+msgid "Select a valid playlist"
+msgstr "Zgjidhni një listë të vlefshme luajtjeje"
+
+msgid "Select a valid webcam"
+msgstr "Zgjidhni një kamerë të vlefshme në internet"
+
+msgid "Select an option"
+msgstr "Zgjidhni një opsion"
+
+msgid "Select language"
+msgstr "Zgjidhni gjuhën"
+
+msgid "Settings"
+msgstr "Cilësimet"
+
+msgid "Settings functionality coming soon!"
+msgstr "Funksionaliteti i cilësimeve vjen së shpejti!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Regjistrimet e SkylineWebcams luhen nga buqeta vetëm me shtojcën streamlink "
+"wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "Transmetimi në YouTube nuk ofrohet"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Gabim teknik në Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Webkamerat kryesore"
+
+msgid "Update"
+msgstr "Përditëso"
+
+msgid "Update Aborted!"
+msgstr "Përditësimi u ndërpre!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Përditësimi hasi në një gabim (kodi: %s)"
+
+msgid "Update plugin"
+msgstr "Përditëso shtojcën"
+
+msgid "Upgrading..."
+msgstr "Po përmirësohet..."
+
+msgid "User Lists"
+msgstr "Listat e përdoruesve"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Ju tashmë po ekzekutoni versionin më të fundit: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Regjistrimet në YouTube luhen nga buqeta vetëm me shtesën yt-dlp wrapper "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Të preferuarat tuaja"
+
+msgid "Search"
+msgstr "Kërko"
+
+msgid "New search"
+msgstr "Kërkim i ri"
+
+msgid "Search: %s"
+msgstr "Kërkim: %s"
+
+msgid "No results for: %s"
+msgstr "Asnjë rezultat për: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Kërko kamera, qytete, shtete, kategori"
+
+msgid "No webcams found"
+msgstr "Nuk u gjet asnjë kamerë"
+
+msgid "History"
+msgstr "Historiku"
+
+msgid "Clear all"
+msgstr "Fshi të gjitha"
+
+msgid "No webcams watched yet"
+msgstr "Ende asnjë kamerë e parë"
+
+msgid "Clear the whole history?"
+msgstr "Të fshihet i gjithë historiku?"
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Të preferuarat u eksportuan me sukses! Rinisni Enigma2 për t'i parë ato."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Gabim riprodhimi në YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL e pavlefshme e YouTube"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp nuk u gjet. Ju lutemi instaloni atë."

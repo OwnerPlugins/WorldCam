@@ -1,0 +1,357 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Latvian <translation-team-lv@lists.sourceforge.net>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Vietējais YouTube atskaņošanas saraksts"
+
+msgid "- Local webcam list"
+msgstr "- Vietējo tīmekļa kameru saraksts"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Tiešsaistes un YouTube tīmekļa kameras"
+
+msgid "- Online webcam list"
+msgstr "- Tiešsaistes tīmekļa kameru saraksts"
+
+msgid "- Other sources"
+msgstr "- Citi avoti"
+
+msgid "AFRICA"
+msgstr "ĀFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKA"
+
+msgid "About"
+msgstr "Par"
+
+msgid "Add to favorites"
+msgstr "Pievienot izlasei"
+
+msgid "Add/Remove"
+msgstr "Pievienot/Noņemt"
+
+msgid "Added to favorites!"
+msgstr "Pievienots izlasei!"
+
+msgid "Categories"
+msgstr "Kategorijas"
+
+msgid "Change language"
+msgstr "Mainīt valodu"
+
+msgid "Continents"
+msgstr "Kontinenti"
+
+msgid "Could not extract video stream"
+msgstr "Nevarēja izvilkt video straumi"
+
+msgid "Countries"
+msgstr "valstis"
+
+msgid "Country"
+msgstr "Valsts"
+
+msgid "Developed by Lululla"
+msgstr "Izstrādāja Lululla"
+
+msgid "EUROPE"
+msgstr "EIROPĀ"
+
+msgid "Empty playlist file"
+msgstr "Tukšs atskaņošanas saraksta fails"
+
+msgid "Error adding favorite"
+msgstr "Pievienojot izlasi, radās kļūda"
+
+msgid "Error changing language"
+msgstr "Mainot valodu, radās kļūda"
+
+msgid "Error loading categories"
+msgstr "Ielādējot kategorijas, radās kļūda"
+
+msgid "Error loading continents"
+msgstr "Ielādējot kontinentus, radās kļūda"
+
+msgid "Error loading countries"
+msgstr "Ielādējot valstis, radās kļūda"
+
+msgid "Error loading favorites"
+msgstr "Ielādējot izlases, radās kļūda"
+
+msgid "Error loading locations"
+msgstr "Ielādējot atrašanās vietas, radās kļūda"
+
+msgid "Error loading playlist"
+msgstr "Ielādējot atskaņošanas sarakstu, radās kļūda"
+
+msgid "Error loading playlists"
+msgstr "Ielādējot atskaņošanas sarakstus, radās kļūda"
+
+msgid "Error loading top webcams"
+msgstr "Ielādējot populārākās tīmekļa kameras, radās kļūda"
+
+msgid "Error loading webcams"
+msgstr "Ielādējot tīmekļa kameras, radās kļūda"
+
+msgid "Error opening language selection"
+msgstr "Atverot valodas atlasi, radās kļūda"
+
+msgid "Error opening playlist"
+msgstr "Atverot atskaņošanas sarakstu, radās kļūda"
+
+msgid "Error removing favorite"
+msgstr "Noņemot izlasi, radās kļūda"
+
+msgid "Error switching webcam"
+msgstr "Pārslēdzot tīmekļa kameru, radās kļūda"
+
+msgid "Exit"
+msgstr "Iziet"
+
+msgid "Export"
+msgstr "Eksportēt"
+
+msgid "Export All to Bouquet"
+msgstr "Eksportējiet visu uz pušķi"
+
+msgid "Export failed:"
+msgstr "Eksportēšana neizdevās:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Eksportētas %d tīmekļa kameras uz '%s'"
+
+msgid "Favorites"
+msgstr "Izlase"
+
+msgid "File not found"
+msgstr "Fails nav atrasts"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Foruma atbalsts: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Iekļautie atskaņošanas saraksti un avoti:"
+
+msgid "Language changed to %s"
+msgstr "Valoda mainīta uz %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Tiešsaistes tīmekļa kameru skatītājs ar globālām atrašanās vietām"
+
+msgid "Live webcams from around the world"
+msgstr "Tiešraides tīmekļa kameras no visas pasaules"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Nevarēja izvilkt YouTube straumi"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Notiek jaunināšana..."
+
+msgid "Menu"
+msgstr "Izvēlne"
+
+msgid "No favorites to export"
+msgstr "Nav izlases, ko eksportēt"
+
+msgid "No favorites yet"
+msgstr "Izlases vēl nav"
+
+msgid "No playlists available"
+msgstr "Nav pieejams neviens atskaņošanas saraksts"
+
+msgid "No playlists found"
+msgstr "Nav atrasts neviens atskaņošanas saraksts"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Nav atrasts neviens atskaņošanas saraksts"
+
+msgid "No valid webcams in playlist"
+msgstr "Atskaņošanas sarakstā nav derīgu tīmekļa kameru"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Nav izlases, ko eksportēt"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informācija | CH-/CH+ = Iepriekšējais/Nākamais | ZILS = Fav | "
+"ATSKAŅOT/PAAUZE = Pārslēgt | STOP = Apturēt | EXIT = Iziet | autors Lululla"
+
+msgid "Play"
+msgstr "Spēlēt"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Atskaņošana/pauze šai straumei netiek atbalstīta"
+
+msgid "Playback error"
+msgstr "Atskaņošanas kļūda"
+
+msgid "Playback failed!"
+msgstr "Atskaņošana neizdevās!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Darbojas ar Enigma2 un Python"
+
+msgid "Remove"
+msgstr "Noņemt"
+
+msgid "Remove from favorites"
+msgstr "Noņemt no izlases"
+
+msgid "Removed from favorites"
+msgstr "Noņemts no izlases"
+
+msgid "Removed from favorites: %s"
+msgstr "Noņemts no izlases: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Nevarēja izvilkt YouTube straumi"
+
+msgid "Select"
+msgstr "Izvēlieties"
+
+msgid "Select a valid category"
+msgstr "Atlasiet derīgu kategoriju"
+
+msgid "Select a valid location"
+msgstr "Izvēlieties derīgu atrašanās vietu"
+
+msgid "Select a valid playlist"
+msgstr "Atlasiet derīgu atskaņošanas sarakstu"
+
+msgid "Select a valid webcam"
+msgstr "Izvēlieties derīgu tīmekļa kameru"
+
+msgid "Select an option"
+msgstr "Izvēlieties opciju"
+
+msgid "Select language"
+msgstr "Izvēlieties valodu"
+
+msgid "Settings"
+msgstr "Iestatījumi"
+
+msgid "Settings functionality coming soon!"
+msgstr "Drīzumā būs pieejama iestatījumu funkcionalitāte!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams ieraksti tiek atskaņoti no pušķa tikai ar straumlinku "
+"iesaiņojuma spraudni (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube straume nav pieejama"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Tehniska kļūda Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Populārākās tīmekļa kameras"
+
+msgid "Update"
+msgstr "Atjaunināt"
+
+msgid "Update Aborted!"
+msgstr "Atjaunināšana pārtraukta!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Atjauninot radās kļūda (kods: %s)"
+
+msgid "Update plugin"
+msgstr "Atjaunināt spraudni"
+
+msgid "Upgrading..."
+msgstr "Notiek jaunināšana..."
+
+msgid "User Lists"
+msgstr "Lietotāju saraksti"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Jūs jau izmantojat jaunāko versiju: ​​{}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube ieraksti tiek atskaņoti no kopas, tikai izmantojot spraudni yt-dlp "
+"iesaiņojuma spraudni (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Jūsu izlase"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Izlase veiksmīgi eksportēta! Restartējiet Enigma2, lai tos redzētu."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube atskaņošanas kļūda"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Nederīgs YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp nav atrasts. Lūdzu, instalējiet to."

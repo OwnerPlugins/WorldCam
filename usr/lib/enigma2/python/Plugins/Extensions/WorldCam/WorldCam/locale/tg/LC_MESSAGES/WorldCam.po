@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Tajik <rkovacs@khujand.org>\n"
+"Language: tg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Рӯйхати мусиқии маҳаллии YouTube"
+
+msgid "- Local webcam list"
+msgstr "- Рӯйхати веб-камераи маҳаллӣ"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Веб-камераҳои мустақими онлайн ва YouTube"
+
+msgid "- Online webcam list"
+msgstr "- Рӯйхати веб-камера онлайн"
+
+msgid "- Other sources"
+msgstr "- Дигар манбаъҳо"
+
+msgid "AFRICA"
+msgstr "АФРИКА"
+
+msgid "AMERICAS"
+msgstr "АМЕРИКА"
+
+msgid "About"
+msgstr "Дар бораи"
+
+msgid "Add to favorites"
+msgstr "Ба дӯстдоштаҳо илова кунед"
+
+msgid "Add/Remove"
+msgstr "Илова/ Хориҷ"
+
+msgid "Added to favorites!"
+msgstr "Ба дӯстдоштаҳо илова карда шуд!"
+
+msgid "Categories"
+msgstr "Категорияҳо"
+
+msgid "Change language"
+msgstr "Забонро иваз кунед"
+
+msgid "Continents"
+msgstr "Қитъаҳо"
+
+msgid "Could not extract video stream"
+msgstr "Ҷараёни видеоро гирифта натавонист"
+
+msgid "Countries"
+msgstr "Кишварҳо"
+
+msgid "Country"
+msgstr "кишвар"
+
+msgid "Developed by Lululla"
+msgstr "Аз ҷониби Лулулла таҳия шудааст"
+
+msgid "EUROPE"
+msgstr "ЕВРОПА"
+
+msgid "Empty playlist file"
+msgstr "Файли рӯйхати плеери холӣ"
+
+msgid "Error adding favorite"
+msgstr "Хатогӣ ҳангоми илова кардани дӯстдошта"
+
+msgid "Error changing language"
+msgstr "Хатогӣ ҳангоми тағир додани забон"
+
+msgid "Error loading categories"
+msgstr "Хатогӣ дар боркунии категорияҳо"
+
+msgid "Error loading continents"
+msgstr "Хатогӣ ҳангоми боркунии континентҳо"
+
+msgid "Error loading countries"
+msgstr "Хатогии боркунии кишварҳо"
+
+msgid "Error loading favorites"
+msgstr "Хатогӣ ҳангоми боркунии дӯстдоштаҳо"
+
+msgid "Error loading locations"
+msgstr "Хатогӣ ҳангоми боркунии ҷойҳо"
+
+msgid "Error loading playlist"
+msgstr "Хатогии боркунии рӯйхати навозиш"
+
+msgid "Error loading playlists"
+msgstr "Хатогӣ ҳангоми боркунии рӯйхатҳои навозиш"
+
+msgid "Error loading top webcams"
+msgstr "Хатогӣ ҳангоми боркунии веб-камераҳои боло"
+
+msgid "Error loading webcams"
+msgstr "Хатогӣ ҳангоми боркунии веб-камераҳо"
+
+msgid "Error opening language selection"
+msgstr "Хатогии кушодани интихоби забон"
+
+msgid "Error opening playlist"
+msgstr "Хатогии кушодани рӯйхати навозиш"
+
+msgid "Error removing favorite"
+msgstr "Хатогӣ ҳангоми нест кардани дӯстдошта"
+
+msgid "Error switching webcam"
+msgstr "Хатогӣ дар иваз кардани веб-камера"
+
+msgid "Exit"
+msgstr "Баромадгоҳ"
+
+msgid "Export"
+msgstr "Содирот"
+
+msgid "Export All to Bouquet"
+msgstr "Ҳамаро ба Букет содир кунед"
+
+msgid "Export failed:"
+msgstr "Содирот ноком шуд:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d веб-камера ба '%s' содир карда шуд"
+
+msgid "Favorites"
+msgstr "Дӯстдоштаҳо"
+
+msgid "File not found"
+msgstr "Парванда дарёфт нашуд"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Дастгирии форум: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Рӯйхати навозишҳо ва манбаъҳои дохилшуда:"
+
+msgid "Language changed to %s"
+msgstr "Забон ба %s иваз карда шуд"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Намоишгари веб-камераи зинда, ки дорои маконҳои глобалӣ мебошад"
+
+msgid "Live webcams from around the world"
+msgstr "Веб-камераҳои зинда аз саросари ҷаҳон"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Ҷараёни YouTube-ро истихроҷ карда натавонист"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Навсозӣ..."
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "No favorites to export"
+msgstr "Ягон дӯстдошта барои содирот"
+
+msgid "No favorites yet"
+msgstr "Ҳанӯз дӯстдошта нест"
+
+msgid "No playlists available"
+msgstr "Рӯйхати навозиш дастрас нест"
+
+msgid "No playlists found"
+msgstr "Ягон рӯйхати навозиш ёфт нашуд"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Ягон рӯйхати навозиш ёфт нашуд"
+
+msgid "No valid webcams in playlist"
+msgstr "Дар рӯйхати навозиш ягон веб-камераи дуруст нест"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Ягон дӯстдошта барои содирот"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Хуб = Маълумот | CH-/CH+ = Пеш/Оянда | КАБУД = Фав | Бозӣ/Таваққуф = Гузариш"
+" | STOP = Истеъ | EXIT = Хуруҷ | аз ҷониби Лулулло"
+
+msgid "Play"
+msgstr "Бозӣ"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Бозӣ/таваффақ барои ин ҷараён дастгирӣ намешавад"
+
+msgid "Playback error"
+msgstr "Хатогии навозиш"
+
+msgid "Playback failed!"
+msgstr "Бозӣ ноком шуд!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Аз ҷониби Enigma2 ва Python таҳия шудааст"
+
+msgid "Remove"
+msgstr "Хориҷ кунед"
+
+msgid "Remove from favorites"
+msgstr "Аз дӯстдоштаҳо хориҷ кунед"
+
+msgid "Removed from favorites"
+msgstr "Аз дӯстдоштаҳо хориҷ карда шуд"
+
+msgid "Removed from favorites: %s"
+msgstr "Аз дӯстдоштаҳо хориҷ карда шуд: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Ҷараёни YouTube-ро истихроҷ карда натавонист"
+
+msgid "Select"
+msgstr "Интихоб кунед"
+
+msgid "Select a valid category"
+msgstr "Категорияи дурустро интихоб кунед"
+
+msgid "Select a valid location"
+msgstr "Ҷойгоҳи дурустро интихоб кунед"
+
+msgid "Select a valid playlist"
+msgstr "Рӯйхати навозишро интихоб кунед"
+
+msgid "Select a valid webcam"
+msgstr "Веб-камераи дурустро интихоб кунед"
+
+msgid "Select an option"
+msgstr "Интихоберо интихоб кунед"
+
+msgid "Select language"
+msgstr "Забонро интихоб кунед"
+
+msgid "Settings"
+msgstr "Танзимотҳо"
+
+msgid "Settings functionality coming soon!"
+msgstr "Функсияи танзимот ба зудӣ меояд!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Вурудҳои SkylineWebcams аз гулдастаҳо танҳо бо плагини wrapper streamlink "
+"бозӣ мекунанд (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "Ҷараёни YouTube дастрас нест"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Хатои техникӣ дар Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Веб-камераҳои беҳтарин"
+
+msgid "Update"
+msgstr "Навсозӣ"
+
+msgid "Update Aborted!"
+msgstr "Навсозӣ қатъ карда шуд!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Навсозӣ ба хатогӣ дучор шуд (рамз: %s)"
+
+msgid "Update plugin"
+msgstr "Навсозии плагин"
+
+msgid "Upgrading..."
+msgstr "Навсозӣ..."
+
+msgid "User Lists"
+msgstr "Рӯйхати корбарон"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr "WorldCam в{}"
+
+msgid "You are already running the latest version: {}"
+msgstr "Шумо аллакай версияи охиринро иҷро карда истодаед: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Вурудҳои YouTube аз гулдаста танҳо бо плагини wrapper yt-dlp бозӣ мекунанд "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Дӯстдоштаи шумо"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Дӯстдоштаҳо бомуваффақият содир карда шуданд! Барои дидани онҳо Enigma2-ро "
+#~ "аз нав оғоз кунед."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Хатогии бозикунии YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL-и YouTube нодуруст"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp ёфт нашуд. Лутфан онро насб кунед."

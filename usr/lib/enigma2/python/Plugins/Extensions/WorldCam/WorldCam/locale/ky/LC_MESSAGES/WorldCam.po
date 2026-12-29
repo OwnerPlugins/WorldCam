@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Kirghiz <(nothing)>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Жергиликтүү YouTube ойнотмо тизмеси"
+
+msgid "- Local webcam list"
+msgstr "- Жергиликтүү веб-камера тизмеси"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Online Direct жана YouTube веб-камералары"
+
+msgid "- Online webcam list"
+msgstr "- Онлайн веб-камера тизмеси"
+
+msgid "- Other sources"
+msgstr "- Башка булактар"
+
+msgid "AFRICA"
+msgstr "АФРИКА"
+
+msgid "AMERICAS"
+msgstr "АМЕРИКА"
+
+msgid "About"
+msgstr "Жөнүндө"
+
+msgid "Add to favorites"
+msgstr "Сүйүктүүлөргө кошуу"
+
+msgid "Add/Remove"
+msgstr "Кошуу/алып салуу"
+
+msgid "Added to favorites!"
+msgstr "Сүйүктүүлөргө кошулду!"
+
+msgid "Categories"
+msgstr "Категориялар"
+
+msgid "Change language"
+msgstr "Тилди өзгөртүү"
+
+msgid "Continents"
+msgstr "Континенттер"
+
+msgid "Could not extract video stream"
+msgstr "Видео агым чыгарылбай койду"
+
+msgid "Countries"
+msgstr "Өлкөлөр"
+
+msgid "Country"
+msgstr "Өлкө"
+
+msgid "Developed by Lululla"
+msgstr "Лулулла тарабынан иштелип чыккан"
+
+msgid "EUROPE"
+msgstr "ЕВРОПА"
+
+msgid "Empty playlist file"
+msgstr "Бош ойнотмо тизме файлы"
+
+msgid "Error adding favorite"
+msgstr "Сүйүктүү кошууда ката кетти"
+
+msgid "Error changing language"
+msgstr "Тилди өзгөртүүдө ката кетти"
+
+msgid "Error loading categories"
+msgstr "Категорияларды жүктөө катасы"
+
+msgid "Error loading continents"
+msgstr "Континенттерди жүктөө катасы"
+
+msgid "Error loading countries"
+msgstr "Өлкөлөрдү жүктөө катасы"
+
+msgid "Error loading favorites"
+msgstr "Сүйүктүүлөрдү жүктөө катасы"
+
+msgid "Error loading locations"
+msgstr "Жайгашкан жерлерди жүктөө катасы"
+
+msgid "Error loading playlist"
+msgstr "Ойнотмо тизмени жүктөө катасы"
+
+msgid "Error loading playlists"
+msgstr "Ойнотмо тизмелерди жүктөө катасы"
+
+msgid "Error loading top webcams"
+msgstr "Жогорку веб-камераларды жүктөө катасы"
+
+msgid "Error loading webcams"
+msgstr "Веб камераларды жүктөө катасы"
+
+msgid "Error opening language selection"
+msgstr "Тил тандоодо ката кетти"
+
+msgid "Error opening playlist"
+msgstr "Ойнотмо тизмени ачуу катасы"
+
+msgid "Error removing favorite"
+msgstr "Сүйүктүүлөрдү алып салуу катасы"
+
+msgid "Error switching webcam"
+msgstr "Веб камераны которууда ката кетти"
+
+msgid "Exit"
+msgstr "Чыгыңыз"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Export All to Bouquet"
+msgstr "Баарын Букетке экспорттоо"
+
+msgid "Export failed:"
+msgstr "Экспорттолбой калды:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d веб-камера '%s'ге экспорттолду"
+
+msgid "Favorites"
+msgstr "Сүйүктүүлөр"
+
+msgid "File not found"
+msgstr "Файл табылган жок"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Форумдун колдоосу: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Камтылган ойнотмо тизмелер жана булактар:"
+
+msgid "Language changed to %s"
+msgstr "Тил %s болуп өзгөртүлдү"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Глобалдык жерлерди камтыган жандуу веб-камера көрүүчү"
+
+msgid "Live webcams from around the world"
+msgstr "Дүйнө жүзүндөгү жандуу веб-камералар"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "YouTube агымы чыгарылбай койду"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Жаңыртылууда..."
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "No favorites to export"
+msgstr "Экспорттоо үчүн сүйүктүүлөр жок"
+
+msgid "No favorites yet"
+msgstr "Сүйүктүүлөр азырынча жок"
+
+msgid "No playlists available"
+msgstr "Ойнотмо тизмелер жок"
+
+msgid "No playlists found"
+msgstr "Ойнотмо тизмелер табылган жок"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Ойнотмо тизмелер табылган жок"
+
+msgid "No valid webcams in playlist"
+msgstr "Ойнотмо тизмеде жарактуу веб-камера жок"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Экспорттоо үчүн сүйүктүүлөр жок"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Маалымат | CH-/CH+ = Мурунку/Кийинки | BLUE = Fav | ОЙНОО/ТЫНЫТТЫРУ = "
+"Которуу | STOP = Stop | EXIT = Чыгуу | Лулулла"
+
+msgid "Play"
+msgstr ""
+
+msgid "Play/pause not supported for this stream"
+msgstr "Бул агым үчүн ойнотуу/тындыруу колдоого алынбайт"
+
+msgid "Playback error"
+msgstr "Ойнотуу катасы"
+
+msgid "Playback failed!"
+msgstr "Ойнотуу ишке ашкан жок!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 жана Python тарабынан иштейт"
+
+msgid "Remove"
+msgstr "Алып салуу"
+
+msgid "Remove from favorites"
+msgstr "Сүйүктүүлөрдөн алып салуу"
+
+msgid "Removed from favorites"
+msgstr "Сүйүктүүлөрдөн алынып салынды"
+
+msgid "Removed from favorites: %s"
+msgstr "Сүйүктүүлөрдөн алынып салынды: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "YouTube агымы чыгарылбай койду"
+
+msgid "Select"
+msgstr "Тандоо"
+
+msgid "Select a valid category"
+msgstr "Жарактуу категорияны тандаңыз"
+
+msgid "Select a valid location"
+msgstr "Жарактуу жерди тандаңыз"
+
+msgid "Select a valid playlist"
+msgstr "Жарактуу ойнотмо тизмесин тандаңыз"
+
+msgid "Select a valid webcam"
+msgstr "Жарактуу веб-камера тандаңыз"
+
+msgid "Select an option"
+msgstr "Опцияны тандаңыз"
+
+msgid "Select language"
+msgstr "Тилди тандаңыз"
+
+msgid "Settings"
+msgstr "Орнотуулар"
+
+msgid "Settings functionality coming soon!"
+msgstr "Жөндөөлөр функциясы жакында келет!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams жазуулары букеттен streamlink wrapper плагини "
+"(enigma2-plugin-extensions-streamlinkwrapper) менен гана ойнойт."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube агымы жеткиликтүү эмес"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Webcam.pl сайтында техникалык ката"
+
+msgid "Top Webcams"
+msgstr "Мыкты веб-камералар"
+
+msgid "Update"
+msgstr "Жаңыртуу"
+
+msgid "Update Aborted!"
+msgstr "Жаңыртуу токтотулду!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Жаңыртууда ката кетти (код: %s)"
+
+msgid "Update plugin"
+msgstr "Плагинди жаңыртуу"
+
+msgid "Upgrading..."
+msgstr "Жаңыртылууда..."
+
+msgid "User Lists"
+msgstr "Колдонуучу тизмелери"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Сиз мурунтан эле акыркы версиясын иштетип жатасыз: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube жазуулары букеттен yt-dlp орогуч плагини (enigma2-plugin-extensions-"
+"ytdlpwrapper) менен гана ойнотулат."
+
+msgid "Your Favorites"
+msgstr "Favorites"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Сүйүктүүлөр ийгиликтүү экспорттолду! Аларды көрүү үчүн Enigma2ди өчүрүп "
+#~ "күйгүзүңүз."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube ойнотуу катасы"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Жараксыз YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp табылган жок. Сураныч, аны орнотуңуз."

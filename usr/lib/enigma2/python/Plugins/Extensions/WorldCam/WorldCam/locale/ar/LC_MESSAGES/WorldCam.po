@@ -1,0 +1,295 @@
+# ar translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: ar <ekekaz@gmail.com>\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "عن"
+
+msgid "Add to favorites"
+msgstr "أضف إلى المفضلة"
+
+msgid "Add/Remove"
+msgstr "إضافة/إزالة"
+
+msgid "Added to favorites!"
+msgstr "تمت إضافتها إلى المفضلة!"
+
+msgid "Categories"
+msgstr "فئات"
+
+msgid "Change language"
+msgstr "تغيير اللغة"
+
+msgid "Continents"
+msgstr "القارات"
+
+msgid "Could not extract video stream"
+msgstr "تعذر استخراج دفق الفيديو"
+
+msgid "Countries"
+msgstr "بلدان"
+
+msgid "Country"
+msgstr "دولة"
+
+msgid "Empty or missing playlist"
+msgstr "حدث خطأ أثناء تحميل قائمة التشغيل"
+
+msgid "Error adding favorite"
+msgstr "حدث خطأ أثناء إضافة المفضلة"
+
+msgid "Error removing favorite"
+msgstr "حدث خطأ أثناء إزالة المفضلة"
+
+msgid "Error switching webcam"
+msgstr "خطأ في تبديل كاميرا الويب"
+
+msgid "Exit"
+msgstr "مخرج"
+
+msgid "Export"
+msgstr "يصدّر"
+
+msgid "Export All to Bouquet"
+msgstr "تصدير الكل إلى باقة"
+
+msgid "Export delay"
+msgstr "تأخير التصدير"
+
+msgid "Export failed"
+msgstr "فشل التصدير:"
+
+msgid "Export failed: "
+msgstr "فشل التصدير: "
+
+msgid "Export workers"
+msgstr "عمال التصدير"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "تم تصدير %d من كاميرات الويب إلى '%s'"
+
+msgid "Exporting... Please wait"
+msgstr "جارٍ التصدير... الرجاء الانتظار"
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+msgid "Image Type"
+msgstr "نوع الصورة"
+
+msgid "Language changed to %s"
+msgstr "تم تغيير اللغة إلى %s"
+
+msgid ""
+"Like this plugin?\n"
+"Buy me a coffee by scanning QR code.\n"
+"Your support keeps development alive!\n"
+msgstr ""
+"هل أعجبك هذا المكون الإضافي؟\n"
+"اشتري لي قهوة عن طريق مسح رمز الاستجابة السريعة ضوئيًا.\n"
+"دعمك يبقي التطوير على قيد الحياة!\n"
+
+msgid "Live webcams from around the world"
+msgstr "كاميرات الويب الحية من جميع أنحاء العالم"
+
+msgid "Loading stream..."
+msgstr "تعذر استخراج دفق YouTube"
+
+msgid "Loading..."
+msgstr "جارٍ الترقية..."
+
+msgid "Menu"
+msgstr "قائمة طعام"
+
+msgid ""
+"New version %(version)s available\n"
+"\n"
+"Changelog:\n"
+"%(changelog)s\n"
+"\n"
+"Do you want to install it now?"
+msgstr ""
+"الإصدار الجديد %(version)s متاح\n"
+"\n"
+"سجل التغيير:\n"
+"%(changelog)s\n"
+"\n"
+"هل تريد تثبيته الآن؟"
+
+msgid "No favorites to export"
+msgstr "لا توجد مفضلات للتصدير"
+
+msgid "No favorites yet"
+msgstr "لا يوجد مفضلة بعد"
+
+msgid "No playlists found"
+msgstr "لم يتم العثور على قوائم التشغيل"
+
+msgid "No valid streams found"
+msgstr "لم يتم العثور على قوائم التشغيل"
+
+msgid "No valid webcams in playlist"
+msgstr "لا توجد كاميرات ويب صالحة في قائمة التشغيل"
+
+msgid "No webcams to export"
+msgstr "لا توجد مفضلات للتصدير"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"موافق = معلومات | CH-/CH+ = السابق/التالي | أزرق = مفضل | تشغيل/إيقاف مؤقت ="
+" تبديل | توقف = توقف | خروج = خروج | بواسطة لولولا"
+
+msgid "Play"
+msgstr "يلعب"
+
+msgid "Play/pause not supported for this stream"
+msgstr "التشغيل/الإيقاف المؤقت غير مدعوم لهذا الدفق"
+
+msgid "Playback error"
+msgstr "خطأ في التشغيل"
+
+msgid "Playback failed!"
+msgstr "فشل التشغيل!"
+
+msgid "Remove"
+msgstr "يزيل"
+
+msgid "Remove from favorites"
+msgstr "إزالة من المفضلة"
+
+msgid "Removed from favorites"
+msgstr "تمت الإزالة من المفضلة"
+
+msgid "Save"
+msgstr "يحفظ"
+
+msgid "Select"
+msgstr "يختار"
+
+msgid "Select an option"
+msgstr "حدد خيارًا"
+
+msgid "Select language"
+msgstr "اختر اللغة"
+
+msgid "Settings"
+msgstr "إعدادات"
+
+msgid "Skyline wrapper"
+msgstr "غلاف الأفق"
+
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"يتم تشغيل إدخالات SkylineWebcams من الباقة فقط باستخدام البرنامج الإضافي "
+"Streamlink Wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+
+msgid "Stream not available"
+msgstr "دفق يوتيوب غير متوفر"
+
+msgid "Top Webcams"
+msgstr "أعلى كاميرات الويب"
+
+msgid ""
+"Unable to fetch version info:\n"
+"{}"
+msgstr ""
+"غير قادر على جلب معلومات الإصدار:\n"
+"{}"
+
+msgid "Update"
+msgstr "تحديث"
+
+msgid "Update Aborted!"
+msgstr "تم إحباط التحديث!"
+
+msgid ""
+"Update completed successfully!\n"
+"\n"
+"Restart Enigma2 to use the new version."
+msgstr "تم تصدير المفضلة بنجاح! أعد تشغيل Enigma2 لرؤيتهم."
+
+msgid "Update encountered an error (code: %s)"
+msgstr "واجه التحديث خطأ (الرمز: %s)"
+
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr "فشل التصدير:"
+
+msgid "Update plugin"
+msgstr "تحديث البرنامج المساعد"
+
+msgid "Upgrading..."
+msgstr "جارٍ الترقية..."
+
+msgid "User Lists"
+msgstr "قوائم المستخدمين"
+
+msgid "WorldCam Settings"
+msgstr "إعدادات وورلد كام"
+
+msgid "WorldCam v{}"
+msgstr "وورلد كام ضد {}"
+
+msgid ""
+"WorldCam v%s\n"
+"\n"
+"Live webcam viewer featuring global locations\n"
+"\n"
+"Developed by Lululla"
+msgstr "عارض كاميرا ويب مباشر يضم مواقع عالمية"
+
+msgid "You are already running the latest version: {}"
+msgstr "أنت تقوم بالفعل بتشغيل أحدث إصدار: {}"
+
+msgid "Your Favorites"
+msgstr "المفضلة لديك"
+
+msgid "YouTube wrapper"
+msgstr "غلاف يوتيوب"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "New search"
+msgstr "بحث جديد"
+
+msgid "Search: %s"
+msgstr "بحث: %s"
+
+msgid "No results for: %s"
+msgstr "لا توجد نتائج لـ: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "ابحث عن كاميرات، مدن، دول، فئات"
+
+msgid "No webcams found"
+msgstr "لم يتم العثور على كاميرات"
+
+msgid "History"
+msgstr "السجل"
+
+msgid "Clear all"
+msgstr "مسح الكل"
+
+msgid "No webcams watched yet"
+msgstr "لم تشاهد أي كاميرا بعد"
+
+msgid "Clear the whole history?"
+msgstr "مسح السجل بالكامل؟"

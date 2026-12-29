@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Basque <translation-team-eu@googlegroups.com>\n"
+"Language: eu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Tokiko YouTube erreprodukzio-zerrenda"
+
+msgid "- Local webcam list"
+msgstr "- Tokiko webcam zerrenda"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Lineako Zuzeneko eta YouTube-ko web-kamerak"
+
+msgid "- Online webcam list"
+msgstr "- Lineako webcam zerrenda"
+
+msgid "- Other sources"
+msgstr "- Beste iturri batzuk"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKAK"
+
+msgid "About"
+msgstr "Buruz"
+
+msgid "Add to favorites"
+msgstr "Gehitu gogokoetara"
+
+msgid "Add/Remove"
+msgstr "Gehitu/Kendu"
+
+msgid "Added to favorites!"
+msgstr "Gogokoetara gehitu da!"
+
+msgid "Categories"
+msgstr "Kategoriak"
+
+msgid "Change language"
+msgstr "Hizkuntza aldatu"
+
+msgid "Continents"
+msgstr "Kontinenteak"
+
+msgid "Could not extract video stream"
+msgstr "Ezin izan da bideo-korrontea atera"
+
+msgid "Countries"
+msgstr "Herrialdeak"
+
+msgid "Country"
+msgstr "Herrialdea"
+
+msgid "Developed by Lululla"
+msgstr "Lulullak garatua"
+
+msgid "EUROPE"
+msgstr "EUROPA"
+
+msgid "Empty playlist file"
+msgstr "Erreprodukzio-zerrenda fitxategia hutsik"
+
+msgid "Error adding favorite"
+msgstr "Errore bat gertatu da gogokoa gehitzean"
+
+msgid "Error changing language"
+msgstr "Errore bat gertatu da hizkuntza aldatzean"
+
+msgid "Error loading categories"
+msgstr "Errore bat gertatu da kategoriak kargatzean"
+
+msgid "Error loading continents"
+msgstr "Errore bat gertatu da kontinenteak kargatzean"
+
+msgid "Error loading countries"
+msgstr "Errore bat gertatu da herrialdeak kargatzean"
+
+msgid "Error loading favorites"
+msgstr "Errore bat gertatu da gogokoak kargatzean"
+
+msgid "Error loading locations"
+msgstr "Errore bat gertatu da kokapenak kargatzean"
+
+msgid "Error loading playlist"
+msgstr "Errore bat gertatu da erreprodukzio-zerrenda kargatzean"
+
+msgid "Error loading playlists"
+msgstr "Errore bat gertatu da erreprodukzio-zerrendak kargatzean"
+
+msgid "Error loading top webcams"
+msgstr "Errore bat gertatu da goiko web-kamerak kargatzean"
+
+msgid "Error loading webcams"
+msgstr "Errore bat gertatu da webcam-ak kargatzean"
+
+msgid "Error opening language selection"
+msgstr "Errore bat gertatu da hizkuntza-hautapena irekitzean"
+
+msgid "Error opening playlist"
+msgstr "Errore bat gertatu da erreprodukzio-zerrenda irekitzean"
+
+msgid "Error removing favorite"
+msgstr "Errore bat gertatu da gogokoa kentzean"
+
+msgid "Error switching webcam"
+msgstr "Errore bat gertatu da webcam aldatzean"
+
+msgid "Exit"
+msgstr "Irten"
+
+msgid "Export"
+msgstr "Esportatu"
+
+msgid "Export All to Bouquet"
+msgstr "Esportatu guztiak Bouquet-era"
+
+msgid "Export failed:"
+msgstr "Ezin izan da esportatu:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d kamera esportatu dira '%s'-ra"
+
+msgid "Favorites"
+msgstr "Gogokoak"
+
+msgid "File not found"
+msgstr "Ez da fitxategia aurkitu"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Foroaren laguntza: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Sartutako erreprodukzio zerrendak eta iturriak:"
+
+msgid "Language changed to %s"
+msgstr "Hizkuntza aldatu da: %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Zuzeneko webcam ikuslea kokapen globalak dituena"
+
+msgid "Live webcams from around the world"
+msgstr "Mundu osoko zuzeneko webcamak"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Ezin izan da YouTube-ko korrontea atera"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Berritzen..."
+
+msgid "Menu"
+msgstr "Menua"
+
+msgid "No favorites to export"
+msgstr "Ez dago gogokorik esportatzeko"
+
+msgid "No favorites yet"
+msgstr "Oraindik ez dago gogokorik"
+
+msgid "No playlists available"
+msgstr "Ez dago erreprodukzio zerrendarik erabilgarri"
+
+msgid "No playlists found"
+msgstr "Ez da aurkitu erreprodukzio-zerrendarik"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Ez da aurkitu erreprodukzio-zerrendarik"
+
+msgid "No valid webcams in playlist"
+msgstr "Ez dago baliozko webcamrik erreprodukzio-zerrendan"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Ez dago gogokorik esportatzeko"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Ados = Informazioa | CH-/CH+ = Aurrekoa/Hurrengoa | URDINA = Fav | "
+"PLAY/PAUSE = Aktibatu | STOP = Gelditu | EXIT = Irten | Egilea: Lululla"
+
+msgid "Play"
+msgstr "Jolastu"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Erreproduzitu/pausatu ezin da korronte honetan"
+
+msgid "Playback error"
+msgstr "Erreprodukzio-errorea"
+
+msgid "Playback failed!"
+msgstr "Erreprodukzioak huts egin du!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 eta Python-ek bultzatuta"
+
+msgid "Remove"
+msgstr "Kendu"
+
+msgid "Remove from favorites"
+msgstr "Kendu gogokoetatik"
+
+msgid "Removed from favorites"
+msgstr "Gogokoetatik kendu da"
+
+msgid "Removed from favorites: %s"
+msgstr "Gogokoetatik kendu da: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Ezin izan da YouTube-ko korrontea atera"
+
+msgid "Select"
+msgstr "Hautatu"
+
+msgid "Select a valid category"
+msgstr "Aukeratu baliozko kategoria bat"
+
+msgid "Select a valid location"
+msgstr "Aukeratu baliozko kokapen bat"
+
+msgid "Select a valid playlist"
+msgstr "Hautatu baliozko erreprodukzio-zerrenda bat"
+
+msgid "Select a valid webcam"
+msgstr "Hautatu baliozko webcam bat"
+
+msgid "Select an option"
+msgstr "Hautatu aukera bat"
+
+msgid "Select language"
+msgstr "Hautatu hizkuntza"
+
+msgid "Settings"
+msgstr "Ezarpenak"
+
+msgid "Settings functionality coming soon!"
+msgstr "Ezarpenen funtzionaltasuna laster egongo da!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-eko sarrerak sortatik erreproduzitzen dira streamlink "
+"wrapper-en pluginarekin (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube-ko korrontea ez dago erabilgarri"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Errore teknikoa Webcam.pl-en"
+
+msgid "Top Webcams"
+msgstr "Webkamera nagusiak"
+
+msgid "Update"
+msgstr "Eguneratu"
+
+msgid "Update Aborted!"
+msgstr "Eguneratzea bertan behera utzi da!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Eguneratzeak errore bat aurkitu du (kodea: %s)"
+
+msgid "Update plugin"
+msgstr "Eguneratu plugina"
+
+msgid "Upgrading..."
+msgstr "Berritzen..."
+
+msgid "User Lists"
+msgstr "Erabiltzaileen zerrendak"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Dagoeneko azken bertsioa exekutatzen ari zara: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ko sarrerak sortatik erreproduzitzen dira yt-dlp wrapper "
+"pluginarekin (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Zure gogokoenak"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Gogokoak ongi esportatu dira! Berrabiarazi Enigma2 haiek ikusteko."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube-ren erreprodukzio-errorea"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "YouTube URL baliogabea"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp ez da aurkitu. Mesedez, instala ezazu."

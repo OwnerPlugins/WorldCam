@@ -1,0 +1,297 @@
+# es translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: es <ekekaz@gmail.com>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "Acerca de"
+
+msgid "Add to favorites"
+msgstr "Añadir a favoritos"
+
+msgid "Add/Remove"
+msgstr "Agregar/Quitar"
+
+msgid "Added to favorites!"
+msgstr "¡Agregado a favoritos!"
+
+msgid "Categories"
+msgstr "Categorías"
+
+msgid "Change language"
+msgstr "Cambiar idioma"
+
+msgid "Continents"
+msgstr "Continentes"
+
+msgid "Could not extract video stream"
+msgstr "No se pudo extraer la transmisión de video"
+
+msgid "Countries"
+msgstr "Países"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Empty or missing playlist"
+msgstr "Error al cargar la lista de reproducción"
+
+msgid "Error adding favorite"
+msgstr "Error al agregar favorito"
+
+msgid "Error removing favorite"
+msgstr "Error al eliminar favorito"
+
+msgid "Error switching webcam"
+msgstr "Error al cambiar la cámara web"
+
+msgid "Exit"
+msgstr "Salida"
+
+msgid "Export"
+msgstr "Exportar"
+
+msgid "Export All to Bouquet"
+msgstr "Exportar todo a Bouquet"
+
+msgid "Export delay"
+msgstr "Retraso en la exportación"
+
+msgid "Export failed"
+msgstr "Error al exportar:"
+
+msgid "Export failed: "
+msgstr "Error al exportar: "
+
+msgid "Export workers"
+msgstr "trabajadores exportadores"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Exportadas %d cámaras web a '%s'"
+
+msgid "Exporting... Please wait"
+msgstr "Exportando... Espere por favor"
+
+msgid "Favorites"
+msgstr "Favoritos"
+
+msgid "Image Type"
+msgstr "Tipo de imagen"
+
+msgid "Language changed to %s"
+msgstr "Idioma cambiado a %s"
+
+msgid ""
+"Like this plugin?\n"
+"Buy me a coffee by scanning QR code.\n"
+"Your support keeps development alive!\n"
+msgstr ""
+"¿Te gusta este complemento?\n"
+"Cómprame un café escaneando el código QR.\n"
+"¡Tu apoyo mantiene vivo el desarrollo!\n"
+
+msgid "Live webcams from around the world"
+msgstr "Cámaras web en vivo de todo el mundo"
+
+msgid "Loading stream..."
+msgstr "No se pudo extraer la transmisión de YouTube"
+
+msgid "Loading..."
+msgstr "Actualizando..."
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid ""
+"New version %(version)s available\n"
+"\n"
+"Changelog:\n"
+"%(changelog)s\n"
+"\n"
+"Do you want to install it now?"
+msgstr ""
+"Nueva versión %(version)s disponible\n"
+"\n"
+"Registro de cambios:\n"
+"%(changelog)s\n"
+"\n"
+"¿Quieres instalarlo ahora?"
+
+msgid "No favorites to export"
+msgstr "No hay favoritos para exportar"
+
+msgid "No favorites yet"
+msgstr "Aún no hay favoritos"
+
+msgid "No playlists found"
+msgstr "No se encontraron listas de reproducción"
+
+msgid "No valid streams found"
+msgstr "No se encontraron listas de reproducción"
+
+msgid "No valid webcams in playlist"
+msgstr "No hay cámaras web válidas en la lista de reproducción"
+
+msgid "No webcams to export"
+msgstr "No hay favoritos para exportar"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Aceptar = Información | CH-/CH+ = Anterior/Siguiente | AZUL = Favorito | "
+"REPRODUCIR/PAUSA = Alternar | DETENER = Detener | SALIR = Salir | por "
+"Lululla"
+
+msgid "Play"
+msgstr "Jugar"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Reproducir/pausar no es compatible con esta transmisión"
+
+msgid "Playback error"
+msgstr "Error de reproducción"
+
+msgid "Playback failed!"
+msgstr "¡La reproducción falló!"
+
+msgid "Remove"
+msgstr "Eliminar"
+
+msgid "Remove from favorites"
+msgstr "Quitar de favoritos"
+
+msgid "Removed from favorites"
+msgstr "Eliminado de favoritos"
+
+msgid "Save"
+msgstr "Ahorrar"
+
+msgid "Select"
+msgstr "Seleccionar"
+
+msgid "Select an option"
+msgstr "Seleccione una opción"
+
+msgid "Select language"
+msgstr "Seleccionar idioma"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Skyline wrapper"
+msgstr "Envoltorio del horizonte"
+
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"Las entradas de SkylineWebcams se reproducen desde el ramo solo con el "
+"complemento contenedor streamlink (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+
+msgid "Stream not available"
+msgstr "Transmisión de YouTube no disponible"
+
+msgid "Top Webcams"
+msgstr "Mejores cámaras web"
+
+msgid ""
+"Unable to fetch version info:\n"
+"{}"
+msgstr ""
+"No se puede recuperar la información de la versión:\n"
+"{}"
+
+msgid "Update"
+msgstr "Actualizar"
+
+msgid "Update Aborted!"
+msgstr "¡Actualización cancelada!"
+
+msgid ""
+"Update completed successfully!\n"
+"\n"
+"Restart Enigma2 to use the new version."
+msgstr "¡Favoritos exportados exitosamente! Reinicie Enigma2 para verlos."
+
+msgid "Update encountered an error (code: %s)"
+msgstr "La actualización encontró un error (código: %s)"
+
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr "Error al exportar:"
+
+msgid "Update plugin"
+msgstr "Complemento de actualización"
+
+msgid "Upgrading..."
+msgstr "Actualizando..."
+
+msgid "User Lists"
+msgstr "Listas de usuarios"
+
+msgid "WorldCam Settings"
+msgstr "Configuración de WorldCam"
+
+msgid "WorldCam v{}"
+msgstr "WorldCam v{}"
+
+msgid ""
+"WorldCam v%s\n"
+"\n"
+"Live webcam viewer featuring global locations\n"
+"\n"
+"Developed by Lululla"
+msgstr "Visor de cámara web en vivo con ubicaciones globales"
+
+msgid "You are already running the latest version: {}"
+msgstr "Ya estás ejecutando la última versión: {}"
+
+msgid "Your Favorites"
+msgstr "Tus favoritos"
+
+msgid "YouTube wrapper"
+msgstr "Envoltorio de YouTube"
+
+msgid "Search"
+msgstr "Buscar"
+
+msgid "New search"
+msgstr "Nueva búsqueda"
+
+msgid "Search: %s"
+msgstr "Búsqueda: %s"
+
+msgid "No results for: %s"
+msgstr "Sin resultados para: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Buscar webcams, ciudades, países, categorías"
+
+msgid "No webcams found"
+msgstr "No se encontraron webcams"
+
+msgid "History"
+msgstr "Historial"
+
+msgid "Clear all"
+msgstr "Borrar todo"
+
+msgid "No webcams watched yet"
+msgstr "Aún no has visto webcams"
+
+msgid "Clear the whole history?"
+msgstr "¿Borrar todo el historial?"

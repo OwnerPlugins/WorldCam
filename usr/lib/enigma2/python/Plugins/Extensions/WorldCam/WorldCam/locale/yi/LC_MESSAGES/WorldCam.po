@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Yiddish\n"
+"Language: yi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- לאקאלע יאָוטובע פּלייַליסט"
+
+msgid "- Local webcam list"
+msgstr "- לאקאלע וועבקאַם רשימה"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- אָנליין דירעקט און יאָוטובע וועבקאַמס"
+
+msgid "- Online webcam list"
+msgstr "- אָנליין וועבקאַם רשימה"
+
+msgid "- Other sources"
+msgstr "- אנדערע מקורים"
+
+msgid "AFRICA"
+msgstr ""
+
+msgid "AMERICAS"
+msgstr "אמעריקע"
+
+msgid "About"
+msgstr "וועגן"
+
+msgid "Add to favorites"
+msgstr "לייג צו פאַוואָריטעס"
+
+msgid "Add/Remove"
+msgstr "לייג / אַראָפּנעמען"
+
+msgid "Added to favorites!"
+msgstr "צוגעגעבן צו פאַוואָריטעס!"
+
+msgid "Categories"
+msgstr "קאַטעגאָריעס"
+
+msgid "Change language"
+msgstr "טוישן שפּראַך"
+
+msgid "Continents"
+msgstr "קאָנטינענץ"
+
+msgid "Could not extract video stream"
+msgstr "קען נישט עקסטראַקט ווידעא סטרים"
+
+msgid "Countries"
+msgstr "לענדער"
+
+msgid "Country"
+msgstr "לאַנד"
+
+msgid "Developed by Lululla"
+msgstr "דעוועלאָפּעד דורך Lululla"
+
+msgid "EUROPE"
+msgstr "אייראָפּע"
+
+msgid "Empty playlist file"
+msgstr "ליידיק פּלייַליסט טעקע"
+
+msgid "Error adding favorite"
+msgstr "טעות צו לייגן באַליבסטע"
+
+msgid "Error changing language"
+msgstr "טעות ביי ענדערן שפּראַך"
+
+msgid "Error loading categories"
+msgstr "טעות לאָודינג קאַטעגאָריעס"
+
+msgid "Error loading continents"
+msgstr "טעות לאָודינג קאָנטינענץ"
+
+msgid "Error loading countries"
+msgstr "טעות לאָודינג לענדער"
+
+msgid "Error loading favorites"
+msgstr "טעות לאָודינג פאַוואָריטעס"
+
+msgid "Error loading locations"
+msgstr "טעות לאָודינג לאָוקיישאַנז"
+
+msgid "Error loading playlist"
+msgstr "טעות לאָודינג פּלייַליסט"
+
+msgid "Error loading playlists"
+msgstr "טעות לאָודינג פּלייַליסץ"
+
+msgid "Error loading top webcams"
+msgstr "טעות לאָודינג שפּיץ וועבקאַמס"
+
+msgid "Error loading webcams"
+msgstr "טעות לאָודינג וועבקאַמס"
+
+msgid "Error opening language selection"
+msgstr "טעות אין עפענונג שפּראַך סעלעקציע"
+
+msgid "Error opening playlist"
+msgstr "טעות אין עפענונג פּלייַליסט"
+
+msgid "Error removing favorite"
+msgstr "טעות רימוווינג באַליבט"
+
+msgid "Error switching webcam"
+msgstr "טעות ביי סוויטשינג וועבקאַם"
+
+msgid "Exit"
+msgstr "אַרויסגאַנג"
+
+msgid "Export"
+msgstr "עקספּאָרט"
+
+msgid "Export All to Bouquet"
+msgstr "עקספּאָרט אַלע צו בוקיי"
+
+msgid "Export failed:"
+msgstr "עקספּאָרט ניט אַנדערש:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "עקספּאָרטירט %d וועבקאַם צו '%s'"
+
+msgid "Favorites"
+msgstr "פאַוואָריטעס"
+
+msgid "File not found"
+msgstr "טעקע ניט געפונען"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "פאָרום שטיצן: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr "גיטהוב: %s"
+
+msgid "Included playlists and sources:"
+msgstr "אַרייַנגערעכנט פּלייַליסץ און מקורים:"
+
+msgid "Language changed to %s"
+msgstr "שפּראַך געביטן צו %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "לעבן וועבקאַם צוקוקער מיט גלאבאלע לאָוקיישאַנז"
+
+msgid "Live webcams from around the world"
+msgstr "לעבן וועבקאַמס פון אַרום די וועלט"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "קען נישט עקסטראַקט יאָוטובע סטרים"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "אַפּגרייד ..."
+
+msgid "Menu"
+msgstr "מעניו"
+
+msgid "No favorites to export"
+msgstr "קיין פאַוואָריטעס צו אַרויספירן"
+
+msgid "No favorites yet"
+msgstr "קיין פאַוואָריטעס נאָך"
+
+msgid "No playlists available"
+msgstr "ניט קיין פּלייַליסץ בנימצא"
+
+msgid "No playlists found"
+msgstr "קיין פּלייַליסץ געפונען"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "קיין פּלייַליסץ געפונען"
+
+msgid "No valid webcams in playlist"
+msgstr "קיין גילטיק וועבקאַמס אין פּלייַליסט"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "קיין פאַוואָריטעס צו אַרויספירן"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = אינפֿאָרמאַציע | CH-/CH+ = Prev/Next | בלוי = פאַוו | שפּיל / פּויזע = "
+"טאַגאַל | STOP = האַלטן | EXIT = אַרויסגאַנג | דורך Lululla"
+
+msgid "Play"
+msgstr "שפּיל"
+
+msgid "Play/pause not supported for this stream"
+msgstr "שפּיל / פּויזע ניט געשטיצט פֿאַר דעם טייַך"
+
+msgid "Playback error"
+msgstr "פּלייבאַק טעות"
+
+msgid "Playback failed!"
+msgstr "פּלייבאַק ניט אַנדערש!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "פּאַוערד דורך Enigma2 און Python"
+
+msgid "Remove"
+msgstr "אַראָפּנעמען"
+
+msgid "Remove from favorites"
+msgstr "אַראָפּנעמען פון פאַוואָריטעס"
+
+msgid "Removed from favorites"
+msgstr "אַוועקגענומען פון פאַוואָריטעס"
+
+msgid "Removed from favorites: %s"
+msgstr "אַוועקגענומען פון פאַוואָריטעס: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "קען נישט עקסטראַקט יאָוטובע סטרים"
+
+msgid "Select"
+msgstr "אויסקלייַבן"
+
+msgid "Select a valid category"
+msgstr "אויסקלייַבן אַ גילטיק קאַטעגאָריע"
+
+msgid "Select a valid location"
+msgstr "אויסקלייַבן אַ גילטיק אָרט"
+
+msgid "Select a valid playlist"
+msgstr "אויסקלייַבן אַ גילטיק פּלייַליסט"
+
+msgid "Select a valid webcam"
+msgstr "אויסקלייַבן אַ גילטיק וועבקאַם"
+
+msgid "Select an option"
+msgstr "אויסקלייַבן אַן אָפּציע"
+
+msgid "Select language"
+msgstr "אויסקלייַבן שפּראַך"
+
+msgid "Settings"
+msgstr "סעטטינגס"
+
+msgid "Settings functionality coming soon!"
+msgstr "סעטטינגס פאַנגקשאַנאַליטי קומט באַלד!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"סקיילינע וועבקאַמס איינסן שפּילן בלויז פֿון די בוקיי מיט די סטרימלינק "
+"ראַפּער פּלוגין (עניגמאַ 2-פּלוגין-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "יאָוטובע סטרימינג איז ניט בנימצא"
+
+msgid "Technical error in Webcam.pl"
+msgstr "טעכניש טעות אין Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "שפּיץ וועבקאַמס"
+
+msgid "Update"
+msgstr "דערהייַנטיקן"
+
+msgid "Update Aborted!"
+msgstr "דערהייַנטיקן אַבאָרטיד!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "דערהייַנטיקונגען געפֿונען אַ טעות (קאָד: %s)"
+
+msgid "Update plugin"
+msgstr "דערהייַנטיקן פּלוגין"
+
+msgid "Upgrading..."
+msgstr "אַפּגרייד ..."
+
+msgid "User Lists"
+msgstr "באַניצער רשימות"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "איר לויפן שוין די לעצטע ווערסיע: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"יאָוטובע איינסן שפּילן פֿון די בוקיי בלויז מיט די yt-dlp ראַפּער פּלוגין "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "דיין פאַוואָריטעס"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "פאַוואָריטעס יקספּאָרטאַד הצלחה! ריסטאַרט Enigma2 צו זען זיי."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "יאָוטובע פּלייבאַק טעות"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "אומגילטיק יאָוטובע URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp ניט געפֿונען. ביטע ינסטאַלירן עס."

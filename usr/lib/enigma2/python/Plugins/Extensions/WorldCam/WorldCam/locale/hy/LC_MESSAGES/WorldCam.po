@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Armenian\n"
+"Language: hy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Տեղական YouTube երգացանկ"
+
+msgid "- Local webcam list"
+msgstr "- Տեղական վեբ-տեսախցիկի ցուցակ"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Առցանց Direct և YouTube վեբ-տեսախցիկներ"
+
+msgid "- Online webcam list"
+msgstr "- Առցանց վեբ-տեսախցիկի ցուցակ"
+
+msgid "- Other sources"
+msgstr "- Այլ աղբյուրներ"
+
+msgid "AFRICA"
+msgstr "ԱՖՐԻԿԱ"
+
+msgid "AMERICAS"
+msgstr "ԱՄԵՐԻԿԱ"
+
+msgid "About"
+msgstr "Մոտ"
+
+msgid "Add to favorites"
+msgstr "Ավելացնել ընտրյալների մեջ"
+
+msgid "Add/Remove"
+msgstr "Ավելացնել/հեռացնել"
+
+msgid "Added to favorites!"
+msgstr "Ավելացվեց ընտրյալների մեջ:"
+
+msgid "Categories"
+msgstr "Կատեգորիաներ"
+
+msgid "Change language"
+msgstr "Փոխել լեզուն"
+
+msgid "Continents"
+msgstr "Մայրցամաքներ"
+
+msgid "Could not extract video stream"
+msgstr "Չհաջողվեց հանել տեսանյութի հոսքը"
+
+msgid "Countries"
+msgstr "Երկրներ"
+
+msgid "Country"
+msgstr "Երկիր"
+
+msgid "Developed by Lululla"
+msgstr "Մշակված է Lululla-ի կողմից"
+
+msgid "EUROPE"
+msgstr "ԵՎՐՈՊԱ"
+
+msgid "Empty playlist file"
+msgstr "Դատարկ երգացանկի ֆայլ"
+
+msgid "Error adding favorite"
+msgstr "Չհաջողվեց ավելացնել ընտրյալը"
+
+msgid "Error changing language"
+msgstr "Լեզուն փոխելիս սխալ առաջացավ"
+
+msgid "Error loading categories"
+msgstr "Չհաջողվեց բեռնել կատեգորիաները"
+
+msgid "Error loading continents"
+msgstr "Չհաջողվեց բեռնել մայրցամաքները"
+
+msgid "Error loading countries"
+msgstr "Չհաջողվեց բեռնել երկրները"
+
+msgid "Error loading favorites"
+msgstr "Չհաջողվեց բեռնել ընտրյալները"
+
+msgid "Error loading locations"
+msgstr "Չհաջողվեց բեռնել վայրերը"
+
+msgid "Error loading playlist"
+msgstr "Չհաջողվեց բեռնել երգացանկը"
+
+msgid "Error loading playlists"
+msgstr "Չհաջողվեց բեռնել երգացանկերը"
+
+msgid "Error loading top webcams"
+msgstr "Չհաջողվեց բեռնել լավագույն վեբ-տեսախցիկները"
+
+msgid "Error loading webcams"
+msgstr "Վեբ-տեսախցիկները բեռնելիս սխալ առաջացավ"
+
+msgid "Error opening language selection"
+msgstr "Չհաջողվեց բացել լեզվի ընտրությունը"
+
+msgid "Error opening playlist"
+msgstr "Չհաջողվեց բացել երգացանկը"
+
+msgid "Error removing favorite"
+msgstr "Սիրվածը հեռացնելիս սխալ առաջացավ"
+
+msgid "Error switching webcam"
+msgstr "Վեբ-տեսախցիկի միացման սխալ"
+
+msgid "Exit"
+msgstr "Ելք"
+
+msgid "Export"
+msgstr "Արտահանում"
+
+msgid "Export All to Bouquet"
+msgstr "Արտահանել բոլորը դեպի Bouquet"
+
+msgid "Export failed:"
+msgstr "Չհաջողվեց արտահանել."
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Արտահանվել է %d տեսախցիկ «%s»"
+
+msgid "Favorites"
+msgstr "Ֆավորիտներ"
+
+msgid "File not found"
+msgstr "Ֆայլը չի ​​գտնվել"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Ֆորումի աջակցություն՝ www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr "GitHub՝ %s"
+
+msgid "Included playlists and sources:"
+msgstr "Ներառված երգացանկեր և աղբյուրներ."
+
+msgid "Language changed to %s"
+msgstr "Լեզուն փոխվել է %s-ի"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Ուղիղ վեբ-տեսախցիկ դիտող՝ գլոբալ վայրերով"
+
+msgid "Live webcams from around the world"
+msgstr "Ուղիղ տեսախցիկներ ամբողջ աշխարհից"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Չհաջողվեց հանել YouTube-ի հոսքը"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Թարմացվում է..."
+
+msgid "Menu"
+msgstr "Մենյու"
+
+msgid "No favorites to export"
+msgstr "Արտահանման ֆավորիտներ չկան"
+
+msgid "No favorites yet"
+msgstr "Դեռևս ֆավորիտներ չկան"
+
+msgid "No playlists available"
+msgstr "Տեսացանկ չկա"
+
+msgid "No playlists found"
+msgstr "Տեսացանկեր չեն գտնվել"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Տեսացանկեր չեն գտնվել"
+
+msgid "No valid webcams in playlist"
+msgstr "Երգացանկում վավեր վեբ-տեսախցիկներ չկան"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Արտահանման ֆավորիտներ չկան"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Լավ = Տեղեկություն | CH-/CH+ = Նախորդ/Հաջորդ | BLUE = Fav | ԽԱՂԱՑՈՒՄ/ԴԱԴԱՐ ="
+" Փոխարկել | STOP = Stop | ԵԼՔ = Ելք | Լուլուլլայի կողմից"
+
+msgid "Play"
+msgstr "Խաղալ"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Նվագարկել/դադարեցնել այս հեռարձակումը չի աջակցվում"
+
+msgid "Playback error"
+msgstr "Նվագարկման սխալ"
+
+msgid "Playback failed!"
+msgstr "Նվագարկումը ձախողվեց:"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Powered by Enigma2 և Python"
+
+msgid "Remove"
+msgstr "Հեռացնել"
+
+msgid "Remove from favorites"
+msgstr "Հեռացնել ընտրյալներից"
+
+msgid "Removed from favorites"
+msgstr "Հեռացված է ընտրյալներից"
+
+msgid "Removed from favorites: %s"
+msgstr "Հեռացված է ընտրյալներից՝ %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Չհաջողվեց հանել YouTube-ի հոսքը"
+
+msgid "Select"
+msgstr "Ընտրել"
+
+msgid "Select a valid category"
+msgstr "Ընտրեք վավեր կատեգորիա"
+
+msgid "Select a valid location"
+msgstr "Ընտրեք վավեր վայր"
+
+msgid "Select a valid playlist"
+msgstr "Ընտրեք վավեր երգացանկ"
+
+msgid "Select a valid webcam"
+msgstr "Ընտրեք վավեր վեբ տեսախցիկ"
+
+msgid "Select an option"
+msgstr "Ընտրեք տարբերակ"
+
+msgid "Select language"
+msgstr "Ընտրեք լեզուն"
+
+msgid "Settings"
+msgstr "Կարգավորումներ"
+
+msgid "Settings functionality coming soon!"
+msgstr "Կարգավորումների ֆունկցիոնալությունը շուտով:"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams գրառումները նվագարկվում են ծաղկեփնջից միայն streamlink "
+"wrapper plugin-ով (enigma2-plugin-extensions-streamlinkwrapper):"
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube հոսքը հասանելի չէ"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Տեխնիկական սխալ Webcam.pl-ում"
+
+msgid "Top Webcams"
+msgstr "Լավագույն վեբ-տեսախցիկներ"
+
+msgid "Update"
+msgstr "Թարմացնել"
+
+msgid "Update Aborted!"
+msgstr "Թարմացումը ընդհատվեց:"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Թարմացումը սխալ առաջացավ (կոդ՝ %s)"
+
+msgid "Update plugin"
+msgstr "Թարմացրեք փլագինը"
+
+msgid "Upgrading..."
+msgstr "Թարմացվում է..."
+
+msgid "User Lists"
+msgstr "Օգտագործողների ցուցակներ"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Դուք արդեն աշխատում եք վերջին տարբերակը՝ {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ի գրառումները նվագարկվում են ծաղկեփնջից միայն yt-dlp wrapper "
+"փլագինով (enigma2-plugin-extensions-ytdlpwrapper):"
+
+msgid "Your Favorites"
+msgstr "Ձեր ընտրյալները"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Ընտրյալները հաջողությամբ արտահանվեցին: Վերագործարկեք Enigma2-ը՝ դրանք "
+#~ "տեսնելու համար:"
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube-ի նվագարկման սխալ"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Անվավեր YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp-ը չի գտնվել: Խնդրում ենք տեղադրել այն:"

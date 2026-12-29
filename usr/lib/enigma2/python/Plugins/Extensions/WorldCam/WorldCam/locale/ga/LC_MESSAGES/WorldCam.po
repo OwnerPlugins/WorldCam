@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Irish <gaeilge-gnulinux@lists.sourceforge.net>\n"
+"Language: ga\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : n==2 ? 1 : 2;\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Seinmliosta áitiúil YouTube"
+
+msgid "- Local webcam list"
+msgstr "- Liosta ceamara gréasáin áitiúil"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Ceamaraí gréasáin Díreacha Ar Líne agus YouTube"
+
+msgid "- Online webcam list"
+msgstr "- Liosta ceamara gréasáin ar líne"
+
+msgid "- Other sources"
+msgstr "- Foinsí eile"
+
+msgid "AFRICA"
+msgstr "AN AFRAIC"
+
+msgid "AMERICAS"
+msgstr ""
+
+msgid "About"
+msgstr "Maidir"
+
+msgid "Add to favorites"
+msgstr "Cuir le ceanáin"
+
+msgid "Add/Remove"
+msgstr "Cuir leis/Bain"
+
+msgid "Added to favorites!"
+msgstr "Curtha le ceanáin!"
+
+msgid "Categories"
+msgstr "Catagóirí"
+
+msgid "Change language"
+msgstr "Athraigh teanga"
+
+msgid "Continents"
+msgstr "Mór-roinne"
+
+msgid "Could not extract video stream"
+msgstr "Níorbh fhéidir sruth físeáin a bhaint as"
+
+msgid "Countries"
+msgstr "Tíortha"
+
+msgid "Country"
+msgstr "Tír"
+
+msgid "Developed by Lululla"
+msgstr "Arna fhorbairt ag Lululla"
+
+msgid "EUROPE"
+msgstr "EORAIP"
+
+msgid "Empty playlist file"
+msgstr "Comhad seinmliosta folamh"
+
+msgid "Error adding favorite"
+msgstr "Earráid agus an ceann is fearr leat á chur leis"
+
+msgid "Error changing language"
+msgstr "Earráid agus teanga á hathrú"
+
+msgid "Error loading categories"
+msgstr "Earráid agus na catagóirí á lódáil"
+
+msgid "Error loading continents"
+msgstr "Earráid agus ilchríocha á lódáil"
+
+msgid "Error loading countries"
+msgstr "Earráid agus tíortha á lódáil"
+
+msgid "Error loading favorites"
+msgstr "Earráid agus ceanáin á lódáil"
+
+msgid "Error loading locations"
+msgstr "Earráid agus suíomhanna á lódáil"
+
+msgid "Error loading playlist"
+msgstr "Earráid agus an seinmliosta á lódáil"
+
+msgid "Error loading playlists"
+msgstr "Earráid agus seinmliostaí á lódáil"
+
+msgid "Error loading top webcams"
+msgstr "Earráid agus na ceamaraí gréasáin is fearr á lódáil"
+
+msgid "Error loading webcams"
+msgstr "Earráid agus ceamara gréasáin á lódáil"
+
+msgid "Error opening language selection"
+msgstr "Earráid agus an roghnú teanga á oscailt"
+
+msgid "Error opening playlist"
+msgstr "Earráid agus an seinmliosta á oscailt"
+
+msgid "Error removing favorite"
+msgstr "Earráid agus an ceann is fearr leat á bhaint"
+
+msgid "Error switching webcam"
+msgstr "Earráid agus ceamara gréasáin á athrú"
+
+msgid "Exit"
+msgstr "Scoir"
+
+msgid "Export"
+msgstr "Easpórtáil"
+
+msgid "Export All to Bouquet"
+msgstr "Easpórtáil go léir chuig Bouquet"
+
+msgid "Export failed:"
+msgstr "Theip ar easpórtáil:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Easpórtáladh %d ceamara gréasáin go '%s'"
+
+msgid "Favorites"
+msgstr "Ceanáin"
+
+msgid "File not found"
+msgstr "Comhad gan aimsiú"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Tacaíocht an Fhóraim: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Seinmliostaí agus foinsí san áireamh:"
+
+msgid "Language changed to %s"
+msgstr "Athraíodh an teanga go %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Breathnóir ceamara gréasáin beo le láithreacha domhanda"
+
+msgid "Live webcams from around the world"
+msgstr "Ceamara gréasáin beo ó ar fud an domhain"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Níorbh fhéidir sruth YouTube a bhaint as"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Uasghrádú..."
+
+msgid "Menu"
+msgstr "Roghchlár"
+
+msgid "No favorites to export"
+msgstr "Níl aon cheanáin le heaspórtáil"
+
+msgid "No favorites yet"
+msgstr "Níl aon cheanáin go fóill"
+
+msgid "No playlists available"
+msgstr "Níl aon seinmliostaí ar fáil"
+
+msgid "No playlists found"
+msgstr "Níor aimsíodh aon seinmliostaí"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Níor aimsíodh aon seinmliostaí"
+
+msgid "No valid webcams in playlist"
+msgstr "Níl aon cheamara gréasáin bhailí sa seinmliosta"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Níl aon cheanáin le heaspórtáil"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Eolas | CH-/CH+ = Roimhe/Ar Aghaidh | GORM = Fav | PLAY/SOS = "
+"Scoránaigh | STOP = Stop | EXIT = Scoir | le Lululla"
+
+msgid "Play"
+msgstr "Imirt"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Ní thacaítear le súgradh/sos don sruth seo"
+
+msgid "Playback error"
+msgstr "Earráid athsheinm"
+
+msgid "Playback failed!"
+msgstr "Theip ar athsheinm!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Cumhachtaithe ag Enigma2 agus Python"
+
+msgid "Remove"
+msgstr "Bain"
+
+msgid "Remove from favorites"
+msgstr "Bain ó cheanáin"
+
+msgid "Removed from favorites"
+msgstr "Bainte de cheanáin"
+
+msgid "Removed from favorites: %s"
+msgstr "Bainte de cheanáin: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Níorbh fhéidir sruth YouTube a bhaint as"
+
+msgid "Select"
+msgstr "Roghnaigh"
+
+msgid "Select a valid category"
+msgstr "Roghnaigh catagóir bhailí"
+
+msgid "Select a valid location"
+msgstr "Roghnaigh suíomh bailí"
+
+msgid "Select a valid playlist"
+msgstr "Roghnaigh seinmliosta bailí"
+
+msgid "Select a valid webcam"
+msgstr "Roghnaigh ceamara gréasáin bailí"
+
+msgid "Select an option"
+msgstr "Roghnaigh rogha"
+
+msgid "Select language"
+msgstr "Roghnaigh teanga"
+
+msgid "Settings"
+msgstr "Socruithe"
+
+msgid "Settings functionality coming soon!"
+msgstr "Feidhmiúlacht socruithe ag teacht go luath!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Ní imríonn iontrálacha SkylineWebcams ón bouquet ach amháin leis an "
+"mbreiseán sruthlasc fillteáin (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "Níl sruth YouTube ar fáil"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Earráid theicniúil i Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Barr ceamaraí Gréasáin"
+
+msgid "Update"
+msgstr "Nuashonrú"
+
+msgid "Update Aborted!"
+msgstr "Tobscoireadh an Nuashonrú!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Tharla earráid leis an nuashonrú (cód: %s)"
+
+msgid "Update plugin"
+msgstr "Nuashonraigh breiseán"
+
+msgid "Upgrading..."
+msgstr "Uasghrádú..."
+
+msgid "User Lists"
+msgstr "Liostaí Úsáideoirí"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Tá an leagan is déanaí á rith agat cheana: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Ní imríonn iontrálacha YouTube ón bouquet ach leis an mbreiseán fillteáin "
+"yt-dlp (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Do Cheanáin"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Ceanáin easpórtáilte go rathúil! Atosaigh Enigma2 chun iad a fheiceáil."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Earráid athsheinm YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL YouTube neamhbhailí"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp gan aimsiú. Suiteáil é le do thoil."

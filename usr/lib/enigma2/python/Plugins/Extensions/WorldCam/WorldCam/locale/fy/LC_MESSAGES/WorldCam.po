@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Western Frisian\n"
+"Language: fy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Lokale YouTube-playlist"
+
+msgid "- Local webcam list"
+msgstr "- Lokale webcam list"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Online Direct en YouTube webcams"
+
+msgid "- Online webcam list"
+msgstr ""
+
+msgid "- Other sources"
+msgstr "- Oare boarnen"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKA"
+
+msgid "About"
+msgstr "Oer"
+
+msgid "Add to favorites"
+msgstr "Taheakje oan favoriten"
+
+msgid "Add/Remove"
+msgstr "Taheakje / Fuortsmite"
+
+msgid "Added to favorites!"
+msgstr "Taheakke oan favoriten!"
+
+msgid "Categories"
+msgstr "Kategoryen"
+
+msgid "Change language"
+msgstr "Feroarje taal"
+
+msgid "Continents"
+msgstr "Kontininten"
+
+msgid "Could not extract video stream"
+msgstr "Koe de fideostream net ekstrahearje"
+
+msgid "Countries"
+msgstr "Lannen"
+
+msgid "Country"
+msgstr "Lân"
+
+msgid "Developed by Lululla"
+msgstr "Ûntwikkele troch Lululla"
+
+msgid "EUROPE"
+msgstr "EUROPA"
+
+msgid "Empty playlist file"
+msgstr "Lege playlist triem"
+
+msgid "Error adding favorite"
+msgstr "Flater by it tafoegjen fan favoryt"
+
+msgid "Error changing language"
+msgstr "Flater by it feroarjen fan taal"
+
+msgid "Error loading categories"
+msgstr "Flater by it laden fan kategoryen"
+
+msgid "Error loading continents"
+msgstr "Flater by it laden fan kontininten"
+
+msgid "Error loading countries"
+msgstr "Flater by it laden fan lannen"
+
+msgid "Error loading favorites"
+msgstr "Flater by it laden fan favoriten"
+
+msgid "Error loading locations"
+msgstr "Flater by it laden fan lokaasjes"
+
+msgid "Error loading playlist"
+msgstr "Flater by it laden fan playlist"
+
+msgid "Error loading playlists"
+msgstr "Flater by it laden fan playlists"
+
+msgid "Error loading top webcams"
+msgstr "Flater by it laden fan top webcams"
+
+msgid "Error loading webcams"
+msgstr "Flater by it laden fan webcams"
+
+msgid "Error opening language selection"
+msgstr "Flater by it iepenjen fan taalseleksje"
+
+msgid "Error opening playlist"
+msgstr "Flater by it iepenjen fan playlist"
+
+msgid "Error removing favorite"
+msgstr "Flater by it fuortsmiten fan favoryt"
+
+msgid "Error switching webcam"
+msgstr "Flater by it wikseljen fan webcam"
+
+msgid "Exit"
+msgstr "Útgong"
+
+msgid "Export"
+msgstr "Eksportearje"
+
+msgid "Export All to Bouquet"
+msgstr "Eksportearje Alles nei Bouquet"
+
+msgid "Export failed:"
+msgstr "Eksportearje mislearre:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d webcams eksportearre nei '%s'"
+
+msgid "Favorites"
+msgstr ""
+
+msgid "File not found"
+msgstr "Triem net fûn"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Foarum stipe: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Opnommen playlists en boarnen:"
+
+msgid "Language changed to %s"
+msgstr "Taal feroare yn %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Live webcam werjouwer mei wrâldwide lokaasjes"
+
+msgid "Live webcams from around the world"
+msgstr "Live webcams fan oer de hiele wrâld"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Koe YouTube-stream net útpakke"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Opwurdearje..."
+
+msgid "Menu"
+msgstr ""
+
+msgid "No favorites to export"
+msgstr "Gjin favoriten om te eksportearjen"
+
+msgid "No favorites yet"
+msgstr "Noch gjin favoriten"
+
+msgid "No playlists available"
+msgstr "Gjin playlists beskikber"
+
+msgid "No playlists found"
+msgstr "Gjin playlists fûn"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Gjin playlists fûn"
+
+msgid "No valid webcams in playlist"
+msgstr "Gjin jildige webcams yn playlist"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Gjin favoriten om te eksportearjen"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Info | CH-/CH+ = Foarige/Folgjende | BLAUW = Fav | PLAY/PAUSE = "
+"Wikselje | STOP = Stopje | EXIT = Exit | troch Lululla"
+
+msgid "Play"
+msgstr "Toanielstik"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Play/pauze net stipe foar dizze stream"
+
+msgid "Playback error"
+msgstr "Playback flater"
+
+msgid "Playback failed!"
+msgstr "Ofspieljen mislearre!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Oandreaun troch Enigma2 en Python"
+
+msgid "Remove"
+msgstr "Fuortsmite"
+
+msgid "Remove from favorites"
+msgstr "Fuortsmite fan favoriten"
+
+msgid "Removed from favorites"
+msgstr "Fuortsmite fan favoriten"
+
+msgid "Removed from favorites: %s"
+msgstr "Fuortsmite fan favoriten: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Koe YouTube-stream net útpakke"
+
+msgid "Select"
+msgstr "Selektearje"
+
+msgid "Select a valid category"
+msgstr "Selektearje in jildige kategory"
+
+msgid "Select a valid location"
+msgstr "Selektearje in jildige lokaasje"
+
+msgid "Select a valid playlist"
+msgstr "Selektearje in jildige playlist"
+
+msgid "Select a valid webcam"
+msgstr "Selektearje in jildige webcam"
+
+msgid "Select an option"
+msgstr "Selektearje in opsje"
+
+msgid "Select language"
+msgstr "Selektearje taal"
+
+msgid "Settings"
+msgstr "Ynstellings"
+
+msgid "Settings functionality coming soon!"
+msgstr "Ynstellingsfunksjonaliteit komt gau!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-ynstjoerings spylje allinich út it boeket mei de streamlink-"
+"wrapper-plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube-stream net beskikber"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Technyske flater yn Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Top webcams"
+
+msgid "Update"
+msgstr ""
+
+msgid "Update Aborted!"
+msgstr "Update ôfbrutsen!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Fernijing fûn in flater (koade: %s)"
+
+msgid "Update plugin"
+msgstr ""
+
+msgid "Upgrading..."
+msgstr "Opwurdearje..."
+
+msgid "User Lists"
+msgstr "Brûkerslisten"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Jo rinne al de lêste ferzje: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ynstjoerings spylje allinich út it boeket mei de yt-dlp wrapper "
+"plugin (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Jo Favorites"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Favorites mei súkses eksportearre! Start Enigma2 opnij om se te sjen."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube-ôfspielflater"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Unjildige YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp net fûn. Ynstallearje it asjebleaft."

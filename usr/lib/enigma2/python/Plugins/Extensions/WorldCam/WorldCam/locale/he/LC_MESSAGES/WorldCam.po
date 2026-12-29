@@ -1,0 +1,357 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Hebrew <heb-bugzap@hamakor.org.il>\n"
+"Language: he\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- רשימת השמעה מקומית של YouTube"
+
+msgid "- Local webcam list"
+msgstr "- רשימת מצלמות אינטרנט מקומיות"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- מצלמות אינטרנט ישירות ו-YouTube באינטרנט"
+
+msgid "- Online webcam list"
+msgstr "- רשימת מצלמות אינטרנט מקוונת"
+
+msgid "- Other sources"
+msgstr "- מקורות אחרים"
+
+msgid "AFRICA"
+msgstr "אַפְרִיקָה"
+
+msgid "AMERICAS"
+msgstr "אמריקה"
+
+msgid "About"
+msgstr "אוֹדוֹת"
+
+msgid "Add to favorites"
+msgstr "הוסף למועדפים"
+
+msgid "Add/Remove"
+msgstr "הוסף/הסר"
+
+msgid "Added to favorites!"
+msgstr "נוסף למועדפים!"
+
+msgid "Categories"
+msgstr "קטגוריות"
+
+msgid "Change language"
+msgstr "שנה שפה"
+
+msgid "Continents"
+msgstr "יבשות"
+
+msgid "Could not extract video stream"
+msgstr "לא ניתן היה לחלץ את זרם הווידאו"
+
+msgid "Countries"
+msgstr "מדינות"
+
+msgid "Country"
+msgstr "מְדִינָה"
+
+msgid "Developed by Lululla"
+msgstr "פותח על ידי Lululla"
+
+msgid "EUROPE"
+msgstr "אֵירוֹפָּה"
+
+msgid "Empty playlist file"
+msgstr "קובץ פלייליסט ריק"
+
+msgid "Error adding favorite"
+msgstr "שגיאה בהוספת מועדף"
+
+msgid "Error changing language"
+msgstr "שגיאה בשינוי שפה"
+
+msgid "Error loading categories"
+msgstr "שגיאה בטעינת קטגוריות"
+
+msgid "Error loading continents"
+msgstr "שגיאה בטעינת יבשות"
+
+msgid "Error loading countries"
+msgstr "שגיאה בטעינת מדינות"
+
+msgid "Error loading favorites"
+msgstr "שגיאה בטעינת המועדפים"
+
+msgid "Error loading locations"
+msgstr "שגיאה בטעינת מיקומים"
+
+msgid "Error loading playlist"
+msgstr "שגיאה בטעינת הפלייליסט"
+
+msgid "Error loading playlists"
+msgstr "שגיאה בטעינת רשימות השמעה"
+
+msgid "Error loading top webcams"
+msgstr "שגיאה בטעינת מצלמות רשת מובילות"
+
+msgid "Error loading webcams"
+msgstr "שגיאה בטעינת מצלמות אינטרנט"
+
+msgid "Error opening language selection"
+msgstr "שגיאה בפתיחת בחירת השפה"
+
+msgid "Error opening playlist"
+msgstr "שגיאה בפתיחת רשימת השמעה"
+
+msgid "Error removing favorite"
+msgstr "שגיאה בהסרת המועדף"
+
+msgid "Error switching webcam"
+msgstr "שגיאה בהחלפת מצלמת אינטרנט"
+
+msgid "Exit"
+msgstr "יְצִיאָה"
+
+msgid "Export"
+msgstr "יְצוּא"
+
+msgid "Export All to Bouquet"
+msgstr "ייצא הכל לזר"
+
+msgid "Export failed:"
+msgstr "הייצוא נכשל:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "ייצאו %d מצלמות אינטרנט אל '%s'"
+
+msgid "Favorites"
+msgstr "מועדפים"
+
+msgid "File not found"
+msgstr "הקובץ לא נמצא"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "תמיכה בפורום: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "רשימות השמעה ומקורות כלולים:"
+
+msgid "Language changed to %s"
+msgstr "השפה השתנתה ל-%s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "מציג מצלמת אינטרנט חיה הכוללת מיקומים גלובליים"
+
+msgid "Live webcams from around the world"
+msgstr "מצלמות רשת חיות מכל העולם"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "לא ניתן היה לחלץ את זרם YouTube"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "משדרג..."
+
+msgid "Menu"
+msgstr "תַפרִיט"
+
+msgid "No favorites to export"
+msgstr "אין מועדפים לייצוא"
+
+msgid "No favorites yet"
+msgstr "עדיין אין מועדפים"
+
+msgid "No playlists available"
+msgstr "אין רשימות השמעה זמינות"
+
+msgid "No playlists found"
+msgstr "לא נמצאו רשימות השמעה"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "לא נמצאו רשימות השמעה"
+
+msgid "No valid webcams in playlist"
+msgstr "אין מצלמות אינטרנט חוקיות ברשימת ההשמעה"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "אין מועדפים לייצוא"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"אישור = מידע | CH-/CH+ = הקודם/הבא | כחול = Fav | PLAY/PAUSE = החלף | STOP ="
+" עצור | יציאה = יציאה | מאת לולולה"
+
+msgid "Play"
+msgstr "לְשַׂחֵק"
+
+msgid "Play/pause not supported for this stream"
+msgstr "הפעלה/השהיה לא נתמכת עבור הזרם הזה"
+
+msgid "Playback error"
+msgstr "שגיאת השמעה"
+
+msgid "Playback failed!"
+msgstr "ההשמעה נכשלה!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "מופעל על ידי Enigma2 ו-Python"
+
+msgid "Remove"
+msgstr "לְהַסִיר"
+
+msgid "Remove from favorites"
+msgstr "הסר מהמועדפים"
+
+msgid "Removed from favorites"
+msgstr "הוסר מהמועדפים"
+
+msgid "Removed from favorites: %s"
+msgstr "הוסר מהמועדפים: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "לא ניתן היה לחלץ את זרם YouTube"
+
+msgid "Select"
+msgstr "לִבחוֹר"
+
+msgid "Select a valid category"
+msgstr "בחר קטגוריה חוקית"
+
+msgid "Select a valid location"
+msgstr "בחר מיקום חוקי"
+
+msgid "Select a valid playlist"
+msgstr "בחר רשימת השמעה חוקית"
+
+msgid "Select a valid webcam"
+msgstr "בחר מצלמת אינטרנט חוקית"
+
+msgid "Select an option"
+msgstr "בחר אפשרות"
+
+msgid "Select language"
+msgstr "בחר שפה"
+
+msgid "Settings"
+msgstr "הגדרות"
+
+msgid "Settings functionality coming soon!"
+msgstr "פונקציונליות ההגדרות בקרוב!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"ערכי SkylineWebcams משחקים מהזר רק עם תוסף ה-streamlink wrapper "
+"(enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "זרם YouTube אינו זמין"
+
+msgid "Technical error in Webcam.pl"
+msgstr "שגיאה טכנית ב-Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "מצלמות אינטרנט מובילות"
+
+msgid "Update"
+msgstr "לְעַדְכֵּן"
+
+msgid "Update Aborted!"
+msgstr "העדכון בוטל!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "העדכון נתקל בשגיאה (קוד: %s)"
+
+msgid "Update plugin"
+msgstr "עדכון תוסף"
+
+msgid "Upgrading..."
+msgstr "משדרג..."
+
+msgid "User Lists"
+msgstr "רשימות משתמשים"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "אתה כבר מפעיל את הגרסה העדכנית ביותר: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"ערכים ביוטיוב פועלים מהזר רק עם התוסף yt-dlp wrapper (enigma2-plugin-"
+"extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "המועדפים שלך"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "New search"
+msgstr "חיפוש חדש"
+
+msgid "Search: %s"
+msgstr "חיפוש: %s"
+
+msgid "No results for: %s"
+msgstr "אין תוצאות עבור: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "חפש מצלמות, ערים, מדינות, קטגוריות"
+
+msgid "No webcams found"
+msgstr "לא נמצאו מצלמות"
+
+msgid "History"
+msgstr "היסטוריה"
+
+msgid "Clear all"
+msgstr "נקה הכול"
+
+msgid "No webcams watched yet"
+msgstr "עדיין לא נצפו מצלמות"
+
+msgid "Clear the whole history?"
+msgstr "לנקות את כל ההיסטוריה?"
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "המועדפים יוצאו בהצלחה! הפעל מחדש את Enigma2 כדי לראות אותם."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "שגיאת הפעלה של YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "כתובת אתר לא חוקית של YouTube"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp לא נמצא. נא להתקין אותו."

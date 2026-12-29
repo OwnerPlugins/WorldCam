@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Malay <translation-team-ms@lists.sourceforge.net>\n"
+"Language: ms\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Senarai main YouTube tempatan"
+
+msgid "- Local webcam list"
+msgstr "- Senarai webcam tempatan"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Webcam Langsung dan YouTube dalam talian"
+
+msgid "- Online webcam list"
+msgstr "- Senarai webcam dalam talian"
+
+msgid "- Other sources"
+msgstr "- Sumber lain"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKA"
+
+msgid "About"
+msgstr "Tentang"
+
+msgid "Add to favorites"
+msgstr "Tambahkan pada kegemaran"
+
+msgid "Add/Remove"
+msgstr "Tambah/Alih Keluar"
+
+msgid "Added to favorites!"
+msgstr "Ditambah pada kegemaran!"
+
+msgid "Categories"
+msgstr "Kategori"
+
+msgid "Change language"
+msgstr "Tukar bahasa"
+
+msgid "Continents"
+msgstr "benua"
+
+msgid "Could not extract video stream"
+msgstr "Tidak dapat mengeluarkan strim video"
+
+msgid "Countries"
+msgstr "negara"
+
+msgid "Country"
+msgstr "Negara"
+
+msgid "Developed by Lululla"
+msgstr "Dibangunkan oleh Lululla"
+
+msgid "EUROPE"
+msgstr "EROPAH"
+
+msgid "Empty playlist file"
+msgstr "Fail senarai main kosong"
+
+msgid "Error adding favorite"
+msgstr "Ralat menambah kegemaran"
+
+msgid "Error changing language"
+msgstr "Ralat menukar bahasa"
+
+msgid "Error loading categories"
+msgstr "Ralat memuatkan kategori"
+
+msgid "Error loading continents"
+msgstr "Ralat memuatkan benua"
+
+msgid "Error loading countries"
+msgstr "Ralat memuatkan negara"
+
+msgid "Error loading favorites"
+msgstr "Ralat memuatkan kegemaran"
+
+msgid "Error loading locations"
+msgstr "Ralat memuatkan lokasi"
+
+msgid "Error loading playlist"
+msgstr "Ralat memuatkan senarai main"
+
+msgid "Error loading playlists"
+msgstr "Ralat memuatkan senarai main"
+
+msgid "Error loading top webcams"
+msgstr "Ralat memuatkan kamera web teratas"
+
+msgid "Error loading webcams"
+msgstr "Ralat memuatkan kamera web"
+
+msgid "Error opening language selection"
+msgstr "Ralat membuka pemilihan bahasa"
+
+msgid "Error opening playlist"
+msgstr "Ralat membuka senarai main"
+
+msgid "Error removing favorite"
+msgstr "Ralat mengalih keluar kegemaran"
+
+msgid "Error switching webcam"
+msgstr "Ralat menukar kamera web"
+
+msgid "Exit"
+msgstr "Keluar"
+
+msgid "Export"
+msgstr "Eksport"
+
+msgid "Export All to Bouquet"
+msgstr "Eksport Semua ke Bouquet"
+
+msgid "Export failed:"
+msgstr "Eksport gagal:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Mengeksport %d kamera web ke '%s'"
+
+msgid "Favorites"
+msgstr "Kegemaran"
+
+msgid "File not found"
+msgstr "Fail tidak ditemui"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Sokongan forum: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Senarai main dan sumber yang disertakan:"
+
+msgid "Language changed to %s"
+msgstr "Bahasa ditukar kepada %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Pemapar webcam langsung yang memaparkan lokasi global"
+
+msgid "Live webcams from around the world"
+msgstr "Webcam langsung dari seluruh dunia"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Tidak dapat mengeluarkan strim YouTube"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Menaik taraf..."
+
+msgid "Menu"
+msgstr ""
+
+msgid "No favorites to export"
+msgstr "Tiada kegemaran untuk dieksport"
+
+msgid "No favorites yet"
+msgstr "Tiada kegemaran lagi"
+
+msgid "No playlists available"
+msgstr "Tiada senarai main tersedia"
+
+msgid "No playlists found"
+msgstr "Tiada senarai main ditemui"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Tiada senarai main ditemui"
+
+msgid "No valid webcams in playlist"
+msgstr "Tiada kamera web yang sah dalam senarai main"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Tiada kegemaran untuk dieksport"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Maklumat | CH-/CH+ = Sebelum/Seterusnya | BIRU = Kegemaran | PLAY/PAUSE"
+" = Togol | BERHENTI = Berhenti | KELUAR = Keluar | oleh Lululla"
+
+msgid "Play"
+msgstr "Main"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Main/jeda tidak disokong untuk strim ini"
+
+msgid "Playback error"
+msgstr "Ralat main balik"
+
+msgid "Playback failed!"
+msgstr "Main balik gagal!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Dikuasakan oleh Enigma2 dan Python"
+
+msgid "Remove"
+msgstr "Alih keluar"
+
+msgid "Remove from favorites"
+msgstr "Alih keluar daripada kegemaran"
+
+msgid "Removed from favorites"
+msgstr "Dialih keluar daripada kegemaran"
+
+msgid "Removed from favorites: %s"
+msgstr "Dialih keluar daripada kegemaran: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Tidak dapat mengeluarkan strim YouTube"
+
+msgid "Select"
+msgstr "Pilih"
+
+msgid "Select a valid category"
+msgstr "Pilih kategori yang sah"
+
+msgid "Select a valid location"
+msgstr "Pilih lokasi yang sah"
+
+msgid "Select a valid playlist"
+msgstr "Pilih senarai main yang sah"
+
+msgid "Select a valid webcam"
+msgstr "Pilih kamera web yang sah"
+
+msgid "Select an option"
+msgstr "Pilih satu pilihan"
+
+msgid "Select language"
+msgstr "Pilih bahasa"
+
+msgid "Settings"
+msgstr "tetapan"
+
+msgid "Settings functionality coming soon!"
+msgstr "Fungsi tetapan akan datang tidak lama lagi!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"Entri SkylineWebcams dimainkan dari sejambak hanya dengan pemalam pembalut "
+"pautan strim (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "Strim YouTube tidak tersedia"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Ralat teknikal dalam Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Webcam Teratas"
+
+msgid "Update"
+msgstr "Kemas kini"
+
+msgid "Update Aborted!"
+msgstr "Kemas Kini Dibatalkan!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Kemas kini mengalami ralat (kod: %s)"
+
+msgid "Update plugin"
+msgstr "Kemas kini pemalam"
+
+msgid "Upgrading..."
+msgstr "Menaik taraf..."
+
+msgid "User Lists"
+msgstr "Senarai Pengguna"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Anda sudah pun menjalankan versi terkini: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Entri YouTube dimainkan dari sejambak hanya dengan pemalam pembungkus yt-dlp"
+" (enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Kegemaran Anda"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Kegemaran berjaya dieksport! Mulakan semula Enigma2 untuk melihatnya."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Ralat main balik YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL YouTube tidak sah"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp tidak ditemui. Sila pasang."

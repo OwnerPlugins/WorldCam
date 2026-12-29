@@ -1,0 +1,357 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Language sr-Latn\n"
+"Language: sr-Latn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Локална ИоуТубе листа за репродукцију"
+
+msgid "- Local webcam list"
+msgstr "- Листа локалних веб камера"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Онлине Дирецт и ИоуТубе веб камере"
+
+msgid "- Online webcam list"
+msgstr "- Листа веб камера на мрежи"
+
+msgid "- Other sources"
+msgstr "- Други извори"
+
+msgid "AFRICA"
+msgstr "АФРИКА"
+
+msgid "AMERICAS"
+msgstr "АМЕРИКАС"
+
+msgid "About"
+msgstr "Абоут"
+
+msgid "Add to favorites"
+msgstr "Додај у фаворите"
+
+msgid "Add/Remove"
+msgstr "Додај/уклони"
+
+msgid "Added to favorites!"
+msgstr "Додато у фаворите!"
+
+msgid "Categories"
+msgstr "Категорије"
+
+msgid "Change language"
+msgstr "Промени језик"
+
+msgid "Continents"
+msgstr "Континенти"
+
+msgid "Could not extract video stream"
+msgstr "Није могуће издвојити видео стрим"
+
+msgid "Countries"
+msgstr "Земље"
+
+msgid "Country"
+msgstr "Држава"
+
+msgid "Developed by Lululla"
+msgstr "Развио Лулулла"
+
+msgid "EUROPE"
+msgstr "ЕВРОПА"
+
+msgid "Empty playlist file"
+msgstr "Испразните датотеку листе песама"
+
+msgid "Error adding favorite"
+msgstr "Грешка при додавању фаворита"
+
+msgid "Error changing language"
+msgstr "Грешка при промени језика"
+
+msgid "Error loading categories"
+msgstr "Грешка при учитавању категорија"
+
+msgid "Error loading continents"
+msgstr "Грешка при учитавању континената"
+
+msgid "Error loading countries"
+msgstr "Грешка при учитавању земаља"
+
+msgid "Error loading favorites"
+msgstr "Грешка при учитавању фаворита"
+
+msgid "Error loading locations"
+msgstr "Грешка при учитавању локација"
+
+msgid "Error loading playlist"
+msgstr "Грешка при учитавању плејлисте"
+
+msgid "Error loading playlists"
+msgstr "Грешка при учитавању плејлиста"
+
+msgid "Error loading top webcams"
+msgstr "Грешка при учитавању најпопуларнијих веб камера"
+
+msgid "Error loading webcams"
+msgstr "Грешка при учитавању веб камера"
+
+msgid "Error opening language selection"
+msgstr "Грешка при отварању избора језика"
+
+msgid "Error opening playlist"
+msgstr "Грешка при отварању плејлисте"
+
+msgid "Error removing favorite"
+msgstr "Грешка при уклањању фаворита"
+
+msgid "Error switching webcam"
+msgstr "Грешка при пребацивању веб камере"
+
+msgid "Exit"
+msgstr "Изађи"
+
+msgid "Export"
+msgstr "Извоз"
+
+msgid "Export All to Bouquet"
+msgstr "Извези све у Боукует"
+
+msgid "Export failed:"
+msgstr "Извоз није успео:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Извезено %д веб камера у „%с“"
+
+msgid "Favorites"
+msgstr "Фаворитес"
+
+msgid "File not found"
+msgstr "Фајл није пронађен"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Подршка форуму: ввв.цорвобоис.орг"
+
+msgid "GitHub: %s"
+msgstr "ГитХуб: %с"
+
+msgid "Included playlists and sources:"
+msgstr "Укључене плејлисте и извори:"
+
+msgid "Language changed to %s"
+msgstr "Језик је промењен у %с"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Прегледач веб камере уживо са глобалним локацијама"
+
+msgid "Live webcams from around the world"
+msgstr "Веб камере уживо из целог света"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Није могуће издвојити ИоуТубе стрим"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Надоградња..."
+
+msgid "Menu"
+msgstr "Мени"
+
+msgid "No favorites to export"
+msgstr "Нема фаворита за извоз"
+
+msgid "No favorites yet"
+msgstr "Још нема фаворита"
+
+msgid "No playlists available"
+msgstr "Нема доступних плејлиста"
+
+msgid "No playlists found"
+msgstr "Није пронађена ниједна плејлиста"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Није пронађена ниједна плејлиста"
+
+msgid "No valid webcams in playlist"
+msgstr "Нема важећих веб камера на листи за репродукцију"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Нема фаворита за извоз"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ОК = Инфо | ЦХ-/ЦХ+ = Претходно/Следеће | ПЛАВА = Омиљена | ПЛАИ/ПАУСЕ = "
+"Укључи | СТОП = Стоп | ИЗЛАЗ = Излаз | би Лулулла"
+
+msgid "Play"
+msgstr "Играј"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Пусти/паузирај није подржано за овај стрим"
+
+msgid "Playback error"
+msgstr "Грешка при репродукцији"
+
+msgid "Playback failed!"
+msgstr "Репродукција није успела!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Покреће Енигма2 и Питхон"
+
+msgid "Remove"
+msgstr "Уклони"
+
+msgid "Remove from favorites"
+msgstr "Уклони из омиљених"
+
+msgid "Removed from favorites"
+msgstr "Уклоњено из омиљених"
+
+msgid "Removed from favorites: %s"
+msgstr "Уклоњено из омиљених: %с"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Није могуће издвојити ИоуТубе стрим"
+
+msgid "Select"
+msgstr "Изаберите"
+
+msgid "Select a valid category"
+msgstr "Изаберите важећу категорију"
+
+msgid "Select a valid location"
+msgstr "Изаберите исправну локацију"
+
+msgid "Select a valid playlist"
+msgstr "Изаберите важећу листу песама"
+
+msgid "Select a valid webcam"
+msgstr "Изаберите исправну веб камеру"
+
+msgid "Select an option"
+msgstr "Изаберите опцију"
+
+msgid "Select language"
+msgstr "Изаберите језик"
+
+msgid "Settings"
+msgstr "Подешавања"
+
+msgid "Settings functionality coming soon!"
+msgstr "Функционалност подешавања ускоро!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"СкилинеВебцамс уноси се репродукују из букета само са стреамлинк враппер "
+"додатком (енигма2-плугин-ектенсионс-стреамлинквраппер)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "ИоуТубе стрим није доступан"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Техничка грешка у Вебцам.пл"
+
+msgid "Top Webcams"
+msgstr "Топ веб камере"
+
+msgid "Update"
+msgstr "Ажурирај"
+
+msgid "Update Aborted!"
+msgstr "Ажурирање је прекинуто!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Ажурирање је наишло на грешку (код: %с)"
+
+msgid "Update plugin"
+msgstr "Ажурирајте додатак"
+
+msgid "Upgrading..."
+msgstr "Надоградња..."
+
+msgid "User Lists"
+msgstr "Корисничке листе"
+
+msgid "WorldCam v%s"
+msgstr "ВорлдЦам в%с"
+
+msgid "WorldCam v{}"
+msgstr "ВорлдЦам в{}"
+
+msgid "You are already running the latest version: {}"
+msgstr "Већ користите најновију верзију: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"ИоуТубе уноси се репродукују из букета само помоћу додатка за омотавање ит-"
+"длп (енигма2-плугин-ектенсионс-итдлпвраппер)."
+
+msgid "Your Favorites"
+msgstr "Ваши фаворити"
+
+msgid "Search"
+msgstr "Traži"
+
+msgid "New search"
+msgstr "Nova pretraga"
+
+msgid "Search: %s"
+msgstr "Pretraga: %s"
+
+msgid "No results for: %s"
+msgstr "Nema rezultata za: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Traži web kamere, gradove, države, kategorije"
+
+msgid "No webcams found"
+msgstr "Nema pronađenih web kamera"
+
+msgid "History"
+msgstr "Povijest"
+
+msgid "Clear all"
+msgstr "Obriši sve"
+
+msgid "No webcams watched yet"
+msgstr "Još niste gledali web kamere"
+
+msgid "Clear the whole history?"
+msgstr "Obrisati cijelu povijest?"
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Фаворити су успешно извезени! Поново покрените Енигма2 да бисте их видели."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Грешка при репродукцији на ИоуТубе-у"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Неважећи ИоуТубе УРЛ"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "ит-длп није пронађен. Молимо вас да га инсталирате."

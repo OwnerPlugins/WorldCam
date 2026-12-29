@@ -1,0 +1,357 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Esperanto <translation-team-eo@lists.sourceforge.net>\n"
+"Language: eo\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Loka jutuba ludlisto"
+
+msgid "- Local webcam list"
+msgstr "- Listo de loka retkamerao"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Retaj Rektaj kaj Jutubaj retkameraoj"
+
+msgid "- Online webcam list"
+msgstr "- Listo de retkameraoj"
+
+msgid "- Other sources"
+msgstr "- Aliaj fontoj"
+
+msgid "AFRICA"
+msgstr "AFRIKO"
+
+msgid "AMERICAS"
+msgstr "AMERIKOJ"
+
+msgid "About"
+msgstr "Pri"
+
+msgid "Add to favorites"
+msgstr "Aldoni al plej ŝatataj"
+
+msgid "Add/Remove"
+msgstr "Aldoni/Forigi"
+
+msgid "Added to favorites!"
+msgstr "Aldonita al plej ŝatataj!"
+
+msgid "Categories"
+msgstr "Kategorioj"
+
+msgid "Change language"
+msgstr "Ŝanĝi lingvon"
+
+msgid "Continents"
+msgstr "Kontinentoj"
+
+msgid "Could not extract video stream"
+msgstr "Ne eblis ĉerpi videofluon"
+
+msgid "Countries"
+msgstr "Landoj"
+
+msgid "Country"
+msgstr "Lando"
+
+msgid "Developed by Lululla"
+msgstr "Evoluigite fare de Lululla"
+
+msgid "EUROPE"
+msgstr "EŬROPO"
+
+msgid "Empty playlist file"
+msgstr "Malplena ludlistdosiero"
+
+msgid "Error adding favorite"
+msgstr "Eraro aldonante favoraton"
+
+msgid "Error changing language"
+msgstr "Eraro dum ŝanĝado de lingvo"
+
+msgid "Error loading categories"
+msgstr "Eraro dum ŝarĝo de kategorioj"
+
+msgid "Error loading continents"
+msgstr "Eraro dum ŝarĝo de kontinentoj"
+
+msgid "Error loading countries"
+msgstr "Eraro dum ŝarĝo de landoj"
+
+msgid "Error loading favorites"
+msgstr "Eraro dum ŝarĝo de plej ŝatataj"
+
+msgid "Error loading locations"
+msgstr "Eraro dum ŝarĝo de lokoj"
+
+msgid "Error loading playlist"
+msgstr "Eraro dum ŝarĝo de ludlisto"
+
+msgid "Error loading playlists"
+msgstr "Eraro dum ŝarĝo de ludlistoj"
+
+msgid "Error loading top webcams"
+msgstr "Eraro dum ŝarĝo de supraj retkameraoj"
+
+msgid "Error loading webcams"
+msgstr "Eraro dum ŝarĝo de retkameraoj"
+
+msgid "Error opening language selection"
+msgstr "Eraro dum malfermado de lingvoelekto"
+
+msgid "Error opening playlist"
+msgstr "Eraro dum malfermado de ludlisto"
+
+msgid "Error removing favorite"
+msgstr "Eraro dum forigo de favorato"
+
+msgid "Error switching webcam"
+msgstr "Eraro ŝanĝante retkameraon"
+
+msgid "Exit"
+msgstr "Eliro"
+
+msgid "Export"
+msgstr "Eksporto"
+
+msgid "Export All to Bouquet"
+msgstr "Eksportu Ĉion al Bukedo"
+
+msgid "Export failed:"
+msgstr "Eksporto malsukcesis:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Eksportitaj %d retkameraoj al '%s'"
+
+msgid "Favorites"
+msgstr "Plej ŝatataj"
+
+msgid "File not found"
+msgstr "Dosiero ne trovita"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Foruma subteno: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Inkluditaj ludlistoj kaj fontoj:"
+
+msgid "Language changed to %s"
+msgstr "Lingvo ŝanĝita al %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Viva retkamerao-spektilo kun tutmondaj lokoj"
+
+msgid "Live webcams from around the world"
+msgstr "Vivaj retkameraoj el la tuta mondo"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Ne eblis ĉerpi jutuban fluon"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Ĝisdatigante..."
+
+msgid "Menu"
+msgstr "Menuo"
+
+msgid "No favorites to export"
+msgstr "Neniuj ŝatatoj por eksporti"
+
+msgid "No favorites yet"
+msgstr "Ankoraŭ neniuj ŝatatoj"
+
+msgid "No playlists available"
+msgstr "Neniuj ludlistoj haveblaj"
+
+msgid "No playlists found"
+msgstr "Neniuj ludlistoj trovitaj"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Neniuj ludlistoj trovitaj"
+
+msgid "No valid webcams in playlist"
+msgstr "Neniuj validaj retkameraoj en ludlisto"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Neniuj ŝatatoj por eksporti"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Informoj | CH-/CH+ = Antaŭa/Sekva | BLUA = Fav | LUDO/PAUZO = Baskuligi"
+" | STOP = Haltu | EXIT = Eliro | de Lululla"
+
+msgid "Play"
+msgstr "Ludu"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Ludo/paŭzo ne estas subtenata por ĉi tiu fluo"
+
+msgid "Playback error"
+msgstr "Eraro de reprodukto"
+
+msgid "Playback failed!"
+msgstr "Reproduktado malsukcesis!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Funkciigita de Enigma2 kaj Python"
+
+msgid "Remove"
+msgstr "Forigi"
+
+msgid "Remove from favorites"
+msgstr "Forigi el plej ŝatataj"
+
+msgid "Removed from favorites"
+msgstr "Forigita el la plej ŝatataj"
+
+msgid "Removed from favorites: %s"
+msgstr "Forigita el la plej ŝatataj: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Ne eblis ĉerpi jutuban fluon"
+
+msgid "Select"
+msgstr "Elektu"
+
+msgid "Select a valid category"
+msgstr "Elektu validan kategorion"
+
+msgid "Select a valid location"
+msgstr "Elektu validan lokon"
+
+msgid "Select a valid playlist"
+msgstr "Elektu validan ludliston"
+
+msgid "Select a valid webcam"
+msgstr "Elektu validan retkameraon"
+
+msgid "Select an option"
+msgstr "Elektu opcion"
+
+msgid "Select language"
+msgstr "Elektu lingvon"
+
+msgid "Settings"
+msgstr "Agordoj"
+
+msgid "Settings functionality coming soon!"
+msgstr "Agordaj funkcioj baldaŭ venos!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams-enskriboj ludas el la bukedo nur per la kromaĵo streamlink "
+"wrapper (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "Jutuba rivereto ne havebla"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Teknika eraro en Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Supraj Retkameraoj"
+
+msgid "Update"
+msgstr "Ĝisdatigo"
+
+msgid "Update Aborted!"
+msgstr "Ĝisdatigo interrompita!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Ĝisdatigo renkontis eraron (kodo: %s)"
+
+msgid "Update plugin"
+msgstr "Ĝisdatigi kromaĵon"
+
+msgid "Upgrading..."
+msgstr "Ĝisdatigante..."
+
+msgid "User Lists"
+msgstr "Uzantlistoj"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Vi jam funkcias la plej novan version: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"Jutubaj enskriboj ludas el la bukedo nur per la yt-dlp-envolvilo kromaĵo "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Viaj Favoritaj"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Plej ŝatataj eksportitaj sukcese! Rekomencu Enigma2 por vidi ilin."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "Jutuba reprodukta eraro"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Nevalida YouTube-URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp ne trovita. Bonvolu instali ĝin."

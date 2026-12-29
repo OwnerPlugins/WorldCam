@@ -1,0 +1,433 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Thai <(nothing)>\n"
+"Language: th\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Add to favorites"
+msgstr "เพิ่มในรายการโปรด"
+
+msgid "Add/Remove"
+msgstr "เพิ่ม/ลบ"
+
+msgid "Added to favorites!"
+msgstr "เพิ่มในรายการโปรดแล้ว!"
+
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+msgid "Change language"
+msgstr "เปลี่ยนภาษา"
+
+msgid "Continents"
+msgstr "ทวีป"
+
+msgid "Could not extract video stream"
+msgstr "ไม่สามารถแยกสตรีมวิดีโอได้"
+
+msgid "Countries"
+msgstr "ประเทศ"
+
+msgid "Country"
+msgstr "ประเทศ"
+
+#, fuzzy
+msgid "Empty or missing playlist"
+msgstr "เกิดข้อผิดพลาดในการโหลดเพลย์ลิสต์"
+
+msgid "Error adding favorite"
+msgstr "เกิดข้อผิดพลาดในการเพิ่มรายการโปรด"
+
+msgid "Error removing favorite"
+msgstr "เกิดข้อผิดพลาดในการลบรายการโปรด"
+
+msgid "Error switching webcam"
+msgstr "เกิดข้อผิดพลาดในการสลับเว็บแคม"
+
+msgid "Exit"
+msgstr "ออก"
+
+msgid "Export"
+msgstr "ส่งออก"
+
+msgid "Export All to Bouquet"
+msgstr "ส่งออกทั้งหมดไปยังช่อดอกไม้"
+
+#, fuzzy
+msgid "Export delay"
+msgstr "ส่งออก"
+
+#, fuzzy
+msgid "Export failed"
+msgstr "การส่งออกล้มเหลว:"
+
+msgid "Export failed:"
+msgstr "การส่งออกล้มเหลว:"
+
+#, fuzzy
+msgid "Export workers"
+msgstr "ส่งออก"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "ส่งออกเว็บแคม %d รายการไปยัง '%s'"
+
+#, fuzzy
+msgid "Exporting... Please wait"
+msgstr "ส่งออก"
+
+msgid "Favorites"
+msgstr "รายการโปรด"
+
+msgid ""
+"Install it with:\n"
+"opkg install python3-yt-dlp"
+msgstr ""
+"ติดตั้งด้วย:\n"
+"opkg ติดตั้ง python3-yt-dlp"
+
+msgid "Language changed to %s"
+msgstr "ภาษาเปลี่ยนเป็น %s"
+
+msgid ""
+"Like this plugin?\n"
+"Buy me a coffee by scanning QR code.\n"
+"Your support keeps development alive!"
+msgstr ""
+"ชอบปลั๊กอินนี้หรือไม่?\n"
+"ซื้อกาแฟให้ฉันโดยสแกนรหัส QR\n"
+"การสนับสนุนของคุณช่วยให้การพัฒนายังคงอยู่!"
+
+msgid "Live webcams from around the world"
+msgstr "เว็บแคมถ่ายทอดสดจากทั่วโลก"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "ไม่สามารถแยกสตรีม YouTube ได้"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "กำลังอัปเกรด..."
+
+msgid "Menu"
+msgstr "เมนู"
+
+msgid ""
+"New version %(version)s available\n"
+"\n"
+"Changelog:\n"
+"%(changelog)s\n"
+"\n"
+"Do you want to install it now?"
+msgstr ""
+"มีเวอร์ชันใหม่ %(version)s แล้ว\n"
+"\n"
+"บันทึกการเปลี่ยนแปลง:\n"
+"%(changelog)s\n"
+"\n"
+"คุณต้องการติดตั้งตอนนี้หรือไม่?"
+
+msgid "No favorites to export"
+msgstr "ไม่มีรายการโปรดที่จะส่งออก"
+
+msgid "No favorites yet"
+msgstr "ยังไม่มีรายการโปรด"
+
+msgid "No playlists found"
+msgstr "ไม่พบเพลย์ลิสต์"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "ไม่พบเพลย์ลิสต์"
+
+msgid "No valid webcams in playlist"
+msgstr "ไม่มีเว็บแคมที่ถูกต้องในเพลย์ลิสต์"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "ไม่มีรายการโปรดที่จะส่งออก"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ตกลง = ข้อมูล | CH-/CH+ = ก่อนหน้า/ถัดไป | สีฟ้า = สิ่งที่ชอบ | "
+"เล่น/หยุดชั่วคราว = สลับ | หยุด = หยุด | ออก = ออก | โดย ลุลลา"
+
+msgid "Play"
+msgstr "เล่น"
+
+msgid "Play/pause not supported for this stream"
+msgstr "ไม่รองรับการเล่น/หยุดชั่วคราวสำหรับสตรีมนี้"
+
+msgid "Playback error"
+msgstr "ข้อผิดพลาดในการเล่น"
+
+msgid "Playback failed!"
+msgstr "การเล่นล้มเหลว!"
+
+msgid "Remove"
+msgstr "ลบ"
+
+msgid "Remove from favorites"
+msgstr "ลบออกจากรายการโปรด"
+
+msgid "Removed from favorites"
+msgstr "ลบออกจากรายการโปรดแล้ว"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "ไม่สามารถแยกสตรีม YouTube ได้"
+
+msgid "Select"
+msgstr "เลือก"
+
+msgid "Select an option"
+msgstr "เลือกตัวเลือก"
+
+msgid "Select language"
+msgstr "เลือกภาษา"
+
+msgid "Settings"
+msgstr "การตั้งค่า"
+
+msgid "Skyline wrapper"
+msgstr "กระดาษห่อสกายไลน์"
+
+#, fuzzy
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"รายการ SkylineWebcams จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน streamlink wrapper "
+"เท่านั้น (enigma2-plugin-extensions-streamlinkwrapper)"
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "สตรีม YouTube ไม่พร้อมใช้งาน"
+
+msgid "Top Webcams"
+msgstr "เว็บแคมยอดนิยม"
+
+msgid ""
+"Unable to fetch version info:\n"
+"{}"
+msgstr ""
+"ไม่สามารถดึงข้อมูลเวอร์ชันได้:\n"
+"{}"
+
+msgid "Update"
+msgstr "อัปเดต"
+
+msgid "Update Aborted!"
+msgstr "การอัปเดตถูกยกเลิก!"
+
+#, fuzzy
+msgid ""
+"Update completed successfully!\n"
+"\n"
+"Restart Enigma2 to use the new version."
+msgstr "ส่งออกรายการโปรดเรียบร้อยแล้ว! รีสตาร์ท Enigma2 เพื่อดูพวกเขา"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "การอัปเดตพบข้อผิดพลาด (รหัส: %s)"
+
+#, fuzzy
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr "การส่งออกล้มเหลว:"
+
+msgid "Update plugin"
+msgstr "อัปเดตปลั๊กอิน"
+
+msgid "Upgrading..."
+msgstr "กำลังอัปเกรด..."
+
+msgid "User Lists"
+msgstr "รายชื่อผู้ใช้"
+
+#, fuzzy
+msgid "WorldCam Settings"
+msgstr "เวิลด์แคม v%s"
+
+#, fuzzy
+msgid ""
+"WorldCam v%s\n"
+"\n"
+"Live webcam viewer featuring global locations\n"
+"\n"
+"Developed by Lululla"
+msgstr "โปรแกรมดูเว็บแคมสดที่มีสถานที่ทั่วโลก"
+
+msgid "WorldCam v{}"
+msgstr "เวิลด์แคม วี{}"
+
+msgid "You are already running the latest version: {}"
+msgstr "คุณกำลังใช้งานเวอร์ชันล่าสุดอยู่แล้ว: {}"
+
+msgid "YouTube wrapper"
+msgstr "Wrapper ของ YouTube"
+
+msgid "Your Favorites"
+msgstr "รายการโปรดของคุณ"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "New search"
+msgstr "ค้นหาใหม่"
+
+msgid "Search: %s"
+msgstr "ค้นหา: %s"
+
+msgid "No results for: %s"
+msgstr "ไม่พบผลลัพธ์สำหรับ: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "ค้นหาเว็บแคม เมือง ประเทศ หมวดหมู่"
+
+msgid "No webcams found"
+msgstr "ไม่พบเว็บแคม"
+
+msgid "History"
+msgstr "ประวัติ"
+
+msgid "Clear all"
+msgstr "ล้างทั้งหมด"
+
+msgid "No webcams watched yet"
+msgstr "ยังไม่ได้ดูเว็บแคม"
+
+msgid "Clear the whole history?"
+msgstr "ล้างประวัติทั้งหมดหรือไม่?"
+
+#~ msgid "Settings functionality coming soon!"
+#~ msgstr "ฟังก์ชั่นการตั้งค่าจะมาเร็ว ๆ นี้!"
+
+#~ msgid ""
+#~ "YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)."
+#~ msgstr ""
+#~ "รายการ YouTube จะเล่นจากช่อดอกไม้ด้วยปลั๊กอิน yt-dlp wrapper เท่านั้น "
+#~ "(enigma2-plugin-extensions-ytdlpwrapper)"
+
+#~ msgid "- Local YouTube playlist"
+#~ msgstr "- เพลย์ลิสต์ YouTube ท้องถิ่น"
+
+#~ msgid "- Local webcam list"
+#~ msgstr "- รายการเว็บแคมท้องถิ่น"
+
+#~ msgid "- Online Direct and YouTube webcams"
+#~ msgstr "- เว็บแคมออนไลน์โดยตรงและ YouTube"
+
+#~ msgid "- Online webcam list"
+#~ msgstr "- รายการเว็บแคมออนไลน์"
+
+#~ msgid "- Other sources"
+#~ msgstr "- แหล่งอื่นๆ"
+
+#~ msgid "AFRICA"
+#~ msgstr "แอฟริกา"
+
+#~ msgid "AMERICAS"
+#~ msgstr "อเมริกา"
+
+#~ msgid "Developed by Lululla"
+#~ msgstr "พัฒนาโดย Lululla"
+
+#~ msgid "EUROPE"
+#~ msgstr "ยุโรป"
+
+#~ msgid "Empty playlist file"
+#~ msgstr "ไฟล์เพลย์ลิสต์ว่างเปล่า"
+
+#~ msgid "Error changing language"
+#~ msgstr "เกิดข้อผิดพลาดในการเปลี่ยนภาษา"
+
+#~ msgid "Error loading categories"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดหมวดหมู่"
+
+#~ msgid "Error loading continents"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดทวีป"
+
+#~ msgid "Error loading countries"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดประเทศ"
+
+#~ msgid "Error loading favorites"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดรายการโปรด"
+
+#~ msgid "Error loading locations"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดสถานที่"
+
+#~ msgid "Error loading playlists"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดเพลย์ลิสต์"
+
+#~ msgid "Error loading top webcams"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดเว็บแคมยอดนิยม"
+
+#~ msgid "Error loading webcams"
+#~ msgstr "เกิดข้อผิดพลาดในการโหลดเว็บแคม"
+
+#~ msgid "Error opening language selection"
+#~ msgstr "เกิดข้อผิดพลาดในการเปิดการเลือกภาษา"
+
+#~ msgid "Error opening playlist"
+#~ msgstr "เกิดข้อผิดพลาดในการเปิดเพลย์ลิสต์"
+
+#~ msgid "File not found"
+#~ msgstr "ไม่พบไฟล์"
+
+#~ msgid "Forum support: www.corvoboys.org"
+#~ msgstr "การสนับสนุนฟอรั่ม: www.corvoboys.org"
+
+#~ msgid "Included playlists and sources:"
+#~ msgstr "เพลย์ลิสต์และแหล่งที่มาที่รวมไว้:"
+
+#~ msgid "No playlists available"
+#~ msgstr "ไม่มีเพลย์ลิสต์"
+
+#~ msgid "Powered by Enigma2 and Python"
+#~ msgstr "ขับเคลื่อนโดย Enigma2 และ Python"
+
+#~ msgid "Removed from favorites: %s"
+#~ msgstr "ลบออกจากรายการโปรด: %s"
+
+#~ msgid "Select a valid category"
+#~ msgstr "เลือกหมวดหมู่ที่ถูกต้อง"
+
+#~ msgid "Select a valid location"
+#~ msgstr "เลือกสถานที่ที่ถูกต้อง"
+
+#~ msgid "Select a valid playlist"
+#~ msgstr "เลือกเพลย์ลิสต์ที่ถูกต้อง"
+
+#~ msgid "Select a valid webcam"
+#~ msgstr "เลือกเว็บแคมที่ถูกต้อง"
+
+#~ msgid "Technical error in Webcam.pl"
+#~ msgstr "ข้อผิดพลาดทางเทคนิคใน Webcam.pl"
+
+#~ msgid "YouTube playback error"
+#~ msgstr "ข้อผิดพลาดในการเล่น YouTube"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "URL ของ YouTube ไม่ถูกต้อง"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "ไม่พบ yt-dlp กรุณาติดตั้ง."

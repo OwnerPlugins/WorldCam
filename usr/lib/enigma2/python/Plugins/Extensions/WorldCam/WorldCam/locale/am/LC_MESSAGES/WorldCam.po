@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Amharic\n"
+"Language: am\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- የአካባቢ የዩቲዩብ አጫዋች ዝርዝር"
+
+msgid "- Local webcam list"
+msgstr "- የአካባቢ የድር ካሜራ ዝርዝር"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- የመስመር ላይ ቀጥታ እና የዩቲዩብ ድር ካሜራዎች"
+
+msgid "- Online webcam list"
+msgstr "- የመስመር ላይ የድር ካሜራ ዝርዝር"
+
+msgid "- Other sources"
+msgstr "- ሌሎች ምንጮች"
+
+msgid "AFRICA"
+msgstr "አፍሪካ"
+
+msgid "AMERICAS"
+msgstr "አሜሪካ"
+
+msgid "About"
+msgstr "ስለ"
+
+msgid "Add to favorites"
+msgstr "ወደ ተወዳጆች ያክሉ"
+
+msgid "Add/Remove"
+msgstr "አክል/አስወግድ"
+
+msgid "Added to favorites!"
+msgstr "ወደ ተወዳጆች ታክሏል!"
+
+msgid "Categories"
+msgstr "ምድቦች"
+
+msgid "Change language"
+msgstr "ቋንቋ ቀይር"
+
+msgid "Continents"
+msgstr "አህጉራት"
+
+msgid "Could not extract video stream"
+msgstr "የቪዲዮ ዥረት ማውጣት አልተቻለም"
+
+msgid "Countries"
+msgstr "አገሮች"
+
+msgid "Country"
+msgstr "ሀገር"
+
+msgid "Developed by Lululla"
+msgstr "በሉሉላ የተገነባ"
+
+msgid "EUROPE"
+msgstr "አውሮፓ"
+
+msgid "Empty playlist file"
+msgstr "ባዶ አጫዋች ዝርዝር ፋይል"
+
+msgid "Error adding favorite"
+msgstr "ተወዳጅ ማከል ላይ ስህተት"
+
+msgid "Error changing language"
+msgstr "ቋንቋ መቀየር ላይ ስህተት"
+
+msgid "Error loading categories"
+msgstr "ምድቦችን መጫን ላይ ስህተት"
+
+msgid "Error loading continents"
+msgstr "አህጉራትን መጫን ላይ ስህተት"
+
+msgid "Error loading countries"
+msgstr "አገሮችን መጫን ላይ ስህተት"
+
+msgid "Error loading favorites"
+msgstr "ተወዳጆችን መጫን ላይ ስህተት"
+
+msgid "Error loading locations"
+msgstr "ቦታዎችን መጫን ላይ ስህተት"
+
+msgid "Error loading playlist"
+msgstr "አጫዋች ዝርዝር መጫን ላይ ስህተት"
+
+msgid "Error loading playlists"
+msgstr "አጫዋች ዝርዝሮችን መጫን ላይ ስህተት"
+
+msgid "Error loading top webcams"
+msgstr "ከፍተኛ የድር ካሜራዎችን መጫን ላይ ስህተት"
+
+msgid "Error loading webcams"
+msgstr "የድር ካሜራዎችን መጫን ላይ ስህተት"
+
+msgid "Error opening language selection"
+msgstr "የቋንቋ ምርጫን መክፈት ላይ ስህተት"
+
+msgid "Error opening playlist"
+msgstr "አጫዋች ዝርዝር መክፈት ላይ ስህተት"
+
+msgid "Error removing favorite"
+msgstr "ተወዳጅን ማስወገድ ላይ ስህተት"
+
+msgid "Error switching webcam"
+msgstr "የድር ካሜራ መቀየር ላይ ስህተት"
+
+msgid "Exit"
+msgstr "ውጣ"
+
+msgid "Export"
+msgstr "ወደ ውጪ ላክ"
+
+msgid "Export All to Bouquet"
+msgstr "ሁሉንም ወደ ቡኬት ላክ"
+
+msgid "Export failed:"
+msgstr "ወደ ውጭ መላክ አልተሳካም፦"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d የድር ካሜራዎችን ወደ '%s' ተልኳል"
+
+msgid "Favorites"
+msgstr "ተወዳጆች"
+
+msgid "File not found"
+msgstr "ፋይል አልተገኘም።"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "የመድረክ ድጋፍ፡ www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr "GitHub፡ %s"
+
+msgid "Included playlists and sources:"
+msgstr "የተካተቱ አጫዋች ዝርዝሮች እና ምንጮች፡-"
+
+msgid "Language changed to %s"
+msgstr "ቋንቋ ወደ %s ተቀይሯል።"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "አለምአቀፍ አካባቢዎችን የሚያሳይ የቀጥታ የድር ካሜራ መመልከቻ"
+
+msgid "Live webcams from around the world"
+msgstr "የቀጥታ የድር ካሜራዎች ከዓለም ዙሪያ"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "የዩቲዩብ ዥረት ማውጣት አልተቻለም"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "በማሻሻል ላይ..."
+
+msgid "Menu"
+msgstr "ምናሌ"
+
+msgid "No favorites to export"
+msgstr "ወደ ውጭ ለመላክ ምንም ተወዳጆች የሉም"
+
+msgid "No favorites yet"
+msgstr "እስካሁን ምንም ተወዳጆች የሉም"
+
+msgid "No playlists available"
+msgstr "ምንም አጫዋች ዝርዝሮች የሉም"
+
+msgid "No playlists found"
+msgstr "ምንም አጫዋች ዝርዝሮች አልተገኙም።"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "ምንም አጫዋች ዝርዝሮች አልተገኙም።"
+
+msgid "No valid webcams in playlist"
+msgstr "በአጫዋች ዝርዝር ውስጥ ምንም የሚሰራ የድር ካሜራዎች የሉም"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "ወደ ውጭ ለመላክ ምንም ተወዳጆች የሉም"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"እሺ = መረጃ | CH-/CH+ = ቀዳሚ/ቀጣይ | ሰማያዊ = ተወዳጅ | አጫውት/አፍታ አቁም = ቀያይር | አቁም = አቁም"
+" | ውጣ = ውጣ | በሉሉላ"
+
+msgid "Play"
+msgstr "ይጫወቱ"
+
+msgid "Play/pause not supported for this stream"
+msgstr "ለዚህ ዥረት መጫወት/አፍታ ማቆም አይደገፍም።"
+
+msgid "Playback error"
+msgstr "የመልሶ ማጫወት ስህተት"
+
+msgid "Playback failed!"
+msgstr "መልሶ ማጫወት አልተሳካም!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "በEnigma2 እና Python የተጎላበተ"
+
+msgid "Remove"
+msgstr "አስወግድ"
+
+msgid "Remove from favorites"
+msgstr "ከተወዳጆች አስወግድ"
+
+msgid "Removed from favorites"
+msgstr "ከተወዳጆች ተወግዷል"
+
+msgid "Removed from favorites: %s"
+msgstr "ከተወዳጆች ተወግዷል፡ %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "የዩቲዩብ ዥረት ማውጣት አልተቻለም"
+
+msgid "Select"
+msgstr "ይምረጡ"
+
+msgid "Select a valid category"
+msgstr "የሚሰራ ምድብ ይምረጡ"
+
+msgid "Select a valid location"
+msgstr "የሚሰራ ቦታ ይምረጡ"
+
+msgid "Select a valid playlist"
+msgstr "የሚሰራ አጫዋች ዝርዝር ይምረጡ"
+
+msgid "Select a valid webcam"
+msgstr "የሚሰራ የድር ካሜራ ይምረጡ"
+
+msgid "Select an option"
+msgstr "አንድ አማራጭ ይምረጡ"
+
+msgid "Select language"
+msgstr "ቋንቋ ይምረጡ"
+
+msgid "Settings"
+msgstr "ቅንብሮች"
+
+msgid "Settings functionality coming soon!"
+msgstr "የቅንብሮች ተግባር በቅርቡ ይመጣል!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"የSkylineWebcams ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በዥረት ማያያዣ ጥቅል ተሰኪ (enigma2-plugin-"
+"extensions-streamlinkwrapper) ብቻ ነው።"
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "የዩቲዩብ ዥረት አይገኝም"
+
+msgid "Technical error in Webcam.pl"
+msgstr "የቴክኒክ ስህተት በ Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "ከፍተኛ የድር ካሜራዎች"
+
+msgid "Update"
+msgstr "አዘምን"
+
+msgid "Update Aborted!"
+msgstr "ዝማኔ ተቋርጧል!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "ማዘመን ስህተት አጋጥሞታል ( ኮድ፡ %s)"
+
+msgid "Update plugin"
+msgstr "ተሰኪን ያዘምኑ"
+
+msgid "Upgrading..."
+msgstr "በማሻሻል ላይ..."
+
+msgid "User Lists"
+msgstr "የተጠቃሚ ዝርዝሮች"
+
+msgid "WorldCam v%s"
+msgstr "ወርልድ ካም v%s"
+
+msgid "WorldCam v{}"
+msgstr "ወርልድ ካም ቪ{}"
+
+msgid "You are already running the latest version: {}"
+msgstr "አስቀድመው የቅርብ ጊዜውን ስሪት እያሄዱ ነው፡ {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"የዩቲዩብ ግቤቶች የሚጫወቱት ከዕቅፍ አበባው በ yt-dlp መጠቅለያ ተሰኪ (enigma2-plugin-extensions-"
+"ytdlpwrapper) ብቻ ነው።"
+
+msgid "Your Favorites"
+msgstr "የእርስዎ ተወዳጆች"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "ተወዳጆች በተሳካ ሁኔታ ወደ ውጭ ተልከዋል! እነሱን ለማየት Enigma2ን እንደገና ያስጀምሩ።"
+
+#~ msgid "YouTube playback error"
+#~ msgstr "የዩቲዩብ መልሶ ማጫወት ስህተት"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "ልክ ያልሆነ የዩቲዩብ ዩአርኤል"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp አልተገኘም። እባክዎ ይጫኑት።"

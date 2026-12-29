@@ -1,0 +1,356 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:47+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Icelandic <translation-team-is@lists.sourceforge.net>\n"
+"Language: is\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Staðbundinn YouTube lagalisti"
+
+msgid "- Local webcam list"
+msgstr "- Staðbundinn vefmyndavélalisti"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Online Direct og YouTube vefmyndavélar"
+
+msgid "- Online webcam list"
+msgstr "- Listi með vefmyndavél á netinu"
+
+msgid "- Other sources"
+msgstr "- Aðrar heimildir"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "BANDARÍKIN"
+
+msgid "About"
+msgstr "Um"
+
+msgid "Add to favorites"
+msgstr "Bæta við eftirlæti"
+
+msgid "Add/Remove"
+msgstr "Bæta við/fjarlægja"
+
+msgid "Added to favorites!"
+msgstr "Bætt við uppáhöld!"
+
+msgid "Categories"
+msgstr "Flokkar"
+
+msgid "Change language"
+msgstr "Skiptu um tungumál"
+
+msgid "Continents"
+msgstr "Heimsálfur"
+
+msgid "Could not extract video stream"
+msgstr "Ekki tókst að draga út vídeóstraum"
+
+msgid "Countries"
+msgstr "Lönd"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Developed by Lululla"
+msgstr "Hannað af Lululla"
+
+msgid "EUROPE"
+msgstr "EVRÓPA"
+
+msgid "Empty playlist file"
+msgstr "Tóm lagalistaskrá"
+
+msgid "Error adding favorite"
+msgstr "Villa við að bæta við uppáhalds"
+
+msgid "Error changing language"
+msgstr "Villa við að skipta um tungumál"
+
+msgid "Error loading categories"
+msgstr "Villa við að hlaða flokkum"
+
+msgid "Error loading continents"
+msgstr "Villa við að hlaða heimsálfum"
+
+msgid "Error loading countries"
+msgstr "Villa við að hlaða löndum"
+
+msgid "Error loading favorites"
+msgstr "Villa við að hlaða eftirlæti"
+
+msgid "Error loading locations"
+msgstr "Villa við að hlaða staðsetningar"
+
+msgid "Error loading playlist"
+msgstr "Villa við að hlaða spilunarlista"
+
+msgid "Error loading playlists"
+msgstr "Villa við að hlaða spilunarlista"
+
+msgid "Error loading top webcams"
+msgstr "Villa við að hlaða helstu vefmyndavélum"
+
+msgid "Error loading webcams"
+msgstr "Villa við að hlaða vefmyndavélum"
+
+msgid "Error opening language selection"
+msgstr "Villa við að opna tungumálaval"
+
+msgid "Error opening playlist"
+msgstr "Villa við að opna spilunarlista"
+
+msgid "Error removing favorite"
+msgstr "Villa við að fjarlægja uppáhalds"
+
+msgid "Error switching webcam"
+msgstr "Villa við að skipta um vefmyndavél"
+
+msgid "Exit"
+msgstr "Hætta"
+
+msgid "Export"
+msgstr "Útflutningur"
+
+msgid "Export All to Bouquet"
+msgstr "Flytja allt út í vönd"
+
+msgid "Export failed:"
+msgstr "Útflutningur mistókst:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "Flyttu út %d vefmyndavélar í '%s'"
+
+msgid "Favorites"
+msgstr "Uppáhalds"
+
+msgid "File not found"
+msgstr "Skrá fannst ekki"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Stuðningur við vettvang: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Meðfylgjandi lagalistar og heimildir:"
+
+msgid "Language changed to %s"
+msgstr "Tungumáli breytt í %s"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Live vefmyndavélaskoðari með alþjóðlegum stöðum"
+
+msgid "Live webcams from around the world"
+msgstr "Vefmyndavélar í beinni frá öllum heimshornum"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "Ekki tókst að draga út YouTube straum"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Uppfærir..."
+
+msgid "Menu"
+msgstr "Matseðill"
+
+msgid "No favorites to export"
+msgstr "Engir eftirlæti til að flytja út"
+
+msgid "No favorites yet"
+msgstr "Engin eftirlæti ennþá"
+
+msgid "No playlists available"
+msgstr "Engir lagalistar í boði"
+
+msgid "No playlists found"
+msgstr "Engir spilunarlistar fundust"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Engir spilunarlistar fundust"
+
+msgid "No valid webcams in playlist"
+msgstr "Engar gildar vefmyndavélar á lagalista"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Engir eftirlæti til að flytja út"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Upplýsingar | CH-/CH+ = Fyrri/Næsta | BLÁR = Uppáhald | PLAY/PAUSE = "
+"Skipta | STOPPA = Stöðva | EXIT = Hætta | eftir Lululla"
+
+msgid "Play"
+msgstr "Spila"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Spilun/hlé er ekki stutt fyrir þennan straum"
+
+msgid "Playback error"
+msgstr "Spilunarvilla"
+
+msgid "Playback failed!"
+msgstr "Spilun mistókst!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Keyrt af Enigma2 og Python"
+
+msgid "Remove"
+msgstr "Fjarlægja"
+
+msgid "Remove from favorites"
+msgstr "Fjarlægja úr eftirlæti"
+
+msgid "Removed from favorites"
+msgstr "Fjarlægt úr eftirlæti"
+
+msgid "Removed from favorites: %s"
+msgstr "Fjarlægt úr eftirlæti: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "Ekki tókst að draga út YouTube straum"
+
+msgid "Select"
+msgstr "Veldu"
+
+msgid "Select a valid category"
+msgstr "Veldu gildan flokk"
+
+msgid "Select a valid location"
+msgstr "Veldu gilda staðsetningu"
+
+msgid "Select a valid playlist"
+msgstr "Veldu gildan lagalista"
+
+msgid "Select a valid webcam"
+msgstr "Veldu gilda vefmyndavél"
+
+msgid "Select an option"
+msgstr "Veldu valkost"
+
+msgid "Select language"
+msgstr "Veldu tungumál"
+
+msgid "Settings"
+msgstr "Stillingar"
+
+msgid "Settings functionality coming soon!"
+msgstr "Stillingavirkni kemur fljótlega!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams færslur spila úr vöndnum aðeins með streamlink wrapper "
+"viðbótinni (enigma2-plugin-extensions-streamlinkwrapper)."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube straumur ekki í boði"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Tæknileg villa í Webcam.pl"
+
+msgid "Top Webcams"
+msgstr "Vinsælustu vefmyndavélar"
+
+msgid "Update"
+msgstr "Uppfærsla"
+
+msgid "Update Aborted!"
+msgstr "Uppfærsla hætt!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Villa kom upp í uppfærslu (kóði: %s)"
+
+msgid "Update plugin"
+msgstr "Uppfæra viðbót"
+
+msgid "Upgrading..."
+msgstr "Uppfærir..."
+
+msgid "User Lists"
+msgstr "Notendalistar"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Þú ert nú þegar að keyra nýjustu útgáfuna: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube færslur spila aðeins úr vöndnum með yt-dlp umbúðir viðbótinni "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+
+msgid "Your Favorites"
+msgstr "Uppáhaldið þitt"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr "Eftirlæti flutt út! Endurræstu Enigma2 til að sjá þá."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube spilunarvilla"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Ógild YouTube vefslóð"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp fannst ekki. Vinsamlegast settu það upp."

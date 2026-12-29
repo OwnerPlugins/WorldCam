@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Uzbek\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Mahalliy YouTube pleylisti"
+
+msgid "- Local webcam list"
+msgstr "- Mahalliy veb-kameralar ro'yxati"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Onlayn Direct va YouTube veb-kameralari"
+
+msgid "- Online webcam list"
+msgstr "- Onlayn veb-kamera ro'yxati"
+
+msgid "- Other sources"
+msgstr "- Boshqa manbalar"
+
+msgid "AFRICA"
+msgstr "AFRIKA"
+
+msgid "AMERICAS"
+msgstr "AMERIKA"
+
+msgid "About"
+msgstr "Haqida"
+
+msgid "Add to favorites"
+msgstr "Sevimlilarga qo'shing"
+
+msgid "Add/Remove"
+msgstr "Qo'shish/O'chirish"
+
+msgid "Added to favorites!"
+msgstr "Sevimlilarga qo'shildi!"
+
+msgid "Categories"
+msgstr "Kategoriyalar"
+
+msgid "Change language"
+msgstr "Tilni o'zgartirish"
+
+msgid "Continents"
+msgstr "Qit'alar"
+
+msgid "Could not extract video stream"
+msgstr "Video oqimini chiqarib bo‘lmadi"
+
+msgid "Countries"
+msgstr "Mamlakatlar"
+
+msgid "Country"
+msgstr "Mamlakat"
+
+msgid "Developed by Lululla"
+msgstr "Lululla tomonidan ishlab chiqilgan"
+
+msgid "EUROPE"
+msgstr "EVROPA"
+
+msgid "Empty playlist file"
+msgstr "Pleylist fayli boʻsh"
+
+msgid "Error adding favorite"
+msgstr "Sevimlilarni qo‘shishda xatolik yuz berdi"
+
+msgid "Error changing language"
+msgstr "Tilni oʻzgartirishda xatolik yuz berdi"
+
+msgid "Error loading categories"
+msgstr "Kategoriyalarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading continents"
+msgstr "Qit'alarni yuklashda xatolik"
+
+msgid "Error loading countries"
+msgstr "Mamlakatlarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading favorites"
+msgstr "Sevimlilarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading locations"
+msgstr "Joylarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading playlist"
+msgstr "Pleylistni yuklashda xatolik yuz berdi"
+
+msgid "Error loading playlists"
+msgstr "Pleylistlarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading top webcams"
+msgstr "Eng yaxshi veb-kameralarni yuklashda xatolik yuz berdi"
+
+msgid "Error loading webcams"
+msgstr "Veb-kameralarni yuklashda xatolik yuz berdi"
+
+msgid "Error opening language selection"
+msgstr "Til tanlashda xatolik yuz berdi"
+
+msgid "Error opening playlist"
+msgstr "Pleylistni ochishda xatolik yuz berdi"
+
+msgid "Error removing favorite"
+msgstr "Sevimlilarni olib tashlashda xatolik yuz berdi"
+
+msgid "Error switching webcam"
+msgstr "Veb-kamerani almashtirishda xatolik yuz berdi"
+
+msgid "Exit"
+msgstr "Chiqish"
+
+msgid "Export"
+msgstr "Eksport"
+
+msgid "Export All to Bouquet"
+msgstr "Hammasini Buketga eksport qiling"
+
+msgid "Export failed:"
+msgstr "Eksport amalga oshmadi:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d ta veb-kamera '%s'ga eksport qilindi"
+
+msgid "Favorites"
+msgstr "Sevimlilar"
+
+msgid "File not found"
+msgstr "Fayl topilmadi"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Forumni qo'llab-quvvatlash: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Kiritilgan pleylistlar va manbalar:"
+
+msgid "Language changed to %s"
+msgstr "Til %s ga o‘zgartirildi"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Global joylarni aks ettiruvchi jonli veb-kamera ko'rish"
+
+msgid "Live webcams from around the world"
+msgstr "Dunyo bo'ylab jonli veb-kameralar"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "YouTube oqimini chiqarib bo‘lmadi"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Yangilanmoqda..."
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "No favorites to export"
+msgstr "Eksport qilish uchun sevimlilar yo'q"
+
+msgid "No favorites yet"
+msgstr "Hali sevimlilar yo'q"
+
+msgid "No playlists available"
+msgstr "Hech qanday pleylist mavjud emas"
+
+msgid "No playlists found"
+msgstr "Hech qanday pleylist topilmadi"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Hech qanday pleylist topilmadi"
+
+msgid "No valid webcams in playlist"
+msgstr "Pleylistda yaroqli veb-kamera mavjud emas"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Eksport qilish uchun sevimlilar yo'q"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Ma'lumot | CH-/CH+ = Oldingi/Keyingi | KO'K = Fav | PLAY/PAUSE = "
+"O'zgartirish | STOP = To'xtatish | EXIT = Chiqish | Lululla tomonidan"
+
+msgid "Play"
+msgstr "O'ynang"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Bu translatsiya uchun ijro etish/pauza qilish qo‘llab-quvvatlanmaydi"
+
+msgid "Playback error"
+msgstr "Ijro xatosi"
+
+msgid "Playback failed!"
+msgstr "Ijro qilinmadi!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 va Python tomonidan quvvatlanadi"
+
+msgid "Remove"
+msgstr "O'chirish"
+
+msgid "Remove from favorites"
+msgstr "Sevimlilardan olib tashlang"
+
+msgid "Removed from favorites"
+msgstr "Sevimlilardan olib tashlandi"
+
+msgid "Removed from favorites: %s"
+msgstr "Sevimlilardan olib tashlandi: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "YouTube oqimini chiqarib bo‘lmadi"
+
+msgid "Select"
+msgstr "Tanlang"
+
+msgid "Select a valid category"
+msgstr "Yaroqli toifani tanlang"
+
+msgid "Select a valid location"
+msgstr "Yaroqli joyni tanlang"
+
+msgid "Select a valid playlist"
+msgstr "Yaroqli pleylistni tanlang"
+
+msgid "Select a valid webcam"
+msgstr "Yaroqli veb-kamerani tanlang"
+
+msgid "Select an option"
+msgstr "Variantni tanlang"
+
+msgid "Select language"
+msgstr "Tilni tanlang"
+
+msgid "Settings"
+msgstr "Sozlamalar"
+
+msgid "Settings functionality coming soon!"
+msgstr "Sozlamalar funksiyasi tez orada!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams yozuvlari guldastadan faqat streamlink wrapper plagini "
+"(enigma2-plugin-extensions-streamlinkwrapper) bilan ijro etiladi."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube oqimi mavjud emas"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Webcam.pl da texnik xatolik"
+
+msgid "Top Webcams"
+msgstr "Eng yaxshi veb-kameralar"
+
+msgid "Update"
+msgstr "Yangilash"
+
+msgid "Update Aborted!"
+msgstr "Yangilash bekor qilindi!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Yangilashda xatolik yuz berdi (kod: %s)"
+
+msgid "Update plugin"
+msgstr "Plaginni yangilash"
+
+msgid "Upgrading..."
+msgstr "Yangilanmoqda..."
+
+msgid "User Lists"
+msgstr "Foydalanuvchilar roʻyxati"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Siz allaqachon oxirgi versiyani ishga tushiryapsiz: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube yozuvlari guldastadan faqat yt-dlp wrapper plagini (enigma2-plugin-"
+"extensions-ytdlpwrapper) bilan ijro etiladi."
+
+msgid "Your Favorites"
+msgstr "Sevimlilaringiz"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Sevimlilar eksport qilindi! Ularni ko'rish uchun Enigma2-ni qayta ishga "
+#~ "tushiring."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube ijro etish xatosi"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "YouTube URL manzili noto‘g‘ri"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp topilmadi. Iltimos, uni oʻrnating."

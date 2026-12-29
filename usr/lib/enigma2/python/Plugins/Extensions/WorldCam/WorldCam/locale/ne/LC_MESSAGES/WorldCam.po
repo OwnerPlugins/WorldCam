@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Nepali <translation-team-ne@lists.sourceforge.net>\n"
+"Language: ne\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- स्थानीय YouTube प्लेलिस्ट"
+
+msgid "- Local webcam list"
+msgstr "- स्थानीय वेबक्याम सूची"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- अनलाइन प्रत्यक्ष र YouTube वेबक्यामहरू"
+
+msgid "- Online webcam list"
+msgstr "- अनलाइन वेबक्याम सूची"
+
+msgid "- Other sources"
+msgstr "- अन्य स्रोतहरू"
+
+msgid "AFRICA"
+msgstr "अफ्रिका"
+
+msgid "AMERICAS"
+msgstr "अमेरिका"
+
+msgid "About"
+msgstr "बारे"
+
+msgid "Add to favorites"
+msgstr "मनपर्नेमा थप्नुहोस्"
+
+msgid "Add/Remove"
+msgstr "थप्नुहोस्/हटाउनुहोस्"
+
+msgid "Added to favorites!"
+msgstr "मनपर्नेमा थपियो!"
+
+msgid "Categories"
+msgstr "कोटीहरू"
+
+msgid "Change language"
+msgstr "भाषा परिवर्तन गर्नुहोस्"
+
+msgid "Continents"
+msgstr "महादेशहरू"
+
+msgid "Could not extract video stream"
+msgstr "भिडियो स्ट्रिम निकाल्न सकिएन"
+
+msgid "Countries"
+msgstr "देशहरू"
+
+msgid "Country"
+msgstr "देश"
+
+msgid "Developed by Lululla"
+msgstr "लुलुल्ला द्वारा विकसित"
+
+msgid "EUROPE"
+msgstr "युरोप"
+
+msgid "Empty playlist file"
+msgstr "खाली प्लेलिस्ट फाइल"
+
+msgid "Error adding favorite"
+msgstr "मनपर्ने थप्दा त्रुटि"
+
+msgid "Error changing language"
+msgstr "भाषा परिवर्तन गर्दा त्रुटि"
+
+msgid "Error loading categories"
+msgstr "कोटीहरू लोड गर्दा त्रुटि भयो"
+
+msgid "Error loading continents"
+msgstr "महादेशहरू लोड गर्दा त्रुटि"
+
+msgid "Error loading countries"
+msgstr "देशहरू लोड गर्दा त्रुटि भयो"
+
+msgid "Error loading favorites"
+msgstr "मनपर्नेहरू लोड गर्दा त्रुटि"
+
+msgid "Error loading locations"
+msgstr "स्थानहरू लोड गर्दा त्रुटि"
+
+msgid "Error loading playlist"
+msgstr "प्लेलिस्ट लोड गर्दा त्रुटि"
+
+msgid "Error loading playlists"
+msgstr "प्लेलिस्टहरू लोड गर्दा त्रुटि"
+
+msgid "Error loading top webcams"
+msgstr "शीर्ष वेबक्यामहरू लोड गर्दा त्रुटि"
+
+msgid "Error loading webcams"
+msgstr "वेबक्यामहरू लोड गर्दा त्रुटि भयो"
+
+msgid "Error opening language selection"
+msgstr "भाषा चयन खोल्दा त्रुटि भयो"
+
+msgid "Error opening playlist"
+msgstr "प्लेलिस्ट खोल्दा त्रुटि भयो"
+
+msgid "Error removing favorite"
+msgstr "मनपर्ने हटाउन त्रुटि"
+
+msgid "Error switching webcam"
+msgstr "वेबक्याम स्विच गर्दा त्रुटि भयो"
+
+msgid "Exit"
+msgstr "बाहिर निस्कनुहोस्"
+
+msgid "Export"
+msgstr "निर्यात गर्नुहोस्"
+
+msgid "Export All to Bouquet"
+msgstr "सबै गुलदस्तामा निर्यात गर्नुहोस्"
+
+msgid "Export failed:"
+msgstr "निर्यात असफल भयो:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "'%s' मा %d वेबक्यामहरू निर्यात गरियो"
+
+msgid "Favorites"
+msgstr "मनपर्नेहरू"
+
+msgid "File not found"
+msgstr "फाइल फेला परेन"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "फोरम समर्थन: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "समावेश गरिएको प्लेलिस्ट र स्रोतहरू:"
+
+msgid "Language changed to %s"
+msgstr "भाषा %s मा परिवर्तन भयो"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "प्रत्यक्ष वेबक्याम दर्शक विश्वव्यापी स्थानहरू विशेषता"
+
+msgid "Live webcams from around the world"
+msgstr "संसारभरबाट लाइभ वेबक्यामहरू"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "YouTube स्ट्रिम निकाल्न सकिएन"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "स्तरवृद्धि गर्दै..."
+
+msgid "Menu"
+msgstr "मेनु"
+
+msgid "No favorites to export"
+msgstr "निर्यात गर्न मनपर्ने छैन"
+
+msgid "No favorites yet"
+msgstr "अझै कुनै मनपर्ने छैन"
+
+msgid "No playlists available"
+msgstr "कुनै प्लेलिस्ट उपलब्ध छैन"
+
+msgid "No playlists found"
+msgstr "कुनै प्लेलिस्ट फेला परेन"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "कुनै प्लेलिस्ट फेला परेन"
+
+msgid "No valid webcams in playlist"
+msgstr "प्लेलिस्टमा कुनै वैध वेबक्यामहरू छैनन्"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "निर्यात गर्न मनपर्ने छैन"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"ठीक = जानकारी | CH-/CH+ = अघिल्लो/अर्को | नीलो = मनपर्ने | प्ले/पज = टगल | "
+"STOP = रोक्नुहोस् | EXIT = निकास | लुलुल्ला द्वारा"
+
+msgid "Play"
+msgstr "खेल्नुहोस्"
+
+msgid "Play/pause not supported for this stream"
+msgstr "यस स्ट्रिमको लागि प्ले/पज समर्थित छैन"
+
+msgid "Playback error"
+msgstr "प्लेब्याक त्रुटि"
+
+msgid "Playback failed!"
+msgstr "प्लेब्याक असफल भयो!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 र Python द्वारा संचालित"
+
+msgid "Remove"
+msgstr "हटाउनुहोस्"
+
+msgid "Remove from favorites"
+msgstr "मनपर्नेहरूबाट हटाउनुहोस्"
+
+msgid "Removed from favorites"
+msgstr "मनपर्नेहरूबाट हटाइयो"
+
+msgid "Removed from favorites: %s"
+msgstr "मनपर्नेहरूबाट हटाइयो: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "YouTube स्ट्रिम निकाल्न सकिएन"
+
+msgid "Select"
+msgstr "चयन गर्नुहोस्"
+
+msgid "Select a valid category"
+msgstr "मान्य कोटी चयन गर्नुहोस्"
+
+msgid "Select a valid location"
+msgstr "मान्य स्थान चयन गर्नुहोस्"
+
+msgid "Select a valid playlist"
+msgstr "मान्य प्लेलिस्ट चयन गर्नुहोस्"
+
+msgid "Select a valid webcam"
+msgstr "वैध वेबक्याम चयन गर्नुहोस्"
+
+msgid "Select an option"
+msgstr "एक विकल्प चयन गर्नुहोस्"
+
+msgid "Select language"
+msgstr "भाषा चयन गर्नुहोस्"
+
+msgid "Settings"
+msgstr "सेटिङहरू"
+
+msgid "Settings functionality coming soon!"
+msgstr "सेटिङ कार्यक्षमता चाँडै आउँदैछ!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams प्रविष्टिहरू गुलदस्ताबाट मात्र स्ट्रिमलिङ्क र्यापर प्लगइन "
+"(enigma2-plugin-extensions-streamlinkwrapper) सँग खेल्छन्।"
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube स्ट्रिम उपलब्ध छैन"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Webcam.pl मा प्राविधिक त्रुटि"
+
+msgid "Top Webcams"
+msgstr "शीर्ष वेबक्यामहरू"
+
+msgid "Update"
+msgstr "अपडेट गर्नुहोस्"
+
+msgid "Update Aborted!"
+msgstr "अपडेट रद्द गरियो!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "अपडेट गर्दा त्रुटि भयो (कोड: %s)"
+
+msgid "Update plugin"
+msgstr "प्लगइन अपडेट गर्नुहोस्"
+
+msgid "Upgrading..."
+msgstr "स्तरवृद्धि गर्दै..."
+
+msgid "User Lists"
+msgstr "प्रयोगकर्ता सूची"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "तपाईं पहिले नै नवीनतम संस्करण चलाइरहनुभएको छ: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube प्रविष्टिहरू yt-dlp र्यापर प्लगइन (enigma2-plugin-extensions-"
+"ytdlpwrapper) सँग मात्र गुलदस्ताबाट प्ले हुन्छन्।"
+
+msgid "Your Favorites"
+msgstr "तपाईंको मनपर्नेहरू"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "मनपर्नेहरू सफलतापूर्वक निर्यात गरियो! तिनीहरूलाई हेर्न Enigma2 पुन: सुरु "
+#~ "गर्नुहोस्।"
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube प्लेब्याक त्रुटि"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "अवैध YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp फेला परेन। कृपया यसलाई स्थापना गर्नुहोस्।"

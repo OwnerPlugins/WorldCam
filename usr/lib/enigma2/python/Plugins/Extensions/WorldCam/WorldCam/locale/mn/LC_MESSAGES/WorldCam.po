@@ -1,0 +1,358 @@
+# WorldCam translations
+# Copyright (C) 2025 Lululla Team
+# This file is distributed under the same license as the Lululla package.
+# [lululla] <ekekaz@gmail.com>, 2025.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WorldCam\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-02-02 22:48+0100\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Mongolian <openmn-translation@lists.sourceforge.net>\n"
+"Language: mn\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "- Local YouTube playlist"
+msgstr "- Орон нутгийн YouTube тоглуулах жагсаалт"
+
+msgid "- Local webcam list"
+msgstr "- Орон нутгийн вэбкамерын жагсаалт"
+
+msgid "- Online Direct and YouTube webcams"
+msgstr "- Онлайн шууд болон YouTube вэбкамерууд"
+
+msgid "- Online webcam list"
+msgstr "- Онлайн вэбкамерын жагсаалт"
+
+msgid "- Other sources"
+msgstr "- Бусад эх сурвалж"
+
+msgid "AFRICA"
+msgstr "АФРИКА"
+
+msgid "AMERICAS"
+msgstr "АМЕРИК"
+
+msgid "About"
+msgstr "тухай"
+
+msgid "Add to favorites"
+msgstr "Дуртай зүйлд нэмнэ үү"
+
+msgid "Add/Remove"
+msgstr "Нэмэх/ Устгах"
+
+msgid "Added to favorites!"
+msgstr "Дуртай жагсаалтанд нэмсэн!"
+
+msgid "Categories"
+msgstr "Ангилал"
+
+msgid "Change language"
+msgstr "Хэлийг өөрчлөх"
+
+msgid "Continents"
+msgstr "Тивүүд"
+
+msgid "Could not extract video stream"
+msgstr "Видео урсгалыг задалж чадсангүй"
+
+msgid "Countries"
+msgstr "Улс орнууд"
+
+msgid "Country"
+msgstr "Улс"
+
+msgid "Developed by Lululla"
+msgstr "Лулулла боловсруулсан"
+
+msgid "EUROPE"
+msgstr "ЕВРОП"
+
+msgid "Empty playlist file"
+msgstr "Хоосон тоглуулах жагсаалт файл"
+
+msgid "Error adding favorite"
+msgstr "Дуртай нэмэхэд алдаа гарлаа"
+
+msgid "Error changing language"
+msgstr "Хэлийг өөрчлөхөд алдаа гарлаа"
+
+msgid "Error loading categories"
+msgstr "Ангилалуудыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading continents"
+msgstr "Тивүүдийг ачаалахад алдаа гарлаа"
+
+msgid "Error loading countries"
+msgstr "Улсуудыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading favorites"
+msgstr "Дуртай зүйлсийг ачаалахад алдаа гарлаа"
+
+msgid "Error loading locations"
+msgstr "Байршлыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading playlist"
+msgstr "Тоглуулах жагсаалтыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading playlists"
+msgstr "Тоглуулах жагсаалтыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading top webcams"
+msgstr "Шилдэг вэбкамеруудыг ачаалахад алдаа гарлаа"
+
+msgid "Error loading webcams"
+msgstr "Вэбкамерыг ачаалахад алдаа гарлаа"
+
+msgid "Error opening language selection"
+msgstr "Хэлний сонголтыг нээхэд алдаа гарлаа"
+
+msgid "Error opening playlist"
+msgstr "Тоглуулах жагсаалтыг нээхэд алдаа гарлаа"
+
+msgid "Error removing favorite"
+msgstr "Дуртай зүйлийг устгахад алдаа гарлаа"
+
+msgid "Error switching webcam"
+msgstr "Вэбкамерыг солиход алдаа гарлаа"
+
+msgid "Exit"
+msgstr "Гарах"
+
+msgid "Export"
+msgstr "Экспорт"
+
+msgid "Export All to Bouquet"
+msgstr "Бүгдийг Bouquet руу экспортлох"
+
+msgid "Export failed:"
+msgstr "Экспорт амжилтгүй болсон:"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d вэбкамерыг '%s' руу экспорт хийсэн"
+
+msgid "Favorites"
+msgstr "Дуртай"
+
+msgid "File not found"
+msgstr "Файл олдсонгүй"
+
+msgid "Forum support: www.corvoboys.org"
+msgstr "Форумын дэмжлэг: www.corvoboys.org"
+
+msgid "GitHub: %s"
+msgstr ""
+
+msgid "Included playlists and sources:"
+msgstr "Оруулсан тоглуулах жагсаалт болон эх сурвалжууд:"
+
+msgid "Language changed to %s"
+msgstr "Хэлийг %s болгож өөрчилсөн"
+
+msgid "Live webcam viewer featuring global locations"
+msgstr "Дэлхийн байршлыг харуулсан шууд вэб камер харагч"
+
+msgid "Live webcams from around the world"
+msgstr "Дэлхийн өнцөг булан бүрээс шууд вэбкамерууд"
+
+#, fuzzy
+msgid "Loading stream..."
+msgstr "YouTube дамжуулалтыг задалж чадсангүй"
+
+#, fuzzy
+msgid "Loading..."
+msgstr "Сайжруулж байна..."
+
+msgid "Menu"
+msgstr "Цэс"
+
+msgid "No favorites to export"
+msgstr "Экспортлох дуртай зүйл байхгүй"
+
+msgid "No favorites yet"
+msgstr "Одоогоор дуртай зүйл алга"
+
+msgid "No playlists available"
+msgstr "Тоглуулах жагсаалт байхгүй"
+
+msgid "No playlists found"
+msgstr "Тоглуулах жагсаалт олдсонгүй"
+
+#, fuzzy
+msgid "No valid streams found"
+msgstr "Тоглуулах жагсаалт олдсонгүй"
+
+msgid "No valid webcams in playlist"
+msgstr "Тоглуулах жагсаалтад хүчинтэй вэбкамер алга"
+
+#, fuzzy
+msgid "No webcams to export"
+msgstr "Экспортлох дуртай зүйл байхгүй"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"OK = Мэдээлэл | CH-/CH+ = Өмнөх/Дараагийн | ЦЭНХЭР = Дуртай | PLAY/PAUSE = "
+"Унтраах/унтраах | STOP = Зогсоох | EXIT = Гарах | Лулулла"
+
+msgid "Play"
+msgstr "Тоглох"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Энэ дамжуулалтыг тоглуулах/түр зогсоохыг дэмждэггүй"
+
+msgid "Playback error"
+msgstr "Тоглуулах алдаа"
+
+msgid "Playback failed!"
+msgstr "Дахин тоглуулж чадсангүй!"
+
+msgid "Powered by Enigma2 and Python"
+msgstr "Enigma2 болон Python-оор дэмжигдсэн"
+
+msgid "Remove"
+msgstr "Устгах"
+
+msgid "Remove from favorites"
+msgstr "Дуртай зүйлсээс хасах"
+
+msgid "Removed from favorites"
+msgstr "Дуртай зүйлсээс хассан"
+
+msgid "Removed from favorites: %s"
+msgstr "Дуртай зүйлсээс хассан: %s"
+
+#, fuzzy
+msgid "Resolving YouTube stream..."
+msgstr "YouTube дамжуулалтыг задалж чадсангүй"
+
+msgid "Select"
+msgstr "Сонго"
+
+msgid "Select a valid category"
+msgstr "Хүчинтэй ангилал сонгоно уу"
+
+msgid "Select a valid location"
+msgstr "Зөв байршлыг сонгоно уу"
+
+msgid "Select a valid playlist"
+msgstr "Зөв тоглуулах жагсаалт сонгоно уу"
+
+msgid "Select a valid webcam"
+msgstr "Хүчинтэй вэбкамер сонгоно уу"
+
+msgid "Select an option"
+msgstr "Сонголтыг сонгоно уу"
+
+msgid "Select language"
+msgstr "Хэл сонгоно уу"
+
+msgid "Settings"
+msgstr "Тохиргоо"
+
+msgid "Settings functionality coming soon!"
+msgstr "Тохиргооны функц удахгүй гарна!"
+
+msgid ""
+"SkylineWebcams entries play from the bouquet only with the streamlink "
+"wrapper plugin (enigma2-plugin-extensions-streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams оруулгууд нь зөвхөн streamlink wrapper залгаастай "
+"(enigma2-plugin-extensions-streamlinkwrapper) баглаанаас тоглодог."
+
+#, fuzzy
+msgid "Stream not available"
+msgstr "YouTube дамжуулалт боломжгүй байна"
+
+msgid "Technical error in Webcam.pl"
+msgstr "Webcam.pl дээрх техникийн алдаа"
+
+msgid "Top Webcams"
+msgstr "Шилдэг вэбкамерууд"
+
+msgid "Update"
+msgstr "Шинэчлэх"
+
+msgid "Update Aborted!"
+msgstr "Шинэчлэлтийг зогсоосон!"
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Шинэчлэлтэнд алдаа гарлаа (код: %s)"
+
+msgid "Update plugin"
+msgstr "Plugin шинэчлэх"
+
+msgid "Upgrading..."
+msgstr "Сайжруулж байна..."
+
+msgid "User Lists"
+msgstr "Хэрэглэгчийн жагсаалт"
+
+msgid "WorldCam v%s"
+msgstr ""
+
+msgid "WorldCam v{}"
+msgstr ""
+
+msgid "You are already running the latest version: {}"
+msgstr "Та аль хэдийн хамгийн сүүлийн хувилбарыг ажиллуулж байна: {}"
+
+msgid ""
+"YouTube entries play from the bouquet only with the yt-dlp wrapper plugin "
+"(enigma2-plugin-extensions-ytdlpwrapper)."
+msgstr ""
+"YouTube-ийн оруулгууд нь баглаанаас зөвхөн yt-dlp ороох залгаас "
+"(enigma2-plugin-extensions-ytdlpwrapper)-ээр тоглодог."
+
+msgid "Your Favorites"
+msgstr "Таны дуртай"
+
+msgid "Search"
+msgstr ""
+
+msgid "New search"
+msgstr ""
+
+msgid "Search: %s"
+msgstr ""
+
+msgid "No results for: %s"
+msgstr ""
+
+msgid "Search webcams, countries, categories"
+msgstr ""
+
+msgid "No webcams found"
+msgstr ""
+
+msgid "History"
+msgstr ""
+
+msgid "Clear all"
+msgstr ""
+
+msgid "No webcams watched yet"
+msgstr ""
+
+msgid "Clear the whole history?"
+msgstr ""
+
+#~ msgid "Favorites exported successfully! Restart Enigma2 to see them."
+#~ msgstr ""
+#~ "Дуртай зүйлс амжилттай экспортлогдсон! Тэдгээрийг харахын тулд Enigma2-г "
+#~ "дахин эхлүүлнэ үү."
+
+#~ msgid "YouTube playback error"
+#~ msgstr "YouTube тоглуулах алдаа"
+
+#~ msgid "Invalid YouTube URL"
+#~ msgstr "Буруу YouTube URL"
+
+#~ msgid "yt-dlp not found. Please install it."
+#~ msgstr "yt-dlp олдсонгүй. Үүнийг суулгана уу."

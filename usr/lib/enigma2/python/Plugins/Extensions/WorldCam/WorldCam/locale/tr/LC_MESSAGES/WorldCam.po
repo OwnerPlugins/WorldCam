@@ -1,0 +1,297 @@
+# tr translations
+# Copyright (C) 2026 Lululla Team
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: tr <ekekaz@gmail.com>\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Add to favorites"
+msgstr "Favorilere ekle"
+
+msgid "Add/Remove"
+msgstr "Ekle/Kaldır"
+
+msgid "Added to favorites!"
+msgstr "Favorilere eklendi!"
+
+msgid "Categories"
+msgstr "Kategoriler"
+
+msgid "Change language"
+msgstr "Dili değiştir"
+
+msgid "Continents"
+msgstr "Kıtalar"
+
+msgid "Could not extract video stream"
+msgstr "Video akışı çıkarılamadı"
+
+msgid "Countries"
+msgstr "Ülkeler"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Empty or missing playlist"
+msgstr "Oynatma listesi yüklenirken hata oluştu"
+
+msgid "Error adding favorite"
+msgstr "Favori eklenirken hata oluştu"
+
+msgid "Error removing favorite"
+msgstr "Favori kaldırılırken hata oluştu"
+
+msgid "Error switching webcam"
+msgstr "Web kamerası değiştirilirken hata oluştu"
+
+msgid "Exit"
+msgstr "Çıkış"
+
+msgid "Export"
+msgstr "İhracat"
+
+msgid "Export All to Bouquet"
+msgstr "Tümünü Bukete Aktar"
+
+msgid "Export delay"
+msgstr "İhracat gecikmesi"
+
+msgid "Export failed"
+msgstr "Dışa aktarma başarısız oldu:"
+
+msgid "Export failed: "
+msgstr "Dışa aktarma başarısız oldu: "
+
+msgid "Export workers"
+msgstr "İhracat işçileri"
+
+msgid "Exported %d webcams to '%s'"
+msgstr "%d web kamerası '%s' hedefine aktarıldı"
+
+msgid "Exporting... Please wait"
+msgstr "Dışa aktarılıyor... Lütfen bekleyin"
+
+msgid "Favorites"
+msgstr "Favoriler"
+
+msgid "Image Type"
+msgstr "Resim Türü"
+
+msgid "Language changed to %s"
+msgstr "Dil %s olarak değiştirildi"
+
+msgid ""
+"Like this plugin?\n"
+"Buy me a coffee by scanning QR code.\n"
+"Your support keeps development alive!\n"
+msgstr ""
+"Bu eklentiyi beğendiniz mi?\n"
+"QR kodunu tarayarak bana bir kahve ısmarlayın.\n"
+"Desteğiniz gelişimi canlı tutuyor!\n"
+
+msgid "Live webcams from around the world"
+msgstr "Dünyanın dört bir yanından canlı web kameraları"
+
+msgid "Loading stream..."
+msgstr "YouTube akışı çıkarılamadı"
+
+msgid "Loading..."
+msgstr "Yükseltiliyor..."
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid ""
+"New version %(version)s available\n"
+"\n"
+"Changelog:\n"
+"%(changelog)s\n"
+"\n"
+"Do you want to install it now?"
+msgstr ""
+"Yeni sürüm %(version)s mevcut\n"
+"\n"
+"Değişiklik günlüğü:\n"
+"%(changelog)s\n"
+"\n"
+"Şimdi yüklemek istiyor musunuz?"
+
+msgid "No favorites to export"
+msgstr "Dışa aktarılacak favori yok"
+
+msgid "No favorites yet"
+msgstr "Henüz favori yok"
+
+msgid "No playlists found"
+msgstr "Oynatma listesi bulunamadı"
+
+msgid "No valid streams found"
+msgstr "Oynatma listesi bulunamadı"
+
+msgid "No valid webcams in playlist"
+msgstr "Çalma listesinde geçerli bir web kamerası yok"
+
+msgid "No webcams to export"
+msgstr "Dışa aktarılacak favori yok"
+
+msgid ""
+"OK = Info | CH-/CH+ = Prev/Next | BLUE = Fav | PLAY/PAUSE = Toggle | STOP = "
+"Stop | EXIT = Exit | by Lululla"
+msgstr ""
+"Tamam = Bilgi | CH-/CH+ = Önceki/Sonraki | MAVİ = Favori | OYNAT/DURAKLAT = "
+"Geçiş | DUR = Durdur | ÇIKIŞ = Çıkış | tarafından Lululla"
+
+msgid "Play"
+msgstr "Oynamak"
+
+msgid "Play/pause not supported for this stream"
+msgstr "Bu yayın için oynatma/duraklatma desteklenmiyor"
+
+msgid "Playback error"
+msgstr "Oynatma hatası"
+
+msgid "Playback failed!"
+msgstr "Oynatma başarısız oldu!"
+
+msgid "Remove"
+msgstr "Kaldırmak"
+
+msgid "Remove from favorites"
+msgstr "Favorilerden kaldır"
+
+msgid "Removed from favorites"
+msgstr "Favorilerden kaldırıldı"
+
+msgid "Save"
+msgstr "Kaydetmek"
+
+msgid "Select"
+msgstr "Seçme"
+
+msgid "Select an option"
+msgstr "Bir seçenek seçin"
+
+msgid "Select language"
+msgstr "Dil seçin"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "Skyline wrapper"
+msgstr "Ufuk çizgisi sarmalayıcı"
+
+msgid ""
+"SkylineWebcams and YouTube entries play from the bouquet only with "
+"streamlink and the streamlink wrapper plugin (enigma2-plugin-extensions-"
+"streamlinkwrapper)."
+msgstr ""
+"SkylineWebcams girişleri buketten yalnızca akış bağlantısı sarmalayıcı "
+"eklentisi (enigma2-plugin-extensions-streamlinkwrapper) ile oynatılır."
+
+msgid "Stream not available"
+msgstr "YouTube akışı kullanılamıyor"
+
+msgid "Top Webcams"
+msgstr "En İyi Web Kameraları"
+
+msgid ""
+"Unable to fetch version info:\n"
+"{}"
+msgstr ""
+"Sürüm bilgisi getirilemiyor:\n"
+"{}"
+
+msgid "Update"
+msgstr "Güncelleme"
+
+msgid "Update Aborted!"
+msgstr "Güncelleme İptal Edildi!"
+
+msgid ""
+"Update completed successfully!\n"
+"\n"
+"Restart Enigma2 to use the new version."
+msgstr ""
+"Favoriler başarıyla dışa aktarıldı! Bunları görmek için Enigma2'yi yeniden "
+"başlatın."
+
+msgid "Update encountered an error (code: %s)"
+msgstr "Güncelleme bir hatayla karşılaştı (kod: %s)"
+
+msgid ""
+"Update failed:\n"
+"%s"
+msgstr "Dışa aktarma başarısız oldu:"
+
+msgid "Update plugin"
+msgstr "Eklentiyi güncelle"
+
+msgid "Upgrading..."
+msgstr "Yükseltiliyor..."
+
+msgid "User Lists"
+msgstr "Kullanıcı Listeleri"
+
+msgid "WorldCam Settings"
+msgstr "WorldCam Ayarları"
+
+msgid "WorldCam v{}"
+msgstr "WorldCam v{}"
+
+msgid ""
+"WorldCam v%s\n"
+"\n"
+"Live webcam viewer featuring global locations\n"
+"\n"
+"Developed by Lululla"
+msgstr "Küresel konumları gösteren canlı web kamerası görüntüleyici"
+
+msgid "You are already running the latest version: {}"
+msgstr "Zaten en son sürümü çalıştırıyorsunuz: {}"
+
+msgid "Your Favorites"
+msgstr "Favorileriniz"
+
+msgid "YouTube wrapper"
+msgstr "YouTube sarmalayıcı"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "New search"
+msgstr "Yeni arama"
+
+msgid "Search: %s"
+msgstr "Arama: %s"
+
+msgid "No results for: %s"
+msgstr "Sonuç yok: %s"
+
+msgid "Search webcams, countries, categories"
+msgstr "Web kamerası, şehir, ülke, kategori ara"
+
+msgid "No webcams found"
+msgstr "Web kamerası bulunamadı"
+
+msgid "History"
+msgstr "Geçmiş"
+
+msgid "Clear all"
+msgstr "Tümünü temizle"
+
+msgid "No webcams watched yet"
+msgstr "Henüz izlenen web kamerası yok"
+
+msgid "Clear the whole history?"
+msgstr "Tüm geçmiş temizlensin mi?"
