@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.4'
-changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
+version='8.5'
+changelog='Fixed flickering on OpenPLi; original pictures restored'
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

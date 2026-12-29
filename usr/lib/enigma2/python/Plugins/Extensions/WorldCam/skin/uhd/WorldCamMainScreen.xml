@@ -5,13 +5,13 @@
     <widget name="flag_icon" position="1238,1055" size="120,60" scale="1" zPosition="5" />
     <widget name="language_label" position="1239,1056" size="120,60" font="Regular;24" halign="left" valign="center" transparent="1" zPosition="6" />    
     
-    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/ft_200x200_worldcammainscreen_flat.png" position="2258,1045" size="200,200" zPosition="4" scale="1" alphatest="off" />
-    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/plugin_530x200_worldcammainscreen_flat.png" position="1631,1048" size="530,200" scale="1" zPosition="5" alphatest="off" />
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/ft.png" position="2258,1045" size="200,200" zPosition="4" scale="1" alphatest="blend" />
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/plugin.png" position="1631,1048" size="530,200" scale="1" zPosition="5" alphatest="blend" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/logo.png" position="1209,43" size="70,70" scale="1" zPosition="5" alphatest="blend" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/PayPal.png" position="970,1280" size="156,75" scale="1" zPosition="5" alphatest="on" />
-    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/qr-code_280x280.png" position="76,998" size="280,280" scale="1" zPosition="2" alphatest="off" />
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/qr-code.png" position="76,998" size="280,280" scale="1" zPosition="2" alphatest="off" />
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/slider_fhd.png" position="1233,1021" size="1234,10" alphatest="blend" />
-    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/mask_2560x1440_opaque.jpg" position="0,0" size="2560,1440" zPosition="-1" scale="1" transparent="1" alphatest="off" />
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/mask.png" position="0,0" size="2560,1440" zPosition="-1" scale="1" transparent="1" alphatest="off" />
 
     <widget source="session.VideoPicture" render="Pig" position="105,201" zPosition="20" size="978,568" backgroundColor="transparent" transparent="0" />
     <widget font="Regular; 44" halign="center" position="122,63" render="Label" size="961,70" source="global.CurrentTime" transparent="1" backgroundColor="#000000" foregroundColor="#92f1fc">
