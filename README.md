@@ -157,7 +157,7 @@ Export (locations and favorites) now runs in the background with a "Loading..." 
 ### 📦 Installer
 
 
-Also installs `python3-youtube-dl` together with the streaming dependencies (Streamlink, Streamlink/ytdlp/ytdl wrappers).
+Also installs the streaming dependencies (Streamlink, Streamlink/ytdlp wrappers).
 
 ---
 

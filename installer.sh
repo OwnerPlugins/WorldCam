@@ -174,8 +174,6 @@ if [ "$OSTYPE" = "OE" ]; then
         enigma2-plugin-extensions-streamlinkwrapper \
         enigma2-plugin-extensions-streamlinkproxy \
         enigma2-plugin-extensions-ytdlpwrapper \
-        enigma2-plugin-extensions-ytdlwrapper \
-        python3-youtube-dl \
         python3-re \
         gstreamer1.0-plugins-bad \
         gstreamer1.0-plugins-ugly \

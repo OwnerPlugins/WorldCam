@@ -9,13 +9,11 @@ REQUIRED_PACKAGES = {
     "exteplayer3": "exteplayer3",
     "streamlink": "streamlink",
     "yt-dlp": "yt-dlp",
-    "youtube-dl": "youtube-dl",
     "gstplayer": "gst-play-1.0",
     "requests": "requests",
     "serviceapp": "/etc/enigma2/serviceapp.conf",
     "streamlinkwrapper": "/usr/lib/enigma2/python/Plugins/Extensions/StreamlinkWrapper",
     "ytdlpwrapper": "/usr/lib/enigma2/python/Plugins/Extensions/YtdlpWrapper",
-    "ytdlwrapper": "/usr/lib/enigma2/python/Plugins/Extensions/YtdlWrapper",
 }
 
 # Packages to install via opkg if missing
@@ -27,9 +25,7 @@ OPKG_PACKAGES = [
     "streamlink",
     "enigma2-plugin-extensions-streamlinkwrapper",
     "enigma2-plugin-extensions-ytdlpwrapper",
-    "enigma2-plugin-extensions-ytdlwrapper",
     "{py}-yt-dlp",
-    "{py}-youtube-dl",
     "{py}-requests",
     "gstreamer1.0-plugins-good",
     "gstreamer1.0-plugins-bad",
