@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.3'
-changelog="Version 8.3: Added watch history. Add/remove favorites from Global Search. Fixed YouTube cams embedded in From the Web pages. Fixed YouTube playback with yt-dlp/auto wrapper."
+version='8.4'
+changelog='Fixed flickering on OpenPLi: opaque backgrounds already in the right size'
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

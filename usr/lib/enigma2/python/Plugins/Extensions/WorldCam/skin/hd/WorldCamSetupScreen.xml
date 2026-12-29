@@ -9,7 +9,7 @@
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/qr-code.png" position="32,508" size="133,133" scale="1" zPosition="2" alphatest="on"/>
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/slider_fhd.png" position="633,140" size="597,3" alphatest="blend"/>
     <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/slider_fhd.png" position="633,610" size="597,3" alphatest="blend"/>
-    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/mask.png" position="center,center" size="1280,720" transparent="1" zPosition="-1" alphatest="blend"/>
+    <ePixmap pixmap="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam/pics/mask_1280x720_opaque.png" position="center,center" size="1280,720" transparent="1" zPosition="-1" alphatest="off"/>
     <!-- Video Preview -->
     <widget source="session.VideoPicture" render="Pig" position="51,101" zPosition="20" size="493,281" backgroundColor="transparent" transparent="0"/>
     <!-- Clock -->
