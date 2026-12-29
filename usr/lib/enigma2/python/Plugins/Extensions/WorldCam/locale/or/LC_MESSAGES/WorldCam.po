@@ -146,13 +146,13 @@ msgid "Forum support: www.corvoboys.org"
 msgstr "ଫୋରମ୍ ସମର୍ଥନ: www.corvoboys.org"
 
 msgid "GitHub: %s"
-msgstr "GitHub:% s"
+msgstr "GitHub:%s"
 
 msgid "Included playlists and sources:"
 msgstr "ଅନ୍ତର୍ଭୁକ୍ତ ପ୍ଲେଲିଷ୍ଟ ଏବଂ ଉତ୍ସଗୁଡିକ:"
 
 msgid "Language changed to %s"
-msgstr "ଭାଷା% s କୁ ବଦଳିଗଲା |"
+msgstr "ଭାଷା%s କୁ ବଦଳିଗଲା |"
 
 msgid "Live webcam viewer featuring global locations"
 msgstr "ଗ୍ଲୋବାଲ୍ ଅବସ୍ଥାନଗୁଡିକ ସହିତ ଲାଇଭ୍ ୱେବକ୍ୟାମ ଦର୍ଶକ |"
@@ -226,7 +226,7 @@ msgid "Removed from favorites"
 msgstr "ପସନ୍ଦଗୁଡିକରୁ ଅପସାରିତ |"
 
 msgid "Removed from favorites: %s"
-msgstr "ପସନ୍ଦଗୁଡିକରୁ ଅପସାରିତ:% s"
+msgstr "ପସନ୍ଦଗୁଡିକରୁ ଅପସାରିତ:%s"
 
 #, fuzzy
 msgid "Resolving YouTube stream..."
@@ -283,7 +283,7 @@ msgid "Update Aborted!"
 msgstr "ପରିତ୍ୟାଗ କରାଯାଇଥିବା ଅଦ୍ୟତନ!"
 
 msgid "Update encountered an error (code: %s)"
-msgstr "ଅଦ୍ୟତନ ଏକ ତ୍ରୁଟିର ସମ୍ମୁଖୀନ ହେଲା (କୋଡ୍:% s)"
+msgstr "ଅଦ୍ୟତନ ଏକ ତ୍ରୁଟିର ସମ୍ମୁଖୀନ ହେଲା (କୋଡ୍:%s)"
 
 msgid "Update plugin"
 msgstr "ପ୍ଲଗଇନ୍ ଅଦ୍ୟତନ କରନ୍ତୁ |"
@@ -295,7 +295,7 @@ msgid "User Lists"
 msgstr "ଉପଯୋଗକର୍ତ୍ତା ତାଲିକା |"
 
 msgid "WorldCam v%s"
-msgstr "ୱାର୍ଲ୍ଡକ୍ୟାମ୍ v% s |"
+msgstr "ୱାର୍ଲ୍ଡକ୍ୟାମ୍ v%s |"
 
 msgid "WorldCam v{}"
 msgstr "WorldCam v {} |"

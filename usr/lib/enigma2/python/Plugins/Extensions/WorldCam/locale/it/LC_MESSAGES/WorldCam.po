@@ -74,7 +74,7 @@ msgid "Export failed: "
 msgstr "Esportazione non riuscita: "
 
 msgid "Export workers"
-msgstr "Lavoratori esportatori"
+msgstr "Processi di esportazione"
 
 msgid "Exported %d webcams to '%s'"
 msgstr "%d webcam esportate in '%s'"

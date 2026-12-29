@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.6'
-changelog='Fixed crash on update and on About in some languages (Polish, Russian, Italian...)'
+version='8.7'
+changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 

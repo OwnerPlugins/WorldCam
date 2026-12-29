@@ -134,7 +134,7 @@ msgid "Export failed:"
 msgstr "Извоз није успео:"
 
 msgid "Exported %d webcams to '%s'"
-msgstr "Извезено %д веб камера у „%с“"
+msgstr "Извезено %d веб камера у „%s“"
 
 msgid "Favorites"
 msgstr "Фаворитес"
@@ -146,13 +146,13 @@ msgid "Forum support: www.corvoboys.org"
 msgstr "Подршка форуму: ввв.цорвобоис.орг"
 
 msgid "GitHub: %s"
-msgstr "ГитХуб: %с"
+msgstr "ГитХуб: %s"
 
 msgid "Included playlists and sources:"
 msgstr "Укључене плејлисте и извори:"
 
 msgid "Language changed to %s"
-msgstr "Језик је промењен у %с"
+msgstr "Језик је промењен у %s"
 
 msgid "Live webcam viewer featuring global locations"
 msgstr "Прегледач веб камере уживо са глобалним локацијама"
@@ -226,7 +226,7 @@ msgid "Removed from favorites"
 msgstr "Уклоњено из омиљених"
 
 msgid "Removed from favorites: %s"
-msgstr "Уклоњено из омиљених: %с"
+msgstr "Уклоњено из омиљених: %s"
 
 #, fuzzy
 msgid "Resolving YouTube stream..."
@@ -283,7 +283,7 @@ msgid "Update Aborted!"
 msgstr "Ажурирање је прекинуто!"
 
 msgid "Update encountered an error (code: %s)"
-msgstr "Ажурирање је наишло на грешку (код: %с)"
+msgstr "Ажурирање је наишло на грешку (код: %s)"
 
 msgid "Update plugin"
 msgstr "Ажурирајте додатак"
@@ -295,7 +295,7 @@ msgid "User Lists"
 msgstr "Корисничке листе"
 
 msgid "WorldCam v%s"
-msgstr "ВорлдЦам в%с"
+msgstr "ВорлдЦам в%s"
 
 msgid "WorldCam v{}"
 msgstr "ВорлдЦам в{}"
