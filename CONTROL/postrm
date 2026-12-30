@@ -1,6 +1,11 @@
 #!/bin/sh
 # WorldCam Post-Removal Cleanup Script
 
+# An update removes the old package too: the folder then holds the new files
+case "$1" in
+    upgrade|failed-upgrade|abort-*|disappear) exit 0 ;;
+esac
+
 PLUGIN_DIR="/usr/lib/enigma2/python/Plugins/Extensions/WorldCam"
 LOG_FILE="/tmp/worldcam_install.log"
 

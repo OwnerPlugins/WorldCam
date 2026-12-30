@@ -1,7 +1,7 @@
 #!/bin/bash
 
-version='8.7'
-changelog='- Translations repaired: no more crashes in some languages\n- Plugin much smaller: damaged language files removed'
+version='8.8'
+changelog='- Old copy of the plugin inside its own folder removed'
 FILEPATH=/tmp/WorldCam-main.tar.gz
 TMPPATH=/tmp/worldcam_extract
 
